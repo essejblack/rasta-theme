@@ -34,19 +34,6 @@
 4. **Rasta → Settings**: choose modules and the SMS provider. **Rasta → Demos**: import a demo.
 5. If your checkout page uses the Checkout block, use the one-click switch to the classic checkout shown in the admin notice (needed for delivery scheduling and most Iranian gateways).
 
-## Develop
-
-```bash
-php tools/lint.php                         # syntax check
-php tools/tests.php                        # unit checks (no WordPress needed)
-php tools/i18n.php                         # rebuild translations (.pot/.po/.l10n.php)
-wp eval-file tools/wp-e2e.php              # integration checks — disposable site only!
-wp eval-file tools/browser-fixtures.php    # browser-test content/options — disposable site only!
-RASTA_URL=http://localhost:8899 RASTA_LOG=/path/to/debug.log node --experimental-websocket tools/browser-test.mjs
-                                           # front-end JS in headless Chrome (Node 20+, no npm packages)
-```
-
-Read [`CLAUDE.md`](CLAUDE.md) (rules) and [`Handbook.md`](Handbook.md) (spec, architecture, roadmap) before contributing.
 
 ## Not included (on purpose)
 
