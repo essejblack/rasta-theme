@@ -1,0 +1,6763 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rasta-core\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: rasta-core\n"
+
+#: rasta-core/modules/billing.php:624
+#, php-format
+msgid "%1$d invoices · %2$d pro-forma · %3$d drafts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:569
+#, php-format
+msgid "%1$d sold in the last %2$d hours"
+msgid_plural "%1$d sold in the last %2$d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: rasta-core/modules/billing.php:628
+#, php-format
+msgid "%1$d%% collected · this month %2$s"
+msgstr ""
+
+#: rasta-core/modules/billing.php:267
+#, php-format
+msgid "%1$s #%2$s — %3$s"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:330
+#, php-format
+msgid "%1$s — newer than tested (recommended %2$s)"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:323
+#, php-format
+msgid "%1$s — too old (needs %2$s+, recommended %3$s)"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:330
+#, php-format
+msgid "%1$s — works, update to recommended %2$s"
+msgstr ""
+
+#: rasta-core/modules/billing.php:817
+#, php-format
+msgid "%d days"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:468
+#, php-format
+msgid "%d message requeued."
+msgid_plural "%d messages requeued."
+msgstr[0] ""
+msgstr[1] ""
+
+#: rasta-core/modules/billing.php:632
+#, php-format
+msgid "%d overdue invoice"
+msgid_plural "%d overdue invoices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: rasta-core/includes/theme-options-output.php:561
+#, php-format
+msgid "%d person is viewing this product right now"
+msgid_plural "%d people are viewing this product right now"
+msgstr[0] ""
+msgstr[1] ""
+
+#: rasta-core/modules/waitlist.php:149
+#, php-format
+msgid "%d person waiting"
+msgid_plural "%d people waiting"
+msgstr[0] ""
+msgstr[1] ""
+
+#: rasta-core/modules/fbt.php:113
+#, php-format
+msgid "%d product added to your cart."
+msgid_plural "%d products added to your cart."
+msgstr[0] ""
+msgstr[1] ""
+
+#: rasta-core/modules/whitelabel.php:37
+#, php-format
+msgid "%s Core"
+msgstr ""
+
+#: rasta-core/modules/club.php:85
+#, php-format
+msgid "%s added to your wallet."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1346
+#, php-format
+msgid "%s link"
+msgstr ""
+
+#: rasta-core/modules/club.php:114
+#, php-format
+msgid "%s more points to the next level."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:229
+#, php-format
+msgid "%s settings"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:327
+#, php-format
+msgid "%s — recommended version ✓"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:245
+msgid "(requires WooCommerce)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:492
+msgid ".woff file URL"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:491
+msgid ".woff2 file URL"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1012 rasta-core/modules/delivery.php:113
+msgid "0 = hidden. Products can override it in Product data → Shipping. Closed weekdays are skipped."
+msgstr ""
+
+#: rasta-core/modules/billing.php:962
+msgid "0 = no due date"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:870
+msgid "0 = show all."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:859
+msgid "0 disables automatic marking."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:132
+msgid "3D"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:401
+msgid "A chat button on every page. The assistant sees the store name and products matching the question."
+msgstr ""
+
+#: rasta-core/modules/otp.php:109
+msgid "A code was just sent. Please wait."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:913
+msgid "A page containing the [rasta_compare] shortcode."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:939
+msgid "A page containing the [rasta_wishlist] shortcode."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:323
+msgid "A slide-in navigation panel opened from the header “Sticky navigation” element."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:182
+msgid "A strip above the header with a promotional message."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:261
+msgid "A toolbar fixed at the bottom of the screen on mobile devices."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:345
+msgid "AI"
+msgstr ""
+
+#: rasta-core/rasta-core.php:81
+msgid "AI tools (review summaries)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1216
+msgid "AJAX add to cart on product page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1036
+msgid "AJAX shop (filters and pagination without reload)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:351
+msgid "API connection"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1379
+msgid "API integrations"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:55 rasta-core/includes/store-options.php:71 rasta-core/includes/store-options.php:354
+msgid "API key"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1016
+msgid "Abandoned cart"
+msgstr ""
+
+#: rasta-core/rasta-core.php:75
+msgid "Abandoned cart SMS"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:14 rasta-core/modules/abandoned.php:183 rasta-core/modules/abandoned.php:204 rasta-core/modules/abandoned.php:204
+msgid "Abandoned carts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:588
+msgid "Accented buttons"
+msgstr ""
+
+#: rasta-core/modules/popups.php:62
+msgid "Accept"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1260
+msgid "Accordion"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:67
+msgid "Account info"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:835
+msgid "Action after add to cart"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:116 rasta-core/includes/store-options.php:614
+msgid "Activate"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:14
+msgid "Activate the theme and Rasta Core"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:114 rasta-core/includes/store-options.php:612 rasta-core/modules/campaigns.php:95 rasta-core/modules/demos.php:33
+msgid "Active"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:660
+msgid "Active dot color"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:80
+msgid "Active plugins"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:77
+msgid "Active theme"
+msgstr ""
+
+#: rasta-core/modules/gifts.php:171
+#, php-format
+msgid "Add %1$s more to get %2$s free!"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:21
+msgid "Add SMS campaign"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1005
+msgid "Add [remainder] to cart and get free shipping!"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1210
+msgid "Add a video URL per product in the product data box."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:459
+msgid "Add banner"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:729
+msgid "Add condition"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:487
+msgid "Add font"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:413
+msgid "Add item"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:25
+msgid "Add layout"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:467
+msgid "Add product slider"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:19
+msgid "Add project"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:324 rasta-core/includes/store-options.php:417
+msgid "Add question"
+msgstr ""
+
+#: rasta-core/modules/billing.php:785
+msgid "Add row"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:467 rasta-core/includes/theme-options-schema.php:598
+msgid "Add rule"
+msgstr ""
+
+#: rasta-core/modules/fbt.php:89
+msgid "Add selected to cart"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:458 rasta-core/modules/sliders.php:19
+msgid "Add slide"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:35
+msgid "Add slider"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1273
+msgid "Add tab"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:589
+msgid "Add this exact address under “Authorized redirect URIs”:"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1214 rasta-core/modules/layouts.php:424
+msgid "Add to cart"
+msgstr ""
+
+#: rasta-core/modules/wishlist.php:56 rasta-core/modules/wishlist.php:70
+msgid "Add to wishlist"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:441
+msgid "Add-to-cart button"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:402
+msgid "Added to compare."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1263
+msgid "Additional information tab"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1265
+msgid "Additional tabs"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:483
+msgid "Address"
+msgstr ""
+
+#: rasta-core/modules/billing.php:765
+msgid "Address and details"
+msgstr ""
+
+#: rasta-core/modules/billing.php:960
+msgid "Address, phone, national / economic ID…"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:861
+msgid "Adds an opt-in checkbox to checkout and registration and stores the answer on the customer."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:190
+msgid "Adds “I’m not a robot” to login, register, lost password and the first SMS code request."
+msgstr ""
+
+#: rasta-core/modules/wallet.php:231
+msgid "Adjust balance"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:255
+msgid "Adjusted by store"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1495
+msgid "Admin menu icon (20×20)"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:59 rasta-core/includes/store-options.php:75
+msgid "Admin mobile (alerts)"
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:194
+msgid "Administrator accounts must log in with their password."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:519
+msgid "Adobe Fonts project ID"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:517
+msgid "Adobe fonts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:458 rasta-core/includes/theme-options-schema.php:1408
+msgid "Advanced"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:590
+msgid "Advanced button styles"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:463
+msgid "Advanced typography rules"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1538 rasta-core/modules/code.php:17
+msgid "After <body>"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:367
+msgid "After a review is approved, the product’s reviews are summarised in the background and the summary is shown above the reviews."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1244
+msgid "After add to cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1038
+msgid "After products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1221
+msgid "After “Add to cart” content"
+msgstr ""
+
+#: rasta-core/modules/popups.php:24 rasta-core/modules/popups.php:42
+msgid "Age verification"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:236
+msgid "Age verification popup"
+msgstr ""
+
+#: rasta-core/modules/popups.php:25
+msgid "Age verification text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:233
+msgid "Age verify popup"
+msgstr ""
+
+#: rasta-core/modules/billing.php:653 rasta-core/modules/portfolio.php:173 rasta-core/modules/portfolio.php:179
+msgid "All"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:80
+msgid "All devices"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1260
+msgid "All open"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:75
+msgid "All theme settings were reset to their defaults."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:315 rasta-core/modules/tickets.php:249 rasta-core/modules/tickets.php:327
+msgid "All tickets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1140
+msgid "All widgets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1560
+msgid "Allow SVG upload (administrators)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1130
+msgid "Always open on desktop"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:207 rasta-core/includes/elementor-widgets.php:215
+msgid "Amazing offers"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:291 rasta-core/modules/billing.php:694
+msgid "Amount"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:84 rasta-core/includes/store-options.php:296
+msgid "Amount spent per 1 point"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:79
+msgid "Animation"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:327
+msgid "Answer"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:14
+msgid "Answered"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:348
+msgid "Any OpenAI-compatible API (OpenAI, OpenRouter, a local server…). Needs the “AI tools” module."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:432
+msgid "App & API"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:408
+msgid "Archive"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:65
+msgid "Archive columns"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:410
+msgid "Archive description"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:409
+msgid "Archive title"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:241
+msgid "Are you sure?"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:650
+msgid "Arrow"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:648 rasta-core/modules/sliders.php:135
+msgid "Arrows"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:655
+msgid "Arrows background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:656
+msgid "Arrows background on hover"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:653
+msgid "Arrows color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:654
+msgid "Arrows color on hover"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:650
+msgid "Arrows icon type"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:649
+msgid "Arrows position"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:651
+msgid "Arrows size"
+msgstr ""
+
+#: rasta-core/modules/search.php:95
+msgid "Article"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:779
+msgid "Ascending"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:404
+msgid "Assistant name"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:869
+msgid "Attribute shown on product cards"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:868
+msgid "Attribute swatches"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:926
+msgid "Attributes"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1240
+msgid "Attributes table after short description"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:872 rasta-core/modules/swatches.php:34
+msgid "Attributes with their own swatch style keep it."
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:103
+msgid "Audience"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1490
+msgid "Author"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1491 rasta-core/modules/whitelabel.php:17
+msgid "Author URL"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:743
+msgid "Author bio"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:402
+msgid "Author box"
+msgstr ""
+
+#: rasta-core/modules/whitelabel.php:16
+msgid "Author name"
+msgstr ""
+
+#: rasta-core/modules/billing.php:955
+msgid "Auto-issue for paid orders"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:427
+msgid "Automatic"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:374
+msgid "Automatic review replies"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:134
+msgid "Autoplay every N seconds (0 = off)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:925 rasta-core/modules/compare.php:86
+msgid "Availability"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:13
+msgid "Awaiting reply"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:134
+#, php-format
+msgid "Back in stock: %s"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:950 rasta-core/modules/waitlist.php:14
+msgid "Back-in-stock SMS"
+msgstr ""
+
+#: rasta-core/rasta-core.php:73
+msgid "Back-in-stock waitlist"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:189 rasta-core/includes/theme-options-schema.php:207 rasta-core/includes/theme-options-schema.php:242 rasta-core/includes/theme-options-schema.php:357
+msgid "Background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:117 rasta-core/includes/theme-options-schema.php:139 rasta-core/includes/theme-options-schema.php:602 rasta-core/includes/theme-options-schema.php:633
+msgid "Background color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:140 rasta-core/includes/theme-options-schema.php:603
+msgid "Background color on hover"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:140
+msgid "Background image"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:144 rasta-core/modules/megamenu.php:46
+msgid "Badge"
+msgstr ""
+
+#: rasta-core/modules/billing.php:673 rasta-core/modules/billing.php:923 rasta-core/modules/wallet.php:229
+msgid "Balance"
+msgstr ""
+
+#: rasta-core/modules/billing.php:446
+msgid "Balance due"
+msgstr ""
+
+#: rasta-core/modules/billing.php:67
+msgid "Bank transfer"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:136 rasta-core/includes/store-options.php:459
+msgid "Banner"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:186
+msgid "Banner content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:184
+msgid "Banner link"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:194
+msgid "Banner version"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:459
+msgid "Banners"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:353
+msgid "Base URL"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:446
+msgid "Basic"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1539
+msgid "Before </body>"
+msgstr ""
+
+#: rasta-core/modules/code.php:18
+msgid "Before </body> (custom JS)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1537
+msgid "Before </head>"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1038
+msgid "Before products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1218
+msgid "Before “Add to cart” content"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:55
+msgid "Best selling"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:145
+msgid "Big summer sale"
+msgstr ""
+
+#: rasta-core/modules/billing.php:18 rasta-core/modules/billing.php:499 rasta-core/modules/billing.php:499 rasta-core/modules/billing.php:549
+msgid "Billing"
+msgstr ""
+
+#: rasta-core/modules/billing.php:544
+msgid "Billing settings"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:378
+msgid "Block"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:57
+msgid "Block library"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:278 rasta-core/includes/theme-options-schema.php:576 rasta-core/includes/theme-options-schema.php:682
+msgid "Blog"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:113
+msgid "Blog and post archives"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:687 rasta-core/modules/layouts.php:82
+msgid "Blog archive"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:577
+msgid "Blog archive background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:694
+msgid "Blog design"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:707
+msgid "Blog style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:513
+msgid "Bold"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:631
+msgid "Border color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:632
+msgid "Border color on focus"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1241
+msgid "Bordered with dot"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:398
+msgid "Bottom"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:327
+msgid "Bottom content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:326
+msgid "Bottom content type"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:49
+msgid "Bought before, but no order in the last N days"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:51
+msgid "Bought from a product category"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:168
+msgid "Boxed"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:427
+msgid "Brand"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:895
+msgid "Brand attribute"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:162
+msgid "Brand colour"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1488
+msgid "Brand name"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:897
+msgid "Brand position"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:899
+msgid "Brand tab priority"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:893
+msgid "Brands"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1237 rasta-core/modules/layouts.php:414
+msgid "Breadcrumbs"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:368
+msgid "Breadcrumbs delimiter"
+msgstr ""
+
+#: rasta-core/modules/club.php:28
+msgid "Bronze"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:325
+msgid "Browse categories"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1062
+msgid "Build card layouts in Rasta → Layouts."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:22
+msgid "Build desktop and mobile headers"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:24
+msgid "Build the footer and HTML blocks"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1076
+msgid "Button below"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:96
+msgid "Button link"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:594
+msgid "Button rules"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:147 rasta-core/modules/sliders.php:95
+msgid "Button text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:585 rasta-core/modules/swatches.php:12
+msgid "Buttons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:127
+msgid "Buttons style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:316 rasta-core/includes/theme-options-schema.php:1227
+msgid "Buy now"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:97
+msgid "Buyer"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1405
+msgid "CSS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:469 rasta-core/includes/theme-options-schema.php:600
+msgid "CSS selector"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:996
+msgid "Calculation"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:80 rasta-core/modules/campaigns.php:438
+msgid "Campaign"
+msgstr ""
+
+#: rasta-core/modules/billing.php:843
+msgid "Cancel document"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:100
+msgid "Cancel its queued messages"
+msgstr ""
+
+#: rasta-core/modules/billing.php:43 rasta-core/modules/campaigns.php:442
+msgid "Cancelled"
+msgstr ""
+
+#: rasta-core/modules/billing.php:67
+msgid "Card to card"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:646
+msgid "Carousel"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:274 rasta-core/includes/theme-options-schema.php:954 rasta-core/modules/layouts.php:91 rasta-core/modules/layouts.php:448
+msgid "Cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1020
+msgid "Cart is abandoned after"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1000 rasta-core/includes/theme-options-schema.php:1231
+msgid "Cart page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:831
+msgid "Cart widget"
+msgstr ""
+
+#: rasta-core/modules/billing.php:67
+msgid "Cash"
+msgstr ""
+
+#: rasta-core/modules/cashback.php:61 rasta-core/rasta-core.php:54
+msgid "Cashback"
+msgstr ""
+
+#: rasta-core/modules/cashback.php:31
+#, php-format
+msgid "Cashback for order #%s"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:285
+msgid "Cashback is credited to the wallet when an order is completed and reversed on refund or cancel."
+msgstr ""
+
+#: rasta-core/modules/cashback.php:33
+#, php-format
+msgid "Cashback of %s credited to the wallet."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:76 rasta-core/includes/store-options.php:286
+msgid "Cashback percent"
+msgstr ""
+
+#: rasta-core/modules/cashback.php:45
+#, php-format
+msgid "Cashback reversed for order #%s"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:283
+msgid "Cashback settings"
+msgstr ""
+
+#: rasta-core/modules/cashback.php:61
+msgid "Cashback to your wallet"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:854
+msgid "Catalog and access"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:855
+msgid "Catalog mode"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:723
+msgid "Categories"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1107
+msgid "Categories design"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1147
+msgid "Categories in page title"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1102
+msgid "Categories styles"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1137
+msgid "Categories widget accordion"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1119
+msgid "Categories with shadow"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:428
+msgid "Categories, tags & SKU"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:470 rasta-core/modules/campaigns.php:112 rasta-core/modules/portfolio.php:101
+msgid "Category"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:766
+msgid "Category URL slug"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1038
+msgid "Category description position"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:314 rasta-core/modules/search.php:15
+msgid "Category dropdown in the header search"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:466
+msgid "Category filter"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:74
+msgid "Category filter above the archive"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:61 rasta-core/includes/elementor-widgets.php:462
+msgid "Category slug (optional)"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:77
+msgid "Center"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:352 rasta-core/includes/theme-options-schema.php:420
+msgid "Centered"
+msgstr ""
+
+#: rasta-core/modules/otp.php:73
+msgid "Change number"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:127
+msgid "Changes apply after you save."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:399
+msgid "Chatbot"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:961 rasta-core/modules/layouts.php:93
+msgid "Checkout"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:449
+msgid "Checkout / order received"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1002 rasta-core/includes/theme-options-schema.php:1231
+msgid "Checkout page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:702
+msgid "Chess"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:650
+msgid "Chevron"
+msgstr ""
+
+#: rasta-core/modules/delivery.php:63
+msgid "Choose a delivery time"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:857
+msgid "Choose a size guide (HTML block) per product in the product data box."
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:239
+msgid "Choose image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:867
+msgid "Choose options on the product card without opening the product."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:883
+msgid "Circle"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:133 rasta-core/includes/store-options.php:259
+msgid "Classic (bordered)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:62
+msgid "Classic theme styles"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:99 rasta-core/modules/portfolio.php:120
+msgid "Client"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:182
+msgid "Client ID"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:183
+msgid "Client secret"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:405 rasta-core/includes/theme-options-output.php:810 rasta-core/modules/popups.php:36
+msgid "Close"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:193
+msgid "Close button"
+msgstr ""
+
+#: rasta-core/modules/ai.php:301
+msgid "Close chat"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:272
+msgid "Close ticket"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:15
+msgid "Closed"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:114 rasta-core/includes/store-options.php:221
+msgid "Closed weekdays"
+msgstr ""
+
+#: rasta-core/modules/club.php:79
+msgid "Club points conversion"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:144
+msgid "Code digits"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:66 rasta-core/includes/store-options.php:170
+msgid "Code message"
+msgstr ""
+
+#: rasta-core/modules/otp.php:143
+#, php-format
+msgid "Code sent to %s"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:140
+msgid "Code validity"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:143
+msgid "Codes per IP per hour"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1140
+msgid "Collapse shop sidebar widgets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:405
+msgid "Collapse widgets on mobile"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:445
+msgid "Color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:559
+msgid "Colors"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:13
+msgid "Colour swatches"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:73 rasta-core/includes/elementor-widgets.php:455 rasta-core/includes/theme-options-schema.php:710 rasta-core/includes/theme-options-schema.php:774
+msgid "Columns"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:520
+msgid "Comma-separated names to add to the font lists."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:114 rasta-core/includes/store-options.php:221
+msgid "Comma-separated, 0 = Sunday … 6 = Saturday (5 = Friday)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1054
+msgid "Comma-separated."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:400
+msgid "Comments"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:276 rasta-core/includes/theme-options-schema.php:911 rasta-core/modules/compare.php:15 rasta-core/modules/compare.php:30
+msgid "Compare"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:932
+msgid "Compare list is empty. Add products from the shop."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:913
+msgid "Compare page"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:762
+msgid "Conditions"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:39
+msgid "Configure SEO and indexing"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:17
+msgid "Configure WooCommerce currency and store location"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:16
+msgid "Configure WordPress general settings (title, language, timezone)"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:42
+msgid "Configure backups and security"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:37
+msgid "Configure caching and optimisation"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:31
+msgid "Configure cart and checkout"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:34
+msgid "Configure customer accounts and SMS login"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:20
+msgid "Configure global colours and typography"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:23
+msgid "Configure navigation and mega menus"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:25
+msgid "Configure page title and breadcrumbs"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:32
+msgid "Configure payment gateways"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:30
+msgid "Configure product variations and swatches"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:33
+msgid "Configure shipping zones and methods"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:29
+msgid "Configure single product pages"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:28
+msgid "Configure the product archive"
+msgstr ""
+
+#: rasta-core/modules/ai.php:67
+#, php-format
+msgid "Connected. The model replied: %s"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:63
+msgid "Contact forms (optional)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:604
+msgid "Contact forms on the company demo."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:479
+msgid "Contact info"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:183 rasta-core/includes/theme-options-schema.php:203 rasta-core/includes/theme-options-schema.php:237 rasta-core/includes/theme-options-schema.php:385
+msgid "Content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:185 rasta-core/includes/theme-options-schema.php:1127
+msgid "Content type"
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:37
+msgid "Continue with Google"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:403
+msgid "Conversation"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:403
+msgid "Conversation title"
+msgstr ""
+
+#: rasta-core/modules/club.php:80
+msgid "Conversion failed, points returned"
+msgstr ""
+
+#: rasta-core/modules/club.php:128
+msgid "Convert to wallet credit"
+msgstr ""
+
+#: rasta-core/modules/club.php:74
+msgid "Converted to wallet credit"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:248
+msgid "Cookie law info"
+msgstr ""
+
+#: rasta-core/modules/popups.php:22 rasta-core/modules/popups.php:58
+msgid "Cookie notice"
+msgstr ""
+
+#: rasta-core/modules/popups.php:23
+msgid "Cookie notice text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:254
+msgid "Cookies version"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:100
+msgid "Copy an image URL from the Media Library."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:409 rasta-core/includes/theme-options-schema.php:411
+msgid "Copyrights"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:415
+msgid "Copyrights layout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:424
+msgid "Copyrights text"
+msgstr ""
+
+#: rasta-core/modules/otp.php:189
+msgid "Could not create your account."
+msgstr ""
+
+#: rasta-core/modules/otp.php:126
+msgid "Could not send the SMS. Please try again later."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1298
+msgid "Count mode"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:998
+msgid "Coupon discount"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:232
+msgid "Covers Rasta settings and the theme’s Customizer and header builder options. Content (pages, products, layouts) moves with Tools → Export."
+msgstr ""
+
+#: rasta-core/modules/billing.php:643
+msgid "Create your first invoice or pro-forma, or issue one from a WooCommerce order."
+msgstr ""
+
+#: rasta-core/modules/billing.php:961
+msgid "Currency for manual invoices"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:546
+msgid "Custom"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1558
+msgid "Custom 404 page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1508 rasta-core/includes/theme-options-schema.php:1513
+msgid "Custom CSS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1516
+msgid "Custom CSS for desktop (1025px and up)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1519
+msgid "Custom CSS for mobile (up to 576px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1518
+msgid "Custom CSS for mobile landscape (577–767px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1517
+msgid "Custom CSS for tablet (768–1024px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1520
+msgid "Custom CSS for the dashboard"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1526 rasta-core/includes/theme-options-schema.php:1531
+msgid "Custom JS"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:160 rasta-core/includes/store-options.php:164
+msgid "Custom URL"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:996
+msgid "Custom amount"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1439
+msgid "Custom animated image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1085
+msgid "Custom background color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:550
+msgid "Custom border radius"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:293
+#, php-format
+msgid "Custom button %d"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:280
+msgid "Custom button 1"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:281
+msgid "Custom button 2"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:282
+msgid "Custom button 3"
+msgstr ""
+
+#: rasta-core/modules/code.php:14
+msgid "Custom code"
+msgstr ""
+
+#: rasta-core/rasta-core.php:78
+msgid "Custom code (head/footer scripts)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:477 rasta-core/includes/theme-options-schema.php:483
+msgid "Custom fonts"
+msgstr ""
+
+#: rasta-core/modules/labels.php:81
+msgid "Custom label"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1061
+msgid "Custom layout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:736
+msgid "Custom single post header"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1188
+msgid "Custom single product header"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:808
+msgid "Custom single project header"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:169
+msgid "Custom width"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:190 rasta-core/modules/billing.php:673 rasta-core/modules/billing.php:747 rasta-core/modules/billing.php:923
+msgid "Customer"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:204
+msgid "Customer SMS per order status"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:82 rasta-core/includes/store-options.php:271 rasta-core/modules/club.php:93 rasta-core/rasta-core.php:55
+msgid "Customer club"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:414
+msgid "Customer feedback:"
+msgstr ""
+
+#: rasta-core/modules/billing.php:762
+msgid "Customer name"
+msgstr ""
+
+#: rasta-core/modules/billing.php:543
+msgid "Customers & balances"
+msgstr ""
+
+#: rasta-core/modules/billing.php:917
+msgid "Customers and balances"
+msgstr ""
+
+#: rasta-core/modules/billing.php:954
+msgid "Customers can pay the balance with the store’s payment gateways (only when the invoice currency matches WooCommerce)."
+msgstr ""
+
+#: rasta-core/modules/wallet.php:115
+msgid "Customers pay from their Rasta wallet balance."
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:47
+msgid "Customers with at least one order"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:87
+msgid "Customizer"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:163 rasta-core/includes/theme-options-schema.php:84 rasta-core/includes/theme-options-schema.php:1441
+msgid "Dark"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:78
+msgid "Dark (on light images)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:551
+msgid "Dark backgrounds and light text across the site."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:793
+msgid "Dark bar at bottom"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1113
+msgid "Dark overlay"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:551
+msgid "Dark skin"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:23 rasta-core/includes/class-settings.php:23 rasta-core/includes/theme-options-schema.php:1333
+msgid "Dashboard"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1496
+msgid "Dashboard header logo (170×45)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1335
+msgid "Dashboard icons menu"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:73
+msgid "Database version"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:291 rasta-core/includes/theme-options-schema.php:778 rasta-core/modules/billing.php:696
+msgid "Date"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:398
+msgid "Date & author"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:67
+msgid "Date:"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:111 rasta-core/includes/store-options.php:218
+msgid "Days to offer"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:82
+msgid "Debug mode"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:83 rasta-core/includes/theme-options-schema.php:351 rasta-core/includes/theme-options-schema.php:735
+msgid "Default"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:974
+msgid "Default WooCommerce thank-you content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:587
+msgid "Default buttons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:159
+msgid "Default header for all pages. Build headers in Appearance → Header builder."
+msgstr ""
+
+#: rasta-core/modules/billing.php:962
+msgid "Default payment term (days)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1261
+msgid "Default tabs"
+msgstr ""
+
+#: rasta-core/modules/billing.php:963
+#, php-format
+msgid "Default tax rate (%)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:378
+msgid "Default: AI Bot"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1417
+msgid "Defer theme and plugin scripts"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:454
+msgid "Delete"
+msgstr ""
+
+#: rasta-core/modules/billing.php:845
+msgid "Delete permanently"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:109 rasta-core/rasta-core.php:59
+msgid "Delivery schedule"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:216 rasta-core/modules/delivery.php:61
+msgid "Delivery time"
+msgstr ""
+
+#: rasta-core/modules/delivery.php:159
+msgid "Delivery time (working days)"
+msgstr ""
+
+#: rasta-core/modules/delivery.php:99 rasta-core/templates/invoice.php:86 rasta-core/templates/invoice.php:125
+msgid "Delivery time:"
+msgstr ""
+
+#: rasta-core/modules/demos.php:57
+msgid "Demo imported."
+msgstr ""
+
+#: rasta-core/rasta-core.php:84
+msgid "Demo importer"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:90 rasta-core/modules/demos.php:16 rasta-core/modules/demos.php:16 rasta-core/modules/demos.php:26
+msgid "Demos"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:59 rasta-core/modules/tickets.php:304
+msgid "Department"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:315 rasta-core/modules/tickets.php:58 rasta-core/modules/tickets.php:73 rasta-core/modules/tickets.php:73
+msgid "Departments"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:779
+msgid "Descending"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:291 rasta-core/includes/theme-options-schema.php:923 rasta-core/modules/compare.php:92 rasta-core/modules/whitelabel.php:15
+msgid "Description"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1262
+msgid "Description tab"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:290
+msgid "Desktop"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:80
+msgid "Desktop only"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:927 rasta-core/modules/compare.php:98
+msgid "Dimensions"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1140
+msgid "Disable"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1407
+msgid "Disable Gutenberg block styles"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:350
+msgid "Disabled"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:81
+msgid "Disabled (use a server cron)"
+msgstr ""
+
+#: rasta-core/modules/billing.php:438
+msgid "Discount"
+msgstr ""
+
+#: rasta-core/modules/billing.php:827
+msgid "Discount amount"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:137
+msgid "Discount:"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:706
+msgid "Display conditions"
+msgstr ""
+
+#: rasta-core/modules/billing.php:743
+#, php-format
+msgid "Document #%s"
+msgstr ""
+
+#: rasta-core/modules/billing.php:1031
+msgid "Document cancelled."
+msgstr ""
+
+#: rasta-core/modules/billing.php:1043
+msgid "Document deleted."
+msgstr ""
+
+#: rasta-core/modules/billing.php:1002
+msgid "Document saved."
+msgstr ""
+
+#: rasta-core/modules/billing.php:804
+msgid "Document type"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:171
+msgid "Documents"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:100
+msgid "Done — we will let you know when it is back in stock."
+msgstr ""
+
+#: rasta-core/modules/sliders.php:136
+msgid "Dots"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:659
+msgid "Dots color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:658
+msgid "Dots size"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:220
+msgid "Download all theme settings as a JSON file. API keys and passwords are not included."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:221
+msgid "Download settings"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:237
+msgid "Download settings file"
+msgstr ""
+
+#: rasta-core/modules/billing.php:32 rasta-core/modules/billing.php:42
+msgid "Draft"
+msgstr ""
+
+#: rasta-core/modules/billing.php:808
+msgid "Drafts are not sent to the customer and do not count as owed."
+msgstr ""
+
+#: rasta-core/modules/swatches.php:11
+msgid "Dropdown (default)"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:32
+msgid "Dropdown content (HTML block)"
+msgstr ""
+
+#: rasta-core/modules/billing.php:673
+msgid "Due date"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:112 rasta-core/includes/store-options.php:219
+msgid "Earliest day (0 = today)"
+msgstr ""
+
+#: rasta-core/modules/club.php:121
+#, php-format
+msgid "Earn 1 point for every %1$s spent. Each point is worth %2$s of wallet credit."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:124 rasta-core/includes/store-options.php:244
+msgid "Economic code / national ID"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:92
+msgid "Economic code:"
+msgstr ""
+
+#: rasta-core/modules/billing.php:688
+msgid "Edit"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:22
+msgid "Edit SMS campaign"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:79
+msgid "Elementor"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:61
+msgid "Elementor icons"
+msgstr ""
+
+#: rasta-core/rasta-core.php:83
+msgid "Elementor widgets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:720 rasta-core/includes/theme-options-schema.php:740 rasta-core/includes/theme-options-schema.php:813 rasta-core/includes/theme-options-schema.php:1087
+msgid "Elements"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:538
+msgid "Elements border radius"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:482 rasta-core/includes/theme-options-output.php:211 rasta-core/includes/theme-options-schema.php:1351 rasta-core/modules/billing.php:764
+msgid "Email"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:861
+msgid "Email marketing consent checkbox"
+msgstr ""
+
+#: rasta-core/modules/billing.php:957
+msgid "Email the customer"
+msgstr ""
+
+#: rasta-core/modules/billing.php:813
+msgid "Empty = no due date"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:253
+msgid "Empty = the privacy policy page."
+msgstr ""
+
+#: rasta-core/modules/delivery.php:163
+msgid "Empty = use the store default from Rasta → Settings."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:92
+msgid "Empty cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:957
+msgid "Empty cart text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:932
+msgid "Empty compare text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:941
+msgid "Empty wishlist text"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:368 rasta-core/modules/wallet.php:128
+msgid "Enable"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:377
+msgid "Enable automatic replies"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1470
+msgid "Enable maintenance mode"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:394
+msgid "Enable post summaries"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:386
+msgid "Enable product summaries"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:261
+msgid "Enable sticky navbar"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:402
+msgid "Enable the chatbot"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:300
+msgid "Enable the “SMS login & registration” module in Rasta → Settings."
+msgstr ""
+
+#: rasta-core/modules/wallet.php:130
+msgid "Enable wallet payments"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:81 rasta-core/includes/class-settings.php:243
+msgid "Enabled"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1363 rasta-core/modules/sliders.php:77
+msgid "End"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:440
+#, php-format
+msgid "Endpoint: %s"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:80
+msgid "Enter a valid email or mobile number."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:540
+msgid "Enter a valid mobile number."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:451
+msgid "Entities names font (post, product and category titles)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:239
+msgid "Error message"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1010
+msgid "Estimated delivery"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1012 rasta-core/modules/delivery.php:113
+msgid "Estimated delivery on product pages (working days)"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:44
+msgid "Everyone with a mobile number"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:105
+msgid "Everywhere this type applies"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:717
+msgid "Excerpt"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:719
+msgid "Excerpt length"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:718
+msgid "Excerpt length by"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:998 rasta-core/modules/layouts.php:713
+msgid "Exclude"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:234 rasta-core/includes/theme-options.php:219
+msgid "Export"
+msgstr ""
+
+#: rasta-core/modules/billing.php:551
+msgid "Export CSV"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:245
+msgid "Export a backup first — importing replaces the current settings."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:972
+msgid "Extra content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:317
+msgid "Extra content in the search panel"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:971
+msgid "Extra content type"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:79
+msgid "Fade"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:442
+msgid "Failed"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:57
+msgid "Featured"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:397
+msgid "Featured image"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:438
+msgid "Features"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:917
+msgid "Fields to compare"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:800
+msgid "Filter on page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1139
+msgid "Filter widgets height"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:800
+msgid "Filters type"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:131 rasta-core/includes/theme-options-schema.php:707
+msgid "Flat"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1362
+msgid "Follow"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:486
+msgid "Font"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:430
+msgid "Font family"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:520
+msgid "Font family names"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:489
+msgid "Font name"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:443
+msgid "Font size (px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:490
+msgid "Font weight"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1421
+msgid "Fonts and icons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:377 rasta-core/includes/theme-options-schema.php:382 rasta-core/includes/theme-options-schema.php:384 rasta-core/modules/layouts.php:79
+msgid "Footer"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:389
+msgid "Footer content"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:126 rasta-core/includes/store-options.php:263
+msgid "Footer note"
+msgstr ""
+
+#: rasta-core/modules/code.php:16
+msgid "For custom CSS use Appearance → Customize → Additional CSS."
+msgstr ""
+
+#: rasta-core/modules/billing.php:763
+msgid "For invoice SMS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:628
+msgid "Form fields border width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:617
+msgid "Form fields style"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:134
+msgid "Form logo max height"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:69
+msgid "Form logo max height (px)"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:67 rasta-core/includes/store-options.php:132
+msgid "Form title"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:612
+msgid "Forms"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:989 rasta-core/modules/gifts.php:105 rasta-core/modules/gifts.php:113
+msgid "Free"
+msgstr ""
+
+#: rasta-core/modules/gifts.php:142 rasta-core/modules/gifts.php:155
+msgid "Free gift"
+msgstr ""
+
+#: rasta-core/modules/gifts.php:13
+msgid "Free gift rules"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:985 rasta-core/rasta-core.php:74
+msgid "Free gifts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:993 rasta-core/includes/theme-options-schema.php:995
+msgid "Free shipping bar"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:99
+msgid "Free, open-source WooCommerce theme and companion plugin. No licence key needed."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:320
+msgid "Frequently asked questions"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:978 rasta-core/modules/fbt.php:17 rasta-core/modules/fbt.php:73 rasta-core/rasta-core.php:71
+msgid "Frequently bought together"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:353
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:996
+msgid "From WooCommerce free shipping method"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:106
+msgid "Front page"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:43
+msgid "Full container width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:717
+msgid "Full content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:50
+msgid "Full size"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:167
+msgid "Full width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1181
+msgid "Full width image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:773
+msgid "Full width portfolio"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1187
+msgid "Full width product page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1073
+msgid "Full-width cart bar"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:419
+msgid "Gallery"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1197
+msgid "Gallery layout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:151 rasta-core/includes/theme-options-schema.php:571
+msgid "General"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:129
+msgid "General & appearance"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:989
+msgid "Gift price text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:987
+msgid "Gift rules are managed in Products → Free gifts (module “Free gifts”)."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1515
+msgid "Global custom CSS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1534
+msgid "Global custom JS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:63
+msgid "Global styles"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:253
+#, php-format
+msgid "Go to slide %d"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:997
+msgid "Goal amount"
+msgstr ""
+
+#: rasta-core/modules/club.php:23
+msgid "Gold"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1384
+msgid "Google Map API"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1386
+msgid "Google Maps API key"
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:192
+msgid "Google did not confirm the login. Please try again."
+msgstr ""
+
+#: rasta-core/rasta-core.php:50
+msgid "Google login & reCAPTCHA"
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:190
+msgid "Google login is not available."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:190
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: rasta-core/modules/billing.php:830
+msgid "Grand total"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:698 rasta-core/includes/theme-options-schema.php:1045 rasta-core/includes/theme-options-schema.php:1288
+msgid "Grid"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1204
+msgid "Grid (two columns)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1045
+msgid "Grid / List"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:193
+msgid "Guest"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:424
+msgid "HTML and shortcodes such as [social_buttons] or [rasta_block id=\"\"] are allowed."
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:367 rasta-core/includes/elementor-widgets.php:374 rasta-core/includes/theme-options-schema.php:89 rasta-core/includes/theme-options-schema.php:187
+msgid "HTML block"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1536
+msgid "HTML snippets (analytics, chat widgets…)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:159 rasta-core/modules/layouts.php:78
+msgid "Header"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:454
+msgid "Header (navigation) font"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:180 rasta-core/includes/theme-options-schema.php:182
+msgid "Header banner"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:88
+msgid "Header builder"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:700
+msgid "Headers and footers are assigned in Appearance → Customize → Rasta. Templates are built from “Template part” widgets or [rasta_part name=\"…\"] shortcodes."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:564
+msgid "Headings color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:191
+msgid "Height"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:133
+msgid "Height (px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1244 rasta-core/includes/theme-options-schema.php:1290
+msgid "Hidden"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:855
+msgid "Hide all “Add to cart” buttons, the cart and checkout."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1310
+msgid "Hide for out-of-stock products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:212
+msgid "Hide on mobile"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:472
+msgid "Hide out-of-stock products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1120
+msgid "Hide product count on category"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:846
+msgid "Hide side cart automatically"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:876
+msgid "Hide the variation price when it equals the main price"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1131
+msgid "Hide “Sort by” dropdown"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:23
+msgid "High"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:159 rasta-core/includes/theme-options-schema.php:270
+msgid "Home page"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:455
+msgid "Home screen"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:905
+msgid "Horizontal"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:652
+msgid "Horizontal offset"
+msgstr ""
+
+#: rasta-core/modules/labels.php:36
+msgid "Hot"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:17
+msgid "Hours of inactivity before sending"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:447
+msgid "Hover color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1088
+msgid "Hover image"
+msgstr ""
+
+#: rasta-core/modules/ai.php:295
+msgid "How can I help you?"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:50
+msgid "How the choices appear on product pages. Set colours or images on each term."
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:49
+#, php-format
+msgid "I agree to the <a href=\"%s\" target=\"_blank\">privacy policy</a>."
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:50
+msgid "I agree to the privacy policy."
+msgstr ""
+
+#: rasta-core/modules/popups.php:43
+msgid "I am old enough"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:253
+msgid "I understand all Rasta settings and theme options go back to their defaults."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:718
+msgid "IDs or slugs, comma-separated"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:296
+msgid "Icon"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:45
+msgid "Icon (emoji or image URL)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:499
+msgid "Icon fonts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:513
+msgid "Icon stroke"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:504
+msgid "Icons design"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1072
+msgid "Icons on image"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:428
+msgid "Image"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:437
+msgid "Image (linked)"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:14
+msgid "Image swatches"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1494
+msgid "Images"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:706 rasta-core/includes/theme-options-schema.php:798
+msgid "Images size"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:241 rasta-core/includes/admin-pages.php:246 rasta-core/includes/theme-options.php:224 rasta-core/modules/demos.php:40
+msgid "Import"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1569 rasta-core/includes/theme-options-schema.php:1574
+msgid "Import / Export / Reset"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:25 rasta-core/includes/class-settings.php:25
+msgid "Import / export"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:231
+msgid "Import / export settings"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:230
+msgid "Import settings"
+msgstr ""
+
+#: rasta-core/modules/demos.php:30
+msgid "Importing creates pages and a menu and sets the front page. Existing content is not deleted. Text language follows the site language."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:588
+msgid "In Google Cloud Console → APIs & Services → Credentials, create an OAuth client of type “Web application”."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:897
+msgid "In product meta"
+msgstr ""
+
+#: rasta-core/modules/compare.php:87
+msgid "In stock"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1251
+msgid "In tabs"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:998 rasta-core/modules/layouts.php:713
+msgid "Include"
+msgstr ""
+
+#: rasta-core/modules/code.php:18
+msgid "Include the <script> tags. Only trusted code — it runs on every page."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:254
+msgid "Increase after changing the text to show it again to all visitors."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:194
+msgid "Increase to show the banner again to visitors who closed it."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:229
+msgid "Increase to show the popup again to visitors who closed it."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:94
+msgid "Infinite scrolling"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1075
+msgid "Info overlay"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1005
+msgid "Initial message"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:13
+msgid "Initial setup"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:406
+msgid "Input placeholder"
+msgstr ""
+
+#: rasta-core/modules/code.php:16
+msgid "Inside <head>"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:118 rasta-core/includes/store-options.php:616
+msgid "Install"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:15
+msgid "Install WooCommerce and Elementor"
+msgstr ""
+
+#: rasta-core/modules/demos.php:28
+msgid "Install and activate Elementor (free) for the full demo design. Without it, pages get simple content."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:621
+#, php-format
+msgid "Installed: %s"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:176
+msgid "Insufficient wallet balance."
+msgstr ""
+
+#: rasta-core/includes/sms.php:28
+msgid "Invalid mobile number."
+msgstr ""
+
+#: rasta-core/modules/billing.php:30 rasta-core/modules/invoices.php:11 rasta-core/modules/invoices.php:184
+msgid "Invoice"
+msgstr ""
+
+#: rasta-core/modules/billing.php:390
+#, php-format
+msgid "Invoice #%s"
+msgstr ""
+
+#: rasta-core/modules/billing.php:54
+msgid "Invoice #{number} is overdue. Balance: {balance}. {link}"
+msgstr ""
+
+#: rasta-core/modules/billing.php:55
+msgid "Invoice #{number} was cancelled."
+msgstr ""
+
+#: rasta-core/modules/billing.php:966
+msgid "Invoice SMS"
+msgstr ""
+
+#: rasta-core/modules/billing.php:55
+msgid "Invoice cancelled"
+msgstr ""
+
+#: rasta-core/modules/billing.php:51
+msgid "Invoice issued"
+msgstr ""
+
+#: rasta-core/modules/billing.php:1060
+msgid "Invoice issued from the order."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:250
+msgid "Invoice logo"
+msgstr ""
+
+#: rasta-core/modules/billing.php:462
+msgid "Invoice number:"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:119 rasta-core/includes/store-options.php:234 rasta-core/modules/billing.php:542 rasta-core/modules/billing.php:923
+msgid "Invoices"
+msgstr ""
+
+#: rasta-core/rasta-core.php:60
+msgid "Invoices, pro-forma & shipping labels"
+msgstr ""
+
+#: rasta-core/modules/persian.php:12
+msgid "Iranian toman"
+msgstr ""
+
+#: rasta-core/modules/billing.php:638
+msgid "Issue"
+msgstr ""
+
+#: rasta-core/modules/billing.php:955
+msgid "Issue an invoice for every new paid order; amounts use the WooCommerce currency."
+msgstr ""
+
+#: rasta-core/modules/billing.php:637
+msgid "Issue from order"
+msgstr ""
+
+#: rasta-core/modules/billing.php:553
+msgid "Issue invoices and pro-forma invoices, record payments and follow up on what customers owe."
+msgstr ""
+
+#: rasta-core/modules/billing.php:957
+msgid "Issue, payment, reminder and cancel notices by email (SMS is set below)."
+msgstr ""
+
+#: rasta-core/modules/billing.php:622
+msgid "Issued invoices"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:453
+msgid "Item"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:190
+msgid "Items"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:776
+msgid "Items per page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1413
+msgid "JS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:747
+msgid "Justified galleries in posts"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:99
+msgid "Keep its queued messages and send them after reactivation"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:552
+msgid "Keyboard focus outline"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1445
+msgid "LCP"
+msgstr ""
+
+#: rasta-core/modules/labels.php:89
+msgid "Label colour"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1112
+msgid "Label on image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:883
+msgid "Label shape"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:429
+msgid "Labels"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:80
+msgid "Large"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:42
+msgid "Large (900px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:735 rasta-core/includes/theme-options-schema.php:1180
+msgid "Large image"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:190
+msgid "Last activity"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:424
+#, php-format
+msgid "Last run: %1$s · Next run: %2$s"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:344
+msgid "Last update"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:156 rasta-core/includes/theme-options-schema.php:709 rasta-core/includes/theme-options-schema.php:734 rasta-core/includes/theme-options-schema.php:1252
+msgid "Layout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1061 rasta-core/modules/layouts.php:692
+msgid "Layout type"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:23
+msgid "Layouts"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:89
+msgid "Layouts & HTML blocks"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:26
+msgid "Layouts & blocks"
+msgstr ""
+
+#: rasta-core/rasta-core.php:62
+msgid "Layouts builder & HTML blocks"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1431
+msgid "Lazy load iframes (videos, maps)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1428
+msgid "Lazy loading"
+msgstr ""
+
+#: rasta-core/modules/popups.php:43
+msgid "Leave"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:95 rasta-core/includes/class-settings.php:102 rasta-core/includes/store-options.php:200 rasta-core/includes/store-options.php:337
+msgid "Leave empty to disable."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:94 rasta-core/includes/store-options.php:336
+msgid "Leave empty to disable. Placeholders: {id} {title}"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:40
+msgid "Leave empty to disable. Placeholders: {name} {order_id} {status} {total} {tracking}"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:240
+msgid "Leave empty to show the error message instead."
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:398
+msgid "Left"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:718
+msgid "Letters"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:164 rasta-core/includes/theme-options-schema.php:85 rasta-core/includes/theme-options-schema.php:513 rasta-core/includes/theme-options-schema.php:1441
+msgid "Light"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:78
+msgid "Light (on dark images)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:870
+msgid "Limit swatches on cards"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:409
+msgid "Limit window per IP (minutes)"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:444
+msgid "Line height"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:151 rasta-core/includes/store-options.php:429 rasta-core/includes/theme-options-schema.php:294 rasta-core/modules/portfolio.php:102
+msgid "Link"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:670
+msgid "Link color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:671
+msgid "Link color on hover"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:965
+msgid "Link products in order summary"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:668 rasta-core/includes/theme-options-schema.php:800
+msgid "Links"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1367
+msgid "Links to social profiles"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:699 rasta-core/includes/theme-options-schema.php:1045
+msgid "List"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1045
+msgid "List / Grid"
+msgstr ""
+
+#: rasta-core/rasta-core.php:61
+msgid "Live product search"
+msgstr ""
+
+#: rasta-core/modules/search.php:14
+msgid "Live search also shows blog posts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1416 rasta-core/modules/performance.php:18
+msgid "Load WooCommerce styles/scripts only on shop pages"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:519
+msgid "Loads https://use.typekit.net/{id}.css. Leave empty to disable."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:999
+msgid "Locations"
+msgstr ""
+
+#: rasta-core/modules/otp.php:71
+msgid "Log in"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:67 rasta-core/includes/store-options.php:132 rasta-core/modules/otp.php:60
+msgid "Log in or sign up"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:34
+msgid "Log in to get notified when it’s back in stock."
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:256
+msgid "Log in to see prices"
+msgstr ""
+
+#: rasta-core/modules/otp.php:214
+msgid "Log in with password instead"
+msgstr ""
+
+#: rasta-core/includes/sms.php:15
+msgid "Log only (testing)"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:118
+msgid "Logged-in visitors"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:119
+msgid "Logged-out visitors"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:287 rasta-core/includes/theme-options-schema.php:1328
+msgid "Login"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:123
+msgid "Login & signup"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1323
+msgid "Login / Register"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:96
+msgid "Login / register"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:168
+msgid "Login SMS"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1325
+msgid "Login page tabs"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:948
+msgid "Login required to join"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1329
+msgid "Login text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1328
+msgid "Login title"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:856
+msgid "Login to see add to cart and prices"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:174
+msgid "Login with Google"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:125
+msgid "Logo URL"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:446
+msgid "Logos & colors"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:393
+msgid "Long blog posts get a short AI summary at the top, made in the background when the post is saved."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:385
+msgid "Long product descriptions get a short AI summary above the description, made in the background when the product is saved."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:25
+msgid "Look and behaviour of every part of the site. Changes apply after saving."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:97
+msgid "Lost password"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:21
+msgid "Low"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1208
+msgid "Main image click action"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:448
+msgid "Main logo"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:457
+msgid "Main menu categories"
+msgstr ""
+
+#: rasta-core/modules/maintenance.php:14
+msgid "Maintenance"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1463 rasta-core/includes/theme-options-schema.php:1468 rasta-core/modules/maintenance.php:16 rasta-core/rasta-core.php:77
+msgid "Maintenance mode"
+msgstr ""
+
+#: rasta-core/modules/maintenance.php:72
+msgid "Maintenance mode is on"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:428
+msgid "Manage campaigns"
+msgstr ""
+
+#: rasta-core/rasta-core.php:52
+msgid "Manual invoices & billing"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:859
+msgid "Mark products as “New” for"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:860
+msgid "Marketing"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:700
+msgid "Masonry"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:75
+msgid "Max execution time"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:76
+msgid "Max upload size"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1300
+msgid "Maximum"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:78 rasta-core/includes/store-options.php:288
+msgid "Maximum cashback per order (0 = no limit)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:104
+msgid "Maximum days in the queue"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:988
+msgid "Maximum gifts per order"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:279
+msgid "Maximum top-up (0 = no limit)"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:65
+#, php-format
+msgid "Maximum top-up is %s."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:79
+msgid "Medium"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:41
+msgid "Medium (600px)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1179
+msgid "Medium image"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:31 rasta-core/rasta-core.php:63
+msgid "Mega menu"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:324
+msgid "Menu"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:778
+msgid "Menu order"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:238 rasta-core/modules/campaigns.php:120 rasta-core/modules/maintenance.php:18 rasta-core/modules/tickets.php:314
+msgid "Message"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1004
+msgid "Messages"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:408
+msgid "Messages per IP"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:88
+msgid "Messages per run"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:722
+msgid "Meta (author, date)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1001
+msgid "Mini cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1077
+msgid "Minimal"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1299
+msgid "Minimum"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:171
+msgid "Minimum height (px)"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:77 rasta-core/includes/store-options.php:287
+msgid "Minimum order for cashback"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:86 rasta-core/includes/store-options.php:298
+msgid "Minimum points to convert"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:369
+msgid "Minimum reviews before summarising"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1308
+msgid "Minimum sales to show"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:75 rasta-core/includes/store-options.php:278
+msgid "Minimum top-up"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:59
+#, php-format
+msgid "Minimum top-up is %s."
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:290 rasta-core/modules/abandoned.php:190 rasta-core/modules/billing.php:763
+msgid "Mobile"
+msgstr ""
+
+#: rasta-core/rasta-core.php:82
+msgid "Mobile app API"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:258
+msgid "Mobile bottom navbar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:565
+msgid "Mobile browser top bar color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:279
+msgid "Mobile menu"
+msgstr ""
+
+#: rasta-core/modules/otp.php:62
+msgid "Mobile number"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:80
+msgid "Mobile only"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:355
+msgid "Model"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:132 rasta-core/includes/store-options.php:258
+msgid "Modern"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:124 rasta-core/includes/class-settings.php:50
+msgid "Modules"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:624
+#, php-format
+msgid "Most compatible version: %s (tested)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:157 rasta-core/includes/theme-options-schema.php:275 rasta-core/includes/theme-options-schema.php:1318 rasta-core/modules/layouts.php:95
+msgid "My account"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:450
+msgid "My account / login / lost password"
+msgstr ""
+
+#: rasta-core/modules/billing.php:749
+msgid "Name, email or mobile…"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1430
+msgid "Native lazy loading for images"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:266
+msgid "Navbar buttons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:262
+msgid "Navbar labels"
+msgstr ""
+
+#: rasta-core/modules/labels.php:33
+msgid "New"
+msgstr ""
+
+#: rasta-core/modules/billing.php:743
+msgid "New document"
+msgstr ""
+
+#: rasta-core/modules/billing.php:550 rasta-core/modules/billing.php:644
+msgid "New invoice"
+msgstr ""
+
+#: rasta-core/modules/billing.php:56
+msgid "New invoice #{number} for {name}: {total}"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:102 rasta-core/includes/store-options.php:200 rasta-core/modules/ordersms.php:36
+msgid "New order #{order_id}: {total}"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:140
+#, php-format
+msgid "New reply to your ticket #%d"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:858
+msgid "New status"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:332
+msgid "New ticket"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:53
+msgid "Newest"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:247
+msgid "Next slide"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:897
+msgid "Next to title"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:318 rasta-core/modules/tickets.php:262
+msgid "No"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:842
+msgid "No action"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:196
+msgid "No carts yet."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:289
+msgid "No cashback for orders with a coupon"
+msgstr ""
+
+#: rasta-core/modules/billing.php:920
+msgid "No customers with issued invoices yet"
+msgstr ""
+
+#: rasta-core/modules/billing.php:643
+msgid "No documents issued yet"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:247
+msgid "No products are on sale yet."
+msgstr ""
+
+#: rasta-core/modules/compare.php:77
+msgid "No products to compare yet."
+msgstr ""
+
+#: rasta-core/includes/helpers.php:288
+msgid "No transactions yet."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:672 rasta-core/includes/theme-options-schema.php:673 rasta-core/includes/theme-options-schema.php:1089 rasta-core/includes/theme-options-schema.php:1208
+msgid "None"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:22
+msgid "Normal"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:319
+#, php-format
+msgid "Not active — recommended %s"
+msgstr ""
+
+#: rasta-core/modules/club.php:71 rasta-core/modules/club.php:75
+msgid "Not enough points to convert."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:621
+msgid "Not installed"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1561
+msgid "Not scalable"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:235
+msgid "Note shown to the customer"
+msgstr ""
+
+#: rasta-core/modules/billing.php:788
+msgid "Notes"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:240
+msgid "Nothing found."
+msgstr ""
+
+#: rasta-core/modules/billing.php:676
+msgid "Nothing matches."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:301
+msgid "Nothing was reset."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:637
+msgid "Notices"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:54
+msgid "Notify me"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:65 rasta-core/includes/elementor-widgets.php:219
+msgid "Number of products"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:447
+msgid "Number of projects"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:39
+msgid "Occasion (every year on a date)"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:102
+msgid "Occasion campaign: sent every year on this month and day (the year is ignored)."
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:102
+msgid "Occasion date"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:82
+msgid "Off"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1153
+msgid "Off-canvas panel"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:272
+msgid "Off-canvas sidebar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:110
+msgid "Off-canvas sidebar on desktop"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:227
+msgid "Offer ends (used when a product has no sale end date)"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:214
+msgid "Offers"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:104
+msgid "Older queued messages are cancelled (e.g. expired offers). 0 = no limit."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:82
+msgid "On"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1535
+msgid "On document ready"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:54
+msgid "On sale"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:184
+msgid "On the login and register forms. Administrators still log in with their password."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1252
+msgid "One column"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:316
+msgid "One group per line: word = synonym, synonym."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1089
+msgid "One line"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:315
+msgid "One per line. Shown under the search field."
+msgstr ""
+
+#: rasta-core/modules/billing.php:964
+msgid "One per line; offered when you record a payment."
+msgstr ""
+
+#: rasta-core/modules/gifts.php:13
+msgid "One rule per line: cart subtotal|gift product ID, e.g. 2000000|45. Empty = off."
+msgstr ""
+
+#: rasta-core/modules/billing.php:954
+msgid "Online payment"
+msgstr ""
+
+#: rasta-core/modules/billing.php:368
+#, php-format
+msgid "Online payment, order #%s"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:940
+msgid "Only for logged-in users"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1407
+msgid "Only if you never use the block editor on the front end."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:202 rasta-core/modules/popups.php:21
+msgid "Only on the front page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:448
+msgid "Only the font weights you select are loaded. Vazirmatn is bundled; add more fonts under “Custom fonts”."
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:179
+msgid "Open"
+msgstr ""
+
+#: rasta-core/modules/ai.php:300
+msgid "Open chat"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:841
+msgid "Open side cart"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:38
+msgid "Optimise images"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:618
+msgid "Optional"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:313
+msgid "Options"
+msgstr ""
+
+#: rasta-core/modules/maintenance.php:19
+msgid "Or show an HTML block"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1278
+msgid "Or text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:779 rasta-core/modules/tickets.php:435
+msgid "Order"
+msgstr ""
+
+#: rasta-core/modules/billing.php:340
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:99 rasta-core/includes/store-options.php:226
+msgid "Order SMS"
+msgstr ""
+
+#: rasta-core/rasta-core.php:57
+msgid "Order SMS notifications"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:778
+msgid "Order by"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:248
+msgid "Order invoice"
+msgstr ""
+
+#: rasta-core/modules/billing.php:1053
+msgid "Order not found."
+msgstr ""
+
+#: rasta-core/templates/invoice.php:66
+msgid "Order number:"
+msgstr ""
+
+#: rasta-core/modules/delivery.php:147
+#, php-format
+msgid "Order today, get it by %s"
+msgstr ""
+
+#: rasta-core/rasta-core.php:58
+msgid "Order tracking code"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:181
+msgid "Ordered"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:48
+msgid "Ordered in the last N days"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:211
+msgid "Orders & shipping"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1451 rasta-core/includes/theme-options-schema.php:1547 rasta-core/includes/theme-options-schema.php:1552 rasta-core/includes/theme-options-schema.php:1556
+msgid "Other"
+msgstr ""
+
+#: rasta-core/modules/compare.php:87
+msgid "Out of stock"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:555
+msgid "Outline color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:508
+msgid "Outline icons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:553
+msgid "Outline style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:554
+msgid "Outline width"
+msgstr ""
+
+#: rasta-core/modules/billing.php:629
+msgid "Outstanding"
+msgstr ""
+
+#: rasta-core/modules/billing.php:41 rasta-core/modules/billing.php:630 rasta-core/modules/billing.php:923
+msgid "Overdue"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:74
+msgid "PHP memory limit"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:72
+msgid "PHP version"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:143 rasta-core/includes/theme-options-schema.php:604
+msgid "Padding"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1554
+msgid "Page builder"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:62
+msgid "Page builder for demos, layouts and HTML blocks"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:602
+msgid "Page builder for demos, layouts and HTML blocks."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:336 rasta-core/includes/theme-options-schema.php:341 rasta-core/includes/theme-options-schema.php:1144
+msgid "Page title"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:346
+msgid "Page title design"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:356
+msgid "Page title size"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:253
+msgid "Page with details"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:569
+msgid "Pages background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:657 rasta-core/includes/theme-options-schema.php:712 rasta-core/includes/theme-options-schema.php:777 rasta-core/includes/theme-options-schema.php:1051
+msgid "Pagination"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:92
+msgid "Pagination links"
+msgstr ""
+
+#: rasta-core/modules/billing.php:40 rasta-core/modules/billing.php:445 rasta-core/modules/billing.php:923
+msgid "Paid"
+msgstr ""
+
+#: rasta-core/modules/billing.php:348
+msgid "Paid with the order"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:39
+msgid "Panel width"
+msgstr ""
+
+#: rasta-core/modules/billing.php:39
+msgid "Partly paid"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:57 rasta-core/includes/store-options.php:73
+msgid "Password"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:590
+msgid "Paste the Client ID and Client secret below, save, then turn the button on."
+msgstr ""
+
+#: rasta-core/templates/invoice.php:58
+msgid "Pay online"
+msgstr ""
+
+#: rasta-core/includes/class-wallet-blocks.php:30 rasta-core/modules/wallet.php:120 rasta-core/modules/wallet.php:136
+msgid "Pay with wallet"
+msgstr ""
+
+#: rasta-core/modules/billing.php:811
+msgid "Payment due date"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:174
+#, php-format
+msgid "Payment for order #%s"
+msgstr ""
+
+#: rasta-core/modules/billing.php:695
+msgid "Payment method"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:124
+msgid "Payment method:"
+msgstr ""
+
+#: rasta-core/modules/billing.php:964
+msgid "Payment methods"
+msgstr ""
+
+#: rasta-core/modules/billing.php:52
+msgid "Payment of {amount} for invoice #{number} received. Balance: {balance}"
+msgstr ""
+
+#: rasta-core/modules/billing.php:52
+msgid "Payment recorded"
+msgstr ""
+
+#: rasta-core/modules/billing.php:1018
+msgid "Payment recorded."
+msgstr ""
+
+#: rasta-core/modules/billing.php:789
+msgid "Payment terms, account number, a note for the customer…"
+msgstr ""
+
+#: rasta-core/modules/billing.php:793
+msgid "Payments"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1400 rasta-core/modules/performance.php:13
+msgid "Performance"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:36
+msgid "Performance and launch"
+msgstr ""
+
+#: rasta-core/rasta-core.php:79
+msgid "Performance tweaks"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:766
+msgid "Permalinks are refreshed automatically after saving."
+msgstr ""
+
+#: rasta-core/rasta-core.php:48
+msgid "Persian WooCommerce (Toman, Jalali)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:481
+msgid "Phone"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:77
+msgid "Phone:"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1208
+msgid "Photo popup"
+msgstr ""
+
+#: rasta-core/modules/billing.php:748
+msgid "Pick a store customer (optional)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:980
+msgid "Pick bundle products in the product data box (“Frequently bought together”). Module: Rasta → Settings → Modules."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:621
+msgid "Pill"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:630
+msgid "Placeholder color"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:66 rasta-core/includes/store-options.php:170
+msgid "Placeholders: {code} {site}"
+msgstr ""
+
+#: rasta-core/modules/billing.php:967
+msgid "Placeholders: {name} {number} {total} {balance} {amount} {due} {link} {site}. Uses the SMS panel provider."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:205
+msgid "Placeholders: {name} {order_id} {total} {status} {site}. Leave empty to send nothing for that status."
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:121
+msgid "Placeholders: {name} {site}. Customers who turned off promotional SMS in their account are skipped."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:950 rasta-core/modules/waitlist.php:14
+msgid "Placeholders: {product} {link}. The same text is e-mailed."
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:18
+msgid "Placeholders: {site} {link} {total}"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1241
+msgid "Plain"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:76
+msgid "Please accept the privacy policy."
+msgstr ""
+
+#: rasta-core/modules/delivery.php:76
+msgid "Please choose a delivery time."
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:261
+msgid "Please confirm you are not a robot."
+msgstr ""
+
+#: rasta-core/modules/otp.php:90
+msgid "Please enter a valid mobile number."
+msgstr ""
+
+#: rasta-core/modules/tickets.php:181
+msgid "Please fill in the subject and message."
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:72
+msgid "Please log in first."
+msgstr ""
+
+#: rasta-core/modules/tickets.php:368
+msgid "Please log in to see your tickets."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:109 rasta-core/includes/store-options.php:492 rasta-core/includes/store-options.php:497
+msgid "Plugins"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:294
+msgid "Points & levels"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:88 rasta-core/includes/store-options.php:300
+msgid "Points for Gold level"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:87 rasta-core/includes/store-options.php:299
+msgid "Points for Silver level"
+msgstr ""
+
+#: rasta-core/modules/club.php:41
+#, php-format
+msgid "Points for order #%s"
+msgstr ""
+
+#: rasta-core/modules/club.php:132
+msgid "Points history"
+msgstr ""
+
+#: rasta-core/modules/club.php:52
+#, php-format
+msgid "Points reversed for order #%s"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:315
+msgid "Popular search requests"
+msgstr ""
+
+#: rasta-core/modules/search.php:199
+msgid "Popular:"
+msgstr ""
+
+#: rasta-core/modules/popups.php:17
+msgid "Popup content (HTML block)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:205
+msgid "Popup content (used when no HTML block is selected)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:225
+msgid "Popup delay"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:210
+msgid "Popup padding"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:252 rasta-core/modules/popups.php:18
+msgid "Popup text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:229
+msgid "Popup version"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:209
+msgid "Popup width"
+msgstr ""
+
+#: rasta-core/modules/popups.php:14
+msgid "Popups"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:436 rasta-core/includes/elementor-widgets.php:443 rasta-core/includes/theme-options-schema.php:579 rasta-core/includes/theme-options-schema.php:756
+msgid "Portfolio"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:770 rasta-core/modules/layouts.php:84
+msgid "Portfolio archive"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:580
+msgid "Portfolio archive background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:764
+msgid "Portfolio page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1363
+msgid "Position"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:236
+msgid "Positive to credit, negative to debit."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:394
+msgid "Post & project"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:114
+msgid "Post categories (IDs or slugs)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:735
+msgid "Post design"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:716
+msgid "Post options"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:115
+msgid "Post tags (IDs or slugs)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:724
+msgid "Post text"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:391
+msgid "Post text summary"
+msgstr ""
+
+#: rasta-core/modules/tracking.php:44
+msgid "Postal tracking code:"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:76
+msgid "Postcode:"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:717
+msgid "Posts excerpt"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:411
+msgid "Posts grid"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:742
+msgid "Posts navigation"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1061
+msgid "Predefined"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:429
+msgid "Prefooter"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:431
+msgid "Prefooter content"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:432
+msgid "Prefooter text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1447
+msgid "Preload the LCP image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1424
+msgid "Preload the main font file"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1435 rasta-core/includes/theme-options-schema.php:1438
+msgid "Preloader"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1440
+msgid "Preloader background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1441
+msgid "Preloader color scheme"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1447
+msgid "Preloads the featured image of the current post or product with high priority."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:401
+msgid "Previous / next"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:158
+msgid "Previous page"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:247
+msgid "Previous slide"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:874 rasta-core/includes/theme-options-schema.php:921 rasta-core/modules/compare.php:80 rasta-core/modules/layouts.php:422
+msgid "Price"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:441
+msgid "Price history chart"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:163
+msgid "Prices are valid for 24 hours."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:450 rasta-core/includes/theme-options-schema.php:561
+msgid "Primary color"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:57
+msgid "Print"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:204
+msgid "Print pro-forma invoice"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1276 rasta-core/modules/tickets.php:307 rasta-core/modules/tickets.php:431 rasta-core/modules/tickets.php:463
+msgid "Priority"
+msgstr ""
+
+#: rasta-core/modules/popups.php:60
+msgid "Privacy policy"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:949
+msgid "Privacy policy checkbox"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:184
+msgid "Pro-forma"
+msgstr ""
+
+#: rasta-core/modules/billing.php:31 rasta-core/modules/invoices.php:12 rasta-core/modules/invoices.php:147
+msgid "Pro-forma invoice"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:105
+msgid "Product"
+msgstr ""
+
+#: rasta-core/modules/billing.php:771 rasta-core/modules/billing.php:776
+msgid "Product / service"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1029 rasta-core/includes/theme-options-schema.php:1034
+msgid "Product archive"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1059
+msgid "Product box"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:436
+msgid "Product card"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:90
+msgid "Product card (loop item)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1062
+msgid "Product card layout"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:110
+msgid "Product categories (IDs or slugs)"
+msgstr ""
+
+#: rasta-core/rasta-core.php:67
+msgid "Product compare"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1192
+msgid "Product gallery"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1066
+msgid "Product hover style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:963
+msgid "Product image in order summary"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:880
+msgid "Product labels"
+msgstr ""
+
+#: rasta-core/rasta-core.php:70
+msgid "Product labels (new, hot, out of stock, custom)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1244
+msgid "Product meta position"
+msgstr ""
+
+#: rasta-core/modules/whitelabel.php:14
+msgid "Product name"
+msgstr ""
+
+#: rasta-core/modules/billing.php:776
+msgid "Product or service name"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1174
+msgid "Product page layout"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:365
+msgid "Product review summary"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:466
+msgid "Product slider"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:463
+msgid "Product sliders"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:111
+msgid "Product tags (IDs or slugs)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:383
+msgid "Product text summary"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:112
+msgid "Product types (simple, variable, grouped, external)"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:44 rasta-core/includes/store-options.php:471
+msgid "Products"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:89
+msgid "Products archive"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:574
+msgid "Products archive background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1084
+msgid "Products background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1083
+msgid "Products border"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1082
+msgid "Products color scheme"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1046
+msgid "Products columns (desktop)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1048
+msgid "Products columns (mobile)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1047
+msgid "Products columns (tablet)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1050
+msgid "Products equal height"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:37 rasta-core/includes/theme-options-schema.php:1043
+msgid "Products grid"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:444
+msgid "Products grid (current archive)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1238
+msgid "Products navigation (previous / next)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1055
+msgid "Products pagination"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1052
+msgid "Products per page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1053
+msgid "Products per page links"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1054
+msgid "Products per page variations"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1086
+msgid "Products shadow"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1288
+msgid "Products view"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:18
+msgid "Project"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:765
+msgid "Project URL slug"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:35
+msgid "Project categories"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:116
+msgid "Project categories (IDs or slugs)"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:36
+msgid "Project category"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:404 rasta-core/modules/portfolio.php:116
+msgid "Project details"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:122
+msgid "Project link"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:809
+msgid "Project name in page title"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:783
+msgid "Project options"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:17
+msgid "Projects"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:412
+msgid "Projects grid"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:787
+msgid "Projects hover style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:814
+msgid "Projects navigation"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:129
+msgid "Promo banner"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:198 rasta-core/includes/theme-options-schema.php:201
+msgid "Promo popup"
+msgstr ""
+
+#: rasta-core/rasta-core.php:76
+msgid "Promo popup, cookie notice & age verification"
+msgstr ""
+
+#: rasta-core/modules/popups.php:16
+msgid "Promotional popup"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:54 rasta-core/includes/store-options.php:70
+msgid "Provider"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:745
+msgid "Published date"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:726
+msgid "Published date badge"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:437
+msgid "Put a campaign’s failed or cancelled messages back in the queue. Sent messages are never repeated."
+msgstr ""
+
+#: rasta-core/modules/billing.php:771 rasta-core/modules/billing.php:777 rasta-core/templates/invoice.php:105
+msgid "Qty"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:847
+msgid "Quantity input in side cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1090
+msgid "Quantity input on product"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:323 rasta-core/includes/store-options.php:326 rasta-core/includes/store-options.php:416 rasta-core/includes/store-options.php:418
+msgid "Question"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:126 rasta-core/modules/campaigns.php:422
+#, php-format
+msgid "Queued %1$d · Sent %2$d · Failed %3$d · Cancelled %4$d"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:163
+msgid "Queued / sent / failed"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:108
+msgid "Quick operations"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:867
+msgid "Quick shop for variable products"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:404 rasta-core/includes/theme-options-schema.php:903 rasta-core/modules/quickview.php:14 rasta-core/rasta-core.php:68
+msgid "Quick view"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:905
+msgid "Quick view layout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:906
+msgid "Quick view width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:778
+msgid "Random"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1298
+msgid "Random range"
+msgstr ""
+
+#: rasta-core/modules/elementor.php:14
+msgid "Rasta"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:78
+msgid "Rasta Core"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:56
+msgid "Rasta Core styles"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:310
+msgid "Rasta test message"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:273
+msgid "Rasta: delivery scheduling and most Iranian payment gateways need the classic checkout. Your checkout page uses the Checkout block."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:922 rasta-core/modules/compare.php:83 rasta-core/modules/layouts.php:421 rasta-core/modules/layouts.php:440
+msgid "Rating"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1253
+msgid "Rating summary"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:725
+msgid "Read more button"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:413
+msgid "Ready questions"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1298
+msgid "Real"
+msgstr ""
+
+#: rasta-core/modules/billing.php:625
+msgid "Received"
+msgstr ""
+
+#: rasta-core/modules/recent.php:29
+msgid "Recently viewed"
+msgstr ""
+
+#: rasta-core/rasta-core.php:72
+msgid "Recently viewed products"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:73
+msgid "Recipient"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:618
+msgid "Recommended"
+msgstr ""
+
+#: rasta-core/modules/billing.php:691
+msgid "Record payment"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1018
+msgid "Recovery reminders are sent by the “Abandoned cart” module (Rasta → Settings → Modules)."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:883
+msgid "Rectangle"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:291 rasta-core/includes/store-options.php:153
+msgid "Redirect after login"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1231
+msgid "Redirect to"
+msgstr ""
+
+#: rasta-core/modules/billing.php:697 rasta-core/modules/billing.php:697
+msgid "Reference / note"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:195
+#, php-format
+msgid "Refund for order #%s"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1326
+msgid "Register"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:148
+msgid "Register & after login"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1327
+msgid "Register text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1326
+msgid "Register title"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:52
+msgid "Registered but never ordered"
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:195
+msgid "Registration is closed. Only existing customers can log in with Google."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:513
+msgid "Regular"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1285
+msgid "Related and upsells"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:310
+msgid "Related order"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:744 rasta-core/modules/layouts.php:403
+msgid "Related posts"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:433
+msgid "Related products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1287
+msgid "Related products count (0 = hide)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:815 rasta-core/modules/layouts.php:405 rasta-core/modules/portfolio.php:234
+msgid "Related projects"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:75
+msgid "Related projects on project pages"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1021
+msgid "Reminder SMS"
+msgstr ""
+
+#: rasta-core/modules/billing.php:54
+msgid "Reminder after the due date"
+msgstr ""
+
+#: rasta-core/modules/billing.php:53
+msgid "Reminder before the due date"
+msgstr ""
+
+#: rasta-core/modules/billing.php:53
+msgid "Reminder: invoice #{number} ({balance}) is due on {due}. {link}"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:466 rasta-core/modules/compare.php:133 rasta-core/modules/layouts.php:719
+msgid "Remove"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:964
+msgid "Remove button in order summary"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1415 rasta-core/modules/performance.php:17
+msgid "Remove jQuery Migrate on the front end"
+msgstr ""
+
+#: rasta-core/modules/billing.php:780
+msgid "Remove row"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1453 rasta-core/modules/performance.php:15
+msgid "Remove the emoji script"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1454 rasta-core/modules/performance.php:16
+msgid "Remove the oEmbed discovery script"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:65 rasta-core/includes/store-options.php:131
+msgid "Replace the My Account login form"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1488
+msgid "Replaces “Rasta” in menus and page titles."
+msgstr ""
+
+#: rasta-core/modules/whitelabel.php:14
+msgid "Replaces “Rasta” in the admin menu, plugin and theme lists. Empty = Rasta."
+msgstr ""
+
+#: rasta-core/modules/tickets.php:419
+msgid "Reply"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:378
+msgid "Reply author name"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:442
+msgid "Requeue"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:437
+msgid "Requeue messages"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:115 rasta-core/includes/store-options.php:222
+msgid "Required at checkout"
+msgstr ""
+
+#: rasta-core/modules/demos.php:35
+msgid "Requires WooCommerce."
+msgstr ""
+
+#: rasta-core/includes/helpers.php:401
+msgid "Resend code"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:400
+#, php-format
+msgid "Resend in %s s"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:250 rasta-core/includes/theme-options.php:233
+msgid "Reset"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:237
+msgid "Reset all settings"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:159
+msgid "Reset checklist"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:254
+msgid "Reset settings"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:445
+msgid "Result count"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:307
+msgid "Results"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:90
+msgid "Retry failed messages"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:234
+msgid "Return every theme setting to its default value. This cannot be undone; export first if unsure."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1249
+msgid "Reviews"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1251
+msgid "Reviews location"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1264
+msgid "Reviews tab"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:398
+msgid "Right"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:133
+msgid "Round"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:134 rasta-core/includes/theme-options-schema.php:622 rasta-core/includes/theme-options-schema.php:883
+msgid "Rounded"
+msgstr ""
+
+#: rasta-core/modules/billing.php:769
+msgid "Rows"
+msgstr ""
+
+#: rasta-core/modules/billing.php:826
+msgid "Rows total"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:466 rasta-core/includes/theme-options-schema.php:597
+msgid "Rule"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:428
+msgid "Run the engine now"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:359
+msgid "SEO"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:848 rasta-core/includes/theme-options-schema.php:924 rasta-core/modules/compare.php:89 rasta-core/modules/layouts.php:426
+msgid "SKU"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:279 rasta-core/includes/theme-options-output.php:294
+msgid "SKU:"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:20
+msgid "SMS campaign"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:19
+msgid "SMS campaigns"
+msgstr ""
+
+#: rasta-core/rasta-core.php:51
+msgid "SMS campaigns (sales, smart, occasions)"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:52
+msgid "SMS gateway"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:63
+msgid "SMS login"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:138
+msgid "SMS login & OTP"
+msgstr ""
+
+#: rasta-core/rasta-core.php:49
+msgid "SMS login & registration"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:280
+msgid "SMS login form"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:442
+msgid "SMS login in the app"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:126
+msgid "SMS one-time-code login and registration."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:61
+msgid "SMS panel"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:64
+msgid "SMS provider account used by login codes, order, ticket, waitlist and cart messages."
+msgstr ""
+
+#: rasta-core/includes/sms.php:120
+msgid "SMS provider rejected the message."
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:180
+msgid "SMS sent"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:18
+msgid "SMS text"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:102 rasta-core/includes/store-options.php:200
+msgid "SMS to admin on new order"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:95 rasta-core/includes/store-options.php:337
+msgid "SMS to admin on new ticket/reply"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:94 rasta-core/includes/store-options.php:336
+msgid "SMS to customer on staff reply"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:37
+#, php-format
+msgid "SMS when order is “%s”"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:103 rasta-core/includes/store-options.php:201
+msgid "SMS with the postal tracking code"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:31
+msgid "SMS, login, orders, billing, customer club, support, AI and app settings. Changes apply after saving."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1093 rasta-core/includes/theme-options-schema.php:1243
+msgid "Sale countdown timer"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:37
+msgid "Sales campaign (send once)"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:101
+msgid "Sales campaign. Empty = as soon as it is activated. Site time zone."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1304 rasta-core/includes/theme-options-schema.php:1307
+msgid "Sales counter"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:128
+msgid "Save changes"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:159
+msgid "Save checklist"
+msgstr ""
+
+#: rasta-core/modules/billing.php:832
+msgid "Save document"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:567
+msgid "Save first."
+msgstr ""
+
+#: rasta-core/modules/billing.php:697
+msgid "Save payment"
+msgstr ""
+
+#: rasta-core/modules/billing.php:977
+msgid "Save settings"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1561
+msgid "Scalable"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1533
+msgid "Scripts are saved only for users allowed to post unfiltered HTML."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1138
+msgid "Scroll for long filter widgets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1037
+msgid "Scroll to top after AJAX"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:174
+msgid "Scroll to top button"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:661
+msgid "Scrollbar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:663
+msgid "Scrollbar background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:664
+msgid "Scrollbar handle color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:662
+msgid "Scrollbar height"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:277 rasta-core/includes/theme-options-schema.php:304 rasta-core/modules/billing.php:658
+msgid "Search"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:308
+msgid "Search by product SKU"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:311
+msgid "Search by product attributes"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:309
+msgid "Search by product categories"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:310
+msgid "Search by product tags"
+msgstr ""
+
+#: rasta-core/modules/fbt.php:18
+msgid "Search for a product…"
+msgstr ""
+
+#: rasta-core/modules/billing.php:658
+msgid "Search number, customer, mobile or email…"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:117
+msgid "Search results"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:88
+msgid "Search settings"
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:88
+msgid "Search settings…"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:42
+msgid "Search tickets"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:451 rasta-core/includes/theme-options-schema.php:562
+msgid "Secondary color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:452
+msgid "Secondary font (.font-alt)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:449
+msgid "Secondary logo"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:192
+msgid "Secret key"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:188
+msgid "Security (reCAPTCHA)"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:90
+msgid "Seller"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:122 rasta-core/includes/store-options.php:242
+msgid "Seller address"
+msgstr ""
+
+#: rasta-core/modules/billing.php:960
+msgid "Seller details"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:239
+msgid "Seller info"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:121 rasta-core/includes/store-options.php:241 rasta-core/modules/billing.php:959
+msgid "Seller name"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:123 rasta-core/includes/store-options.php:243
+msgid "Seller phone"
+msgstr ""
+
+#: rasta-core/modules/ai.php:302
+msgid "Send"
+msgstr ""
+
+#: rasta-core/modules/tracking.php:15
+msgid "Send SMS to customer"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:523
+msgid "Send a test SMS"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:101
+msgid "Send at"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1019
+msgid "Send cart recovery SMS"
+msgstr ""
+
+#: rasta-core/modules/otp.php:65
+msgid "Send code"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:502
+msgid "Send me news and offers by email"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:493
+msgid "Send me offers and news by SMS"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:16
+msgid "Send recovery SMS"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:271
+msgid "Send reply"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:528
+msgid "Send test"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:295
+msgid "Send test SMS"
+msgstr ""
+
+#: rasta-core/templates/invoice.php:80
+msgid "Sender"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:58 rasta-core/includes/store-options.php:74
+msgid "Sender number"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:87
+msgid "Sending engine"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:79
+msgid "Sending engine & campaigns"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:188
+msgid "Sending is off — turn it on in Settings → Abandoned carts."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:524
+msgid "Sends a short test message with the saved provider settings."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:87
+msgid "Sends queued campaign messages every 5 minutes. Turn off to pause all campaigns."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:103
+msgid "Sent when you tick “Send SMS” in the order’s tracking box."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:649
+msgid "Separate"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1251
+msgid "Separate section"
+msgstr ""
+
+#: rasta-core/modules/ai.php:15
+msgid "Set the AI base URL and API key first."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:565
+msgid "Sets the theme-color meta tag."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:85 rasta-core/includes/class-settings.php:24 rasta-core/includes/class-settings.php:24 rasta-core/includes/theme-options-schema.php:192
+msgid "Settings"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:435
+msgid "Settings a mobile app reads from the REST endpoint below. Needs the “Mobile app API” module."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:292 rasta-core/includes/theme-options.php:74
+msgid "Settings imported."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:309
+msgid "Settings reset to defaults."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:73 rasta-core/modules/billing.php:1088
+msgid "Settings saved."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:96
+msgid "Settings sections"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:179
+msgid "Setup guide"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:708
+msgid "Shadow"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1186
+msgid "Shadow on summary block"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1362
+msgid "Share"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:741 rasta-core/includes/theme-options-schema.php:1245 rasta-core/includes/theme-options-schema.php:1371 rasta-core/modules/layouts.php:406
+msgid "Share buttons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:221 rasta-core/includes/theme-options-schema.php:1351
+#, php-format
+msgid "Share in %s"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:13
+msgid "Shipping label"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:573 rasta-core/includes/theme-options-schema.php:824 rasta-core/includes/theme-options-schema.php:829 rasta-core/modules/gifts.php:12
+msgid "Shop"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:109
+msgid "Shop and product archives"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1124
+msgid "Shop filters"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:447
+msgid "Shop filters (widgets)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1153
+msgid "Shop filters / sidebar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1126
+msgid "Shop filters area above products"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:147
+msgid "Shop now"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:271
+msgid "Shop page"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:443
+msgid "Shop pages"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1045
+msgid "Shop products view"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1146
+msgid "Shop title"
+msgstr ""
+
+#: rasta-core/modules/labels.php:82
+msgid "Short badge text, e.g. “Limited”."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1239 rasta-core/modules/layouts.php:423
+msgid "Short description"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:763 rasta-core/modules/sliders.php:159
+msgid "Shortcode"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:701
+msgid "Shortcode:"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:49 rasta-core/includes/elementor-widgets.php:339
+msgid "Show"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1096
+msgid "Show SKU"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:853
+msgid "Show SKU in customer emails"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:849
+msgid "Show SKU in mini cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:852
+msgid "Show SKU in order details"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:850
+msgid "Show SKU on cart page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:851
+msgid "Show SKU on checkout page"
+msgstr ""
+
+#: rasta-core/modules/popups.php:19
+msgid "Show after N seconds"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:227
+msgid "Show after number of page views"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:226
+msgid "Show after scrolling"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:228
+msgid "Show again after"
+msgstr ""
+
+#: rasta-core/modules/popups.php:20
+msgid "Show again after N days"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:312
+msgid "Show blog posts in results"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:896
+msgid "Show brand on single product"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:898
+msgid "Show brand tab"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:367
+msgid "Show breadcrumbs"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:933 rasta-core/includes/theme-options-schema.php:942
+msgid "Show button on product cards"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:799
+msgid "Show categories filters"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1557
+msgid "Show comments on pages"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:251
+msgid "Show cookies info"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:886
+msgid "Show discount percentage"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1098
+msgid "Show empty star rating"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:872 rasta-core/modules/swatches.php:34
+msgid "Show every variation attribute as buttons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1325
+msgid "Show login and register forms as tabs instead of two columns."
+msgstr ""
+
+#: rasta-core/modules/sliders.php:80
+msgid "Show on"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:875
+msgid "Show only the lowest price (no range)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1039
+msgid "Show out-of-stock products at the end"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:840
+msgid "Show popup"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:216
+msgid "Show popup after"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1095
+msgid "Show product brands"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1094
+msgid "Show product categories"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1097
+msgid "Show reviews count"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:873
+msgid "Show selected option name"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:68 rasta-core/includes/store-options.php:133
+msgid "Show site name next to the form logo"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1335
+msgid "Show the account sections as icon tiles on the dashboard."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1493
+msgid "Show the demos page"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:290
+msgid "Show the expected cashback in cart and checkout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:110
+msgid "Show the sidebar in a slide-in panel opened by a button."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:907
+msgid "Show variations in quick view"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:184
+msgid "Show “Continue with Google”"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1209
+msgid "Show “click to enlarge” icon"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:405
+msgid "Shown when the chat opens, before the conversation starts."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1074
+msgid "Side icons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1115
+msgid "Side list"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:107 rasta-core/includes/theme-options-schema.php:1151
+msgid "Sidebar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:75 rasta-core/includes/theme-options-schema.php:1153
+msgid "Sidebar at end"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:74 rasta-core/includes/theme-options-schema.php:1153
+msgid "Sidebar at start"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:108 rasta-core/includes/theme-options-schema.php:1170
+msgid "Sidebar position"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:109 rasta-core/includes/theme-options-schema.php:1154
+msgid "Sidebar size"
+msgstr ""
+
+#: rasta-core/modules/club.php:26
+msgid "Silver"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:731 rasta-core/modules/layouts.php:81
+msgid "Single post"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:578
+msgid "Single post background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1003 rasta-core/includes/theme-options-schema.php:1163 rasta-core/includes/theme-options-schema.php:1168 rasta-core/modules/layouts.php:88
+msgid "Single product"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:575
+msgid "Single product background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:805 rasta-core/modules/layouts.php:83
+msgid "Single project"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:581
+msgid "Single project background"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:91
+msgid "Site Health"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:572
+msgid "Site background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:173
+msgid "Site custom width"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:191
+msgid "Site key"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:163
+msgid "Site width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:787 rasta-core/includes/theme-options-output.php:809 rasta-core/includes/theme-options-output.php:810
+msgid "Size guide"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:857
+msgid "Size guides"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:458 rasta-core/modules/sliders.php:18
+msgid "Slide"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:91
+msgid "Slide settings"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:79
+msgid "Slide up"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:403 rasta-core/includes/elementor-widgets.php:410 rasta-core/includes/elementor-widgets.php:414 rasta-core/includes/store-options.php:458
+msgid "Slider"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:33 rasta-core/modules/sliders.php:50 rasta-core/modules/sliders.php:50 rasta-core/rasta-core.php:64
+msgid "Sliders"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:17
+msgid "Slides"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1455 rasta-core/modules/performance.php:19
+msgid "Slow the admin heartbeat to 60 seconds"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:78
+msgid "Small"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1178
+msgid "Small image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:701
+msgid "Small images"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:38
+msgid "Smart campaign (keeps finding new matching customers)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:89
+msgid "Smart campaigns look for new customers every (hours)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1390
+msgid "Social authentication"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:484
+msgid "Social links come from Theme settings → Social profiles."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1392
+msgid "Social login (Google, Facebook) is not included yet. Customers log in with an SMS code (Store tools → Login & signup)."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1354 rasta-core/includes/theme-options-schema.php:1359
+msgid "Social profiles"
+msgstr ""
+
+#: rasta-core/modules/labels.php:39
+msgid "Sold out"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:509
+msgid "Solid icons"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:220
+msgid "Some time"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:398 rasta-core/modules/club.php:81
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: rasta-core/modules/ai.php:303 rasta-core/modules/ai.php:356
+msgid "Sorry, something went wrong. Please try again."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:446
+msgid "Sorting"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:711
+msgid "Space between posts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1049
+msgid "Space between products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:775
+msgid "Space between projects"
+msgstr ""
+
+#: rasta-core/modules/popups.php:50
+msgid "Special offer"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:107
+msgid "Specific pages (IDs)"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:108
+msgid "Specific products/posts/projects (IDs)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:623
+msgid "Square"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1071 rasta-core/includes/theme-options-schema.php:1290
+msgid "Standard"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1363 rasta-core/modules/sliders.php:77
+msgid "Start"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:190 rasta-core/modules/billing.php:673 rasta-core/modules/campaigns.php:95 rasta-core/modules/tickets.php:344
+msgid "Status"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1217
+msgid "Sticky add to cart"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1155
+msgid "Sticky filters button on mobile"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:404
+msgid "Sticky footer (revealed on scroll)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1362
+msgid "Sticky links type"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:321
+msgid "Sticky navigation"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1185
+msgid "Sticky product summary"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1361
+msgid "Sticky social links"
+msgstr ""
+
+#: rasta-core/modules/billing.php:629
+msgid "Still to be collected from customers"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:425
+msgid "Stock"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1092 rasta-core/includes/theme-options-schema.php:1242
+msgid "Stock progress bar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1091
+msgid "Stock status"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1241
+msgid "Stock status design"
+msgstr ""
+
+#: rasta-core/modules/ai.php:296
+msgid "Store assistant"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:27
+msgid "Store configuration"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:60
+msgid "Store engine (required for shop features)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:603
+msgid "Store engine (required for shop features)."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:434
+msgid "Store notices"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:147
+#, php-format
+msgid "Store setup: %1$s of %2$s done"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:19 rasta-core/includes/store-options.php:19 rasta-core/includes/theme-options.php:30
+msgid "Store tools"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:158 rasta-core/includes/theme-options-schema.php:188 rasta-core/includes/theme-options-schema.php:206 rasta-core/includes/theme-options-schema.php:241
+msgid "Style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:533
+msgid "Styles"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:528
+msgid "Styles and colors"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1409
+msgid "Styles that are never loaded"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:301 rasta-core/modules/tickets.php:344
+msgid "Subject"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:315
+msgid "Submit ticket"
+msgstr ""
+
+#: rasta-core/modules/abandoned.php:190 rasta-core/modules/billing.php:436
+msgid "Subtotal"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:134
+msgid "Subtotal:"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1006
+msgid "Success message"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:639
+msgid "Success notice background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:640
+msgid "Success notice text color"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:370
+msgid "Summarise these customer reviews in 2–3 short sentences: what buyers like and what they complain about. Be neutral. Answer in the language of the reviews."
+msgstr ""
+
+#: rasta-core/modules/ai.php:269
+msgid "Summary (AI)"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:264
+msgid "Support"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:308 rasta-core/modules/tickets.php:361
+msgid "Support tickets"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:89 rasta-core/modules/swatches.php:99
+msgid "Swatch colour"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:90 rasta-core/modules/swatches.php:100
+msgid "Swatch image URL"
+msgstr ""
+
+#: rasta-core/modules/swatches.php:46 rasta-core/modules/swatches.php:56
+msgid "Swatch style"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:273
+msgid "Switch cart & checkout to classic"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1555
+msgid "Sync Elementor content width with the site width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:316
+msgid "Synonyms"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:491
+msgid "System font"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:370 rasta-core/includes/store-options.php:379 rasta-core/includes/store-options.php:387 rasta-core/includes/store-options.php:395
+msgid "System instruction"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:135
+msgid "System status"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1272
+msgid "Tab"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:290
+msgid "Tablet"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1258 rasta-core/includes/theme-options-schema.php:1260
+msgid "Tabs"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:431
+msgid "Tabs (description, reviews…)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1260
+msgid "Tabs layout"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1269
+msgid "Tabs on every product"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:399
+msgid "Tags"
+msgstr ""
+
+#: rasta-core/modules/billing.php:828
+#, php-format
+msgid "Tax (%)"
+msgstr ""
+
+#: rasta-core/modules/billing.php:442
+#, php-format
+msgid "Tax (%s%%)"
+msgstr ""
+
+#: rasta-core/modules/billing.php:829
+msgid "Tax amount"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:140
+msgid "Tax:"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:40
+msgid "Tell me when it’s back in stock"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:128 rasta-core/includes/store-options.php:254
+msgid "Template"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:322 rasta-core/includes/elementor-widgets.php:335
+msgid "Template part"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:311 rasta-core/includes/store-options.php:541
+msgid "Test SMS sent."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:41
+msgid "Test a complete purchase"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:567
+msgid "Test connection"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:540
+#, php-format
+msgid "Test message from %s"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:40
+msgid "Test on mobile"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:146 rasta-core/includes/theme-options-schema.php:88 rasta-core/includes/theme-options-schema.php:295 rasta-core/includes/theme-options-schema.php:1219
+msgid "Text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1473
+msgid "Text (used when no HTML block is selected)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:316
+msgid "Text above the new-ticket form"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:792
+msgid "Text below image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:118 rasta-core/includes/theme-options-schema.php:563 rasta-core/includes/theme-options-schema.php:629
+msgid "Text color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:141 rasta-core/includes/theme-options-schema.php:190 rasta-core/includes/theme-options-schema.php:208 rasta-core/includes/theme-options-schema.php:243
+msgid "Text color scheme"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:142
+msgid "Text color scheme on hover"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:78
+msgid "Text colour"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:449
+msgid "Text font"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:425
+msgid "Text next to copyrights"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:794
+msgid "Text on hover"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:791
+msgid "Text on image"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:77
+msgid "Text position"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:438
+msgid "Text transform"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:969
+msgid "Thank you page"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:94
+msgid "Thank-you page"
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:191
+msgid "The Google login expired. Please try again."
+msgstr ""
+
+#: rasta-core/modules/ai.php:312
+msgid "The chat is turned off."
+msgstr ""
+
+#: rasta-core/modules/otp.php:161
+msgid "The code has expired. Please request a new one."
+msgstr ""
+
+#: rasta-core/modules/otp.php:170
+msgid "The code is incorrect."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:76
+msgid "The file is not a valid settings export."
+msgstr ""
+
+#: rasta-core/modules/performance.php:18
+msgid "The header cart count still works; the mini cart refreshes on shop pages."
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:305
+msgid "The login form is hidden for logged-in users."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:353
+msgid "The part before /chat/completions."
+msgstr ""
+
+#: rasta-core/modules/billing.php:1018
+msgid "The payment was not recorded."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:88
+msgid "The rest are sent in the next runs."
+msgstr ""
+
+#: rasta-core/modules/delivery.php:81
+msgid "The selected delivery time is no longer available."
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:420
+msgid "The sending engine is off"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:420
+msgid "The sending engine is on"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:481
+msgid "The sending engine ran once."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1473 rasta-core/modules/maintenance.php:18
+msgid "The store is being updated. Please check back soon."
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:91
+msgid "The waitlist for this product is full."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1489
+msgid "Theme description"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:55
+msgid "Theme main styles"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1497
+msgid "Theme screenshot (1200×900)"
+msgstr ""
+
+#: rasta-core/modules/whitelabel.php:18
+msgid "Theme screenshot URL (1200×900)"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:86 rasta-core/includes/theme-options.php:24 rasta-core/includes/theme-options.php:40 rasta-core/includes/theme-options.php:40
+msgid "Theme settings"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:87
+msgid "This SVG contains scripts or external references and was rejected."
+msgstr ""
+
+#: rasta-core/modules/billing.php:385
+msgid "This invoice cannot be paid online."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:292
+msgid "This is not a Rasta settings file."
+msgstr ""
+
+#: rasta-core/modules/billing.php:1057
+msgid "This order already has an invoice."
+msgstr ""
+
+#: rasta-core/modules/wallet.php:170
+msgid "This order cannot be paid with the wallet."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1202
+msgid "Thumbnails at bottom"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1201
+msgid "Thumbnails at side"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:284
+msgid "Tick the buttons to show and drag to reorder."
+msgstr ""
+
+#: rasta-core/modules/tickets.php:40 rasta-core/modules/tickets.php:41 rasta-core/modules/tickets.php:404
+msgid "Ticket"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:149
+#, php-format
+msgid "Ticket #%d needs a reply"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:95 rasta-core/includes/store-options.php:337 rasta-core/modules/tickets.php:143
+msgid "Ticket #{id}: {title}"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:334
+msgid "Ticket SMS"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:313
+msgid "Ticket settings"
+msgstr ""
+
+#: rasta-core/rasta-core.php:56
+msgid "Ticketing"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:92 rasta-core/modules/tickets.php:39
+msgid "Tickets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1309
+msgid "Time period"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:113 rasta-core/includes/store-options.php:220
+msgid "Time slots (one per line)"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:45 rasta-core/includes/elementor-widgets.php:145 rasta-core/includes/elementor-widgets.php:215 rasta-core/includes/store-options.php:469
+msgid "Title"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:438
+msgid "Title (linked)"
+msgstr ""
+
+#: rasta-core/modules/sliders.php:104
+msgid "Title = heading, content = text, featured image = background. Order with the “Order” attribute."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1111
+msgid "Title below image"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:450
+msgid "Title font (h1–h6)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1114
+msgid "Title in corner"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1089
+msgid "Title lines limit"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:363
+msgid "Title tag"
+msgstr ""
+
+#: rasta-core/modules/billing.php:56
+msgid "To the admin mobile when an invoice is issued"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:649
+msgid "Together"
+msgstr ""
+
+#: rasta-core/modules/otp.php:96
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: rasta-core/modules/otp.php:167
+msgid "Too many wrong attempts. Please request a new code."
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:398
+msgid "Top"
+msgstr ""
+
+#: rasta-core/includes/elementor-widgets.php:56
+msgid "Top rated"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:34
+msgid "Top up"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:32
+msgid "Top up amount"
+msgstr ""
+
+#: rasta-core/modules/billing.php:444 rasta-core/modules/billing.php:673 rasta-core/modules/billing.php:771 rasta-core/modules/billing.php:923
+msgid "Total"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:50
+msgid "Total spent at least X"
+msgstr ""
+
+#: rasta-core/modules/fbt.php:88 rasta-core/modules/invoices.php:142
+msgid "Total:"
+msgstr ""
+
+#: rasta-core/modules/billing.php:824
+#, php-format
+msgid "Totals (%s)"
+msgstr ""
+
+#: rasta-core/modules/tracking.php:11
+msgid "Tracking code"
+msgstr ""
+
+#: rasta-core/modules/tracking.php:35
+#, php-format
+msgid "Tracking code %s sent by SMS."
+msgstr ""
+
+#: rasta-core/templates/invoice.php:85
+msgid "Tracking code:"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:37
+msgid "Transactions"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:563
+msgid "Turn on the “AI tools” module in Rasta → Settings → Modules to use these settings."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:584
+msgid "Turn on the “Google login & reCAPTCHA” module in Rasta → Settings → Modules to use these settings."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:574
+msgid "Turn on the “SMS campaigns” module in Rasta → Settings → Modules to use these settings."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:763
+msgid "Turn the portfolio on or off in Rasta → Settings → Modules."
+msgstr ""
+
+#: rasta-core/modules/billing.php:950
+msgid "Turning the billing module off (Rasta → Settings → Modules) keeps every document; old orders are not imported automatically."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:419 rasta-core/includes/theme-options-schema.php:1252
+msgid "Two columns"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1089
+msgid "Two lines"
+msgstr ""
+
+#: rasta-core/modules/billing.php:673 rasta-core/modules/campaigns.php:96 rasta-core/modules/campaigns.php:162 rasta-core/modules/layouts.php:761
+msgid "Type"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:138 rasta-core/includes/theme-options-schema.php:441 rasta-core/includes/theme-options-schema.php:470 rasta-core/includes/theme-options-schema.php:601
+msgid "Typography"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:674
+msgid "Underline color"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:672
+msgid "Underline style"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:673
+msgid "Underline style on hover"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:624
+msgid "Underlined"
+msgstr ""
+
+#: rasta-core/modules/billing.php:771 rasta-core/modules/billing.php:778 rasta-core/templates/invoice.php:105
+msgid "Unit price"
+msgstr ""
+
+#: rasta-core/modules/demos.php:108
+msgid "Unknown demo."
+msgstr ""
+
+#: rasta-core/modules/billing.php:38
+msgid "Unpaid"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:90
+msgid "Up to 3 attempts, e.g. when the panel has no credit."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:956
+msgid "Update cart when the quantity changes"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:466
+msgid "Upload"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:479
+msgid "Upload .woff2 (and optionally .woff) files to the Media Library, then add them here. The font name appears in every font family list."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:895
+msgid "Upload a logo for each brand term (Products → Attributes → Configure terms)."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:225
+msgid "Upload an exported file or paste its content. Settings not in the file keep their values."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:21
+msgid "Upload logo and site icon"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1560
+msgid "Uploaded SVG files are checked for scripts and event handlers."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:432
+msgid "Upsells"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1290
+msgid "Upsells position"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:369
+msgid "Use SEO plugin breadcrumbs (Yoast, Rank Math, AIOSEO, SEOPress) when available"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1343
+msgid "Use the [social_buttons] shortcode. type=\"share\" shows share buttons for the current page, type=\"follow\" shows links to your profiles. Leave a field empty to hide it."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:871
+msgid "Use variation images for swatches"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:55 rasta-core/includes/store-options.php:71
+msgid "Used by Kavenegar."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:56 rasta-core/includes/store-options.php:72
+msgid "Used by Melipayamak."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1386
+msgid "Used by the “Google map” Elementor widget."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:221
+msgid "User scroll"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:56 rasta-core/includes/store-options.php:72
+msgid "Username"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1430
+msgid "Uses the browser loading=\"lazy\" attribute (WordPress default)."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:865
+msgid "Variable products"
+msgstr ""
+
+#: rasta-core/rasta-core.php:69
+msgid "Variation swatches"
+msgstr ""
+
+#: rasta-core/modules/otp.php:69
+msgid "Verification code"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:905
+msgid "Vertical"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1210
+msgid "Video in the main gallery"
+msgstr ""
+
+#: rasta-core/modules/billing.php:689 rasta-core/modules/billing.php:834
+msgid "View / print"
+msgstr ""
+
+#: rasta-core/includes/helpers.php:403
+msgid "View comparison"
+msgstr ""
+
+#: rasta-core/modules/quickview.php:56
+msgid "View full details"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1561
+msgid "Viewport tag"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1294 rasta-core/includes/theme-options-schema.php:1297
+msgid "Visitor counter"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1470
+msgid "Visitors see the page below with HTTP 503; logged-in administrators see the normal site. Requires the Maintenance module."
+msgstr ""
+
+#: rasta-core/modules/maintenance.php:16
+msgid "Visitors see the page below; logged-in editors see the site."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:19
+msgid "Visual configuration"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:81
+msgid "WP-Cron"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:520 rasta-core/modules/campaigns.php:426
+msgid "WP-Cron is disabled (<code>DISABLE_WP_CRON</code>). Scheduled messages such as abandoned-cart SMS are only sent if a server cron calls <code>wp-cron.php</code>."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:141
+msgid "Wait before resending"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:91
+msgid "Wait between attempts (minutes)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:946 rasta-core/modules/waitlist.php:149
+msgid "Waitlist"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:21 rasta-core/modules/wallet.php:114 rasta-core/modules/wallet.php:227 rasta-core/rasta-core.php:53
+msgid "Wallet"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:73
+msgid "Wallet & cashback"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:27
+msgid "Wallet balance"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:85 rasta-core/includes/store-options.php:297
+msgid "Wallet credit per point when converting"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:95
+msgid "Wallet credited."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:276
+msgid "Wallet settings"
+msgstr ""
+
+#: rasta-core/modules/wallet.php:71 rasta-core/modules/wallet.php:93
+msgid "Wallet top-up"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:641
+msgid "Warning notice background"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:642
+msgid "Warning notice text color"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:260
+msgid "Was this helpful?"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:252 rasta-core/modules/popups.php:23
+msgid "We use cookies to improve your experience. By using the site you accept our privacy policy."
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:434 rasta-core/includes/theme-options-schema.php:928 rasta-core/modules/compare.php:95
+msgid "Weight"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:405
+msgid "Welcome message"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1500
+msgid "Welcome page text"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1499
+msgid "Welcome page title"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1471 rasta-core/modules/maintenance.php:17 rasta-core/modules/maintenance.php:53
+msgid "We’ll be right back"
+msgstr ""
+
+#: rasta-core/modules/ai.php:140
+msgid "What buyers say (AI summary)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:95
+msgid "When I deactivate a campaign"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:376
+msgid "When a customer review or comment is approved, the AI posts a reply under it (in the background). Staff comments are never answered."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:240 rasta-core/modules/popups.php:26
+msgid "Where to send visitors who are too young"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1481 rasta-core/includes/theme-options-schema.php:1486 rasta-core/modules/whitelabel.php:12 rasta-core/rasta-core.php:80
+msgid "White label"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:398
+msgid "Widget columns"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1559
+msgid "Widget title tag"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:453
+msgid "Widget titles font"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:393 rasta-core/includes/theme-options-schema.php:1127 rasta-core/includes/theme-options-schema.php:1135
+msgid "Widgets"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:244
+msgid "Width"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:273 rasta-core/includes/theme-options-schema.php:937 rasta-core/modules/wishlist.php:41 rasta-core/modules/wishlist.php:127
+msgid "Wishlist"
+msgstr ""
+
+#: rasta-core/modules/layouts.php:430
+msgid "Wishlist & compare"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:939
+msgid "Wishlist page"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:707 rasta-core/includes/theme-options-schema.php:1241
+msgid "With background"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:69
+msgid "With the “Log only” provider messages are written to the debug log instead of being sent — use it for testing."
+msgstr ""
+
+#: rasta-core/modules/layouts.php:730
+msgid "Without conditions a template is not applied automatically. A rule with IDs wins over a general rule; any matching “Exclude” rule removes the layout."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:73
+msgid "Without sidebar"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1203
+msgid "Without thumbnails"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:58
+msgid "WooCommerce blocks"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:59
+msgid "WooCommerce general"
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:71
+msgid "WordPress version"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:718
+msgid "Words"
+msgstr ""
+
+#: rasta-core/modules/billing.php:918
+msgid "Worked out from issued invoices. Biggest debtors first."
+msgstr ""
+
+#: rasta-core/modules/ai.php:316
+msgid "Write a message first."
+msgstr ""
+
+#: rasta-core/modules/ai.php:298
+msgid "Write your question…"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:142
+msgid "Wrong attempts allowed"
+msgstr ""
+
+#: rasta-core/modules/portfolio.php:100 rasta-core/modules/portfolio.php:121
+msgid "Year"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:318 rasta-core/includes/theme-options-schema.php:71 rasta-core/modules/tickets.php:261
+msgid "Yes"
+msgstr ""
+
+#: rasta-core/modules/waitlist.php:86
+msgid "You are already on the list for this product."
+msgstr ""
+
+#: rasta-core/includes/theme-options.php:141 rasta-core/modules/ai.php:62 rasta-core/modules/billing.php:510 rasta-core/modules/campaigns.php:477
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: rasta-core/modules/billing.php:419 rasta-core/modules/invoices.php:59
+msgid "You are not allowed to view this document."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:239
+msgid "You are not old enough to view this content."
+msgstr ""
+
+#: rasta-core/modules/tickets.php:341
+msgid "You have no tickets."
+msgstr ""
+
+#: rasta-core/modules/ai.php:323
+msgid "You have sent too many messages. Please try again later."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1021 rasta-core/modules/abandoned.php:18 rasta-core/modules/abandoned.php:132
+msgid "You left items in your cart at {site}. Finish your order: {link}"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:238 rasta-core/modules/popups.php:25
+msgid "You must be 18 or older to enter this site."
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:193
+msgid "Your Google account has no verified email address."
+msgstr ""
+
+#: rasta-core/modules/loginplus.php:196
+msgid "Your account could not be created. Please contact us."
+msgstr ""
+
+#: rasta-core/includes/class-wallet-blocks.php:33
+#, php-format
+msgid "Your balance: %s"
+msgstr ""
+
+#: rasta-core/modules/invoices.php:52
+msgid "Your cart is empty."
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:66 rasta-core/includes/store-options.php:170 rasta-core/modules/otp.php:118
+msgid "Your login code: {code}"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1006
+msgid "Your order qualifies for free shipping!"
+msgstr ""
+
+#: rasta-core/modules/tickets.php:270
+msgid "Your reply"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:94 rasta-core/includes/store-options.php:336 rasta-core/modules/tickets.php:132
+msgid "Your ticket #{id} has a new reply."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:941 rasta-core/modules/wishlist.php:119
+msgid "Your wishlist is empty."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1208 rasta-core/modules/sliders.php:79
+msgid "Zoom"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:110
+msgid "amount"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:228 rasta-core/includes/theme-options-schema.php:859 rasta-core/modules/campaigns.php:109
+msgid "days"
+msgstr ""
+
+#: rasta-core/modules/billing.php:973
+msgid "days after the due date"
+msgstr ""
+
+#: rasta-core/modules/billing.php:973
+msgid "days before the due date"
+msgstr ""
+
+#: rasta-core/modules/billing.php:483
+#, php-format
+msgid "due %s"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:379
+msgid "e.g. Be polite and brief, thank the customer and address their problem."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:403
+msgid "e.g. How can I help you?"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:405
+msgid "e.g. I answer questions about products, shipping and orders."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:407
+msgid "e.g. Only answer about the store’s products and services."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:404
+msgid "e.g. Store assistant"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:378
+msgid "e.g. Store support"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:395
+msgid "e.g. Summarise the article in 3 short sentences."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:387
+msgid "e.g. Summarise the main features of the product in 3 sentences."
+msgstr ""
+
+#: rasta-core/includes/store-options.php:406
+msgid "e.g. Write your question…"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1423
+msgid "font-display for text fonts"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1020 rasta-core/includes/theme-options-schema.php:1309
+msgid "hours"
+msgstr ""
+
+#: rasta-core/modules/campaigns.php:173
+msgid "inactive"
+msgstr ""
+
+#: rasta-core/modules/club.php:107
+msgid "points available"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:191
+msgid "reCAPTCHA v2 (checkbox) keys from google.com/recaptcha/admin."
+msgstr ""
+
+#: rasta-core/includes/admin-pages.php:62
+#, php-format
+msgid "recommended version %s (tested)"
+msgstr ""
+
+#: rasta-core/includes/store-options.php:140 rasta-core/includes/store-options.php:141 rasta-core/includes/theme-options-schema.php:225
+msgid "seconds"
+msgstr ""
+
+#: rasta-core/modules/fbt.php:82
+msgid "this item"
+msgstr ""
+
+#: rasta-core/modules/billing.php:51
+msgid "{name}, invoice #{number} for {total} was issued. {link}"
+msgstr ""
+
+#: rasta-core/includes/class-settings.php:103 rasta-core/includes/store-options.php:201 rasta-core/modules/tracking.php:33
+msgid "{name}, order #{order_id} was shipped. Tracking code: {tracking}"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:950 rasta-core/modules/waitlist.php:14 rasta-core/modules/waitlist.php:122
+msgid "{product} is back in stock: {link}"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:16
+msgid "— Default header —"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:489
+msgid "— Default —"
+msgstr ""
+
+#: rasta-core/includes/theme-options-output.php:788 rasta-core/includes/theme-options-schema.php:24 rasta-core/includes/theme-options-schema.php:36
+msgid "— None —"
+msgstr ""
+
+#: rasta-core/modules/megamenu.php:34
+msgid "— Normal dropdown —"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:12
+msgid "— Select HTML block —"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:28
+msgid "— Select menu —"
+msgstr ""
+
+#: rasta-core/includes/class-panel.php:480 rasta-core/includes/elementor-widgets.php:380 rasta-core/includes/elementor-widgets.php:416
+msgid "— Select —"
+msgstr ""
+
+#: rasta-core/modules/maintenance.php:12 rasta-core/modules/popups.php:12
+msgid "— Use the text below —"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1230
+msgid "“Buy now” button"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:888
+msgid "“Hot” label (featured)"
+msgstr ""
+
+#: rasta-core/modules/labels.php:14
+msgid "“Hot” label on featured products"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:93
+msgid "“Load more” button"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:887
+msgid "“New” label"
+msgstr ""
+
+#: rasta-core/modules/labels.php:13
+msgid "“New” label for products added in the last N days (0 = off)"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:885
+msgid "“Sale” label"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:889 rasta-core/modules/labels.php:15
+msgid "“Sold out” label"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1254
+msgid "“Verified owner” badge"
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1297
+msgid "“X people are viewing this product right now”."
+msgstr ""
+
+#: rasta-core/includes/theme-options-schema.php:1307
+msgid "“X sold in the last N hours”, from real orders."
+msgstr ""
+

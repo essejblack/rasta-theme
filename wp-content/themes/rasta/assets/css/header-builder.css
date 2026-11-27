@@ -1,0 +1,104 @@
+/* Header builder admin screen (list + editor). */
+.rasta-hb-admin { max-inline-size: 1300px; }
+.rasta-hb-card { margin-block-start: 16px; background: #fff; border: 1px solid #e2e4e7; border-radius: 8px; }
+.rasta-hb-admin .dashicons { font-size: 18px; inline-size: 18px; block-size: 18px; vertical-align: text-bottom; }
+.rasta-hb-admin .button { display: inline-flex; align-items: center; gap: 6px; }
+/* Beats Elementor admin.css, which paints every .button .dashicons in the theme colour. */
+#wpbody .rasta-hb-admin .button .dashicons { color: inherit; }
+.rasta-hb-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 16px 20px; border-block-end: 1px solid #e2e4e7; }
+.rasta-hb-top h1 { margin: 0; padding: 0; font-size: 22px; }
+.rasta-hb-top form { margin: 0; }
+.rasta-hb-spacer { flex: 1; }
+.rasta-hb-search { min-inline-size: 260px; }
+.rasta-hb-new { border-color: #2271b1; color: #2271b1; }
+.rasta-hb-empty { margin: 0; padding: 20px; color: #646970; }
+
+/* List */
+.rasta-hb-items { margin: 0; padding: 20px; display: grid; gap: 14px; }
+.rasta-hb-item { display: flex; align-items: center; gap: 10px; margin: 0; padding: 14px 18px; border: 1px solid #e2e4e7; border-radius: 6px; }
+.rasta-hb-item[hidden] { display: none; }
+.rasta-hb-item__name { flex: 1; display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.rasta-hb-item__name small { font-weight: 400; color: #646970; }
+.rasta-hb-star { color: #f0b100; }
+.rasta-hb-more { position: relative; }
+.rasta-hb-more summary { list-style: none; cursor: pointer; padding: 6px; border-radius: 4px; }
+.rasta-hb-more summary::-webkit-details-marker { display: none; }
+.rasta-hb-more[open] summary, .rasta-hb-more summary:hover { background: #f0f0f1; }
+.rasta-hb-more__menu { position: absolute; z-index: 10; inset-inline-end: 0; inset-block-start: calc(100% + 4px); min-inline-size: 200px; padding: 6px; background: #fff; border: 1px solid #e2e4e7; border-radius: 6px; box-shadow: 0 6px 20px rgba(0,0,0,.1); }
+.rasta-hb-more__menu a { display: flex; align-items: center; gap: 8px; padding: 8px 10px; color: #1d2327; text-decoration: none; border-radius: 4px; }
+.rasta-hb-more__menu a:hover, .rasta-hb-more__menu a:focus { background: #f0f6fc; }
+.rasta-hb-more__menu .rasta-hb-del { color: #b32d2e; }
+
+/* Editor */
+.rasta-hb-back { color: #1d2327; text-decoration: none; }
+.rasta-hb-back .dashicons { font-size: 24px; inline-size: 24px; block-size: 24px; }
+[dir="rtl"] .rasta-hb-back .dashicons { transform: scaleX(-1); }
+.rasta-hb-name { min-inline-size: 280px; font-size: 15px; }
+.rasta-hb-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 20px 0; }
+.rasta-hb-tabs { display: inline-flex; border: 1px solid #c3c4c7; border-radius: 4px; overflow: hidden; }
+.rasta-hb-tabs button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 0; background: #fff; cursor: pointer; font-weight: 600; }
+.rasta-hb-tabs button[aria-selected="true"] { background: #2271b1; color: #fff; }
+.rasta-hb-settings-btn[aria-expanded="true"] { background: #f0f6fc; border-color: #2271b1; }
+.rasta-hb-settings { margin: 16px 20px 0; padding: 0 16px 12px; background: #f6f7f7; border-radius: 6px; }
+.rasta-hb-settings td label { margin-inline-end: 14px; }
+.rasta-hb-device { padding: 16px 20px; display: grid; gap: 16px; }
+.rasta-hb-device[hidden] { display: none; }
+.rasta-hb-row { padding: 10px 12px 12px; border: 1px solid #e2e4e7; border-radius: 6px; }
+.rasta-hb-row h3 { margin: 0 0 10px; font-size: 13px; }
+.rasta-hb-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.rasta-hb-col { position: relative; display: flex; align-items: stretch; gap: 6px; padding: 6px; background: #f0f0f1; border-radius: 4px; min-block-size: 52px; }
+.rasta-hb-zone { flex: 1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; align-content: center; min-block-size: 40px; border-radius: 4px; }
+.rasta-hb-col:nth-child(2) .rasta-hb-zone { justify-content: center; }
+.rasta-hb-col:nth-child(3) .rasta-hb-zone { justify-content: flex-end; }
+.rasta-hb-zone.is-over { outline: 2px dashed #2271b1; background: #f0f6fc; }
+.rasta-hb-add { align-self: center; display: grid; place-items: center; inline-size: 28px; block-size: 28px; padding: 0; border: 1px dashed #8c8f94; border-radius: 4px; background: #fff; color: #50575e; cursor: pointer; opacity: .6; }
+.rasta-hb-col:hover .rasta-hb-add, .rasta-hb-add:focus-visible { opacity: 1; border-color: #2271b1; color: #2271b1; }
+.rasta-hb-chip { position: relative; display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; background: #111; color: #fff; border-radius: 4px; cursor: grab; user-select: none; font-size: 13px; font-weight: 600; }
+.rasta-hb-chip:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.rasta-hb-chip__tools { position: absolute; z-index: 2; inset-block-end: calc(100% + 2px); inset-inline-end: 0; display: none; gap: 2px; padding: 3px; background: #111; border-radius: 4px; }
+.rasta-hb-chip:hover .rasta-hb-chip__tools, .rasta-hb-chip:focus-within .rasta-hb-chip__tools { display: flex; }
+.rasta-hb-tool { display: grid; place-items: center; padding: 2px; border: 0; background: none; color: #fff; cursor: pointer; border-radius: 3px; }
+.rasta-hb-tool:hover, .rasta-hb-tool:focus-visible { background: #3c434a; }
+.rasta-hb-tool .dashicons { font-size: 16px; inline-size: 16px; block-size: 16px; }
+.rasta-hb-foot { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 20px 20px; }
+
+/* Add element dialog */
+.rasta-hb-dialog { inline-size: min(680px, 92vw); padding: 0; border: 0; border-radius: 8px; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.rasta-hb-dialog::backdrop { background: rgba(0,0,0,.45); }
+.rasta-hb-dialog__head { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-block-end: 1px solid #e2e4e7; }
+.rasta-hb-dialog__head h2 { margin: 0; font-size: 18px; }
+.rasta-hb-dialog__close { padding: 4px; border: 0; background: none; cursor: pointer; }
+.rasta-hb-dialog__search { display: block; inline-size: calc(100% - 40px); margin: 16px 20px; padding: 8px 12px !important; }
+.rasta-hb-picker { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 20px 20px; max-block-size: 60vh; overflow: auto; }
+.rasta-hb-picker button { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 10px 12px; text-align: start; background: #fff; border: 1px solid #dcdcde; border-radius: 4px; cursor: pointer; }
+.rasta-hb-picker button[hidden] { display: none; }
+.rasta-hb-picker button:hover, .rasta-hb-picker button:focus-visible { border-color: #2271b1; background: #f0f6fc; }
+.rasta-hb-picker .dashicons { grid-row: span 2; font-size: 24px; inline-size: 24px; block-size: 24px; color: #2271b1; }
+.rasta-hb-picker small { color: #646970; }
+
+@media (max-width: 782px) {
+	.rasta-hb-cols, .rasta-hb-picker { grid-template-columns: 1fr; }
+	.rasta-hb-name, .rasta-hb-search { min-inline-size: 0; flex: 1; }
+}
+
+/* Section settings (gear on each row) */
+.rasta-hb-row__head { display: flex; align-items: center; gap: 10px; margin-block-end: 10px; }
+.rasta-hb-row__head h3 { margin: 0; }
+.rasta-hb-row__flag { display: none; align-items: center; gap: 4px; color: #646970; font-size: 12px; }
+.rasta-hb-row:has([name$="[hidden]"]:checked) .rasta-hb-row__flag { display: inline-flex; }
+.rasta-hb-row:has([name$="[hidden]"]:checked) .rasta-hb-cols { opacity: .45; }
+.rasta-hb-row__opts { position: relative; margin-inline-start: auto; }
+.rasta-hb-row__opts summary { list-style: none; cursor: pointer; padding: 4px; border-radius: 4px; color: #50575e; }
+.rasta-hb-row__opts summary::-webkit-details-marker { display: none; }
+.rasta-hb-row__opts[open] summary, .rasta-hb-row__opts summary:hover { background: #f0f0f1; color: #2271b1; }
+.rasta-hb-row__panel { position: absolute; z-index: 20; inset-inline-end: 0; inset-block-start: calc(100% + 4px); display: grid; gap: 10px; min-inline-size: 280px; padding: 14px; background: #fff; border: 1px solid #e2e4e7; border-radius: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+.rasta-hb-row__panel label, .rasta-hb-row__field { display: grid; gap: 4px; justify-items: start; }
+.rasta-hb-row__panel label:has([type="checkbox"]) { display: flex; align-items: center; gap: 6px; }
+
+/* Front-end editor (live preview) */
+.rasta-hb-live { margin: 16px 20px 0; }
+.rasta-hb-live[hidden] { display: none; }
+.rasta-hb-live iframe { display: block; inline-size: 100%; block-size: 460px; margin-inline: auto; background: #fff; border: 1px solid #c3c4c7; border-radius: 6px; transition: inline-size .2s; }
+.rasta-hb-live[data-device="mobile"] iframe { inline-size: 390px; max-inline-size: 100%; block-size: 640px; }
+.rasta-hb-live-btn[aria-expanded="true"] { background: #f0f6fc; border-color: #2271b1; }
+.rasta-hb-el-dialog .rasta-hb-el { margin: 0; padding: 4px 20px; border: 0; } .rasta-hb-el-done { padding: 0 20px 16px; margin: 0; }

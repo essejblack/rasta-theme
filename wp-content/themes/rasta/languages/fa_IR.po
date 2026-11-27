@@ -1,0 +1,1042 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rasta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: rasta\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: rasta/inc/options-output.php:731 rasta/inc/options-output.php:1074
+#, php-format
+msgid "%d review"
+msgid_plural "%d reviews"
+msgstr[0] "%d دیدگاه"
+
+#: rasta/inc/header-builder.php:807
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (کپی)"
+
+#: rasta/comments.php:17
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s دیدگاه"
+
+#: rasta/inc/customizer.php:43
+msgid "Accent colour (sales, offers)"
+msgstr "رنگ تأکیدی (حراج، پیشنهادها)"
+
+#: rasta/inc/customizer.php:98
+msgid "Accordion"
+msgstr "آکاردئونی"
+
+#: rasta/header.php:67 rasta/inc/header-builder.php:30 rasta/inc/header-builder.php:332 rasta/inc/options-output.php:499
+msgid "Account"
+msgstr "حساب کاربری"
+
+#: rasta/inc/header-builder.php:643 rasta/inc/header-builder.php:680
+msgid "Add element to this section"
+msgstr "افزودن عنصر به این بخش"
+
+#: rasta/inc/header-builder.php:501
+msgid "Add new header"
+msgstr "افزودن سربرگ جدید"
+
+#: rasta/functions.php:94
+msgid "Added to cart"
+msgstr "به سبد خرید اضافه شد"
+
+#: rasta/inc/customizer.php:69
+msgid "Alignment"
+msgstr "چینش"
+
+#: rasta/functions.php:232
+msgid "All categories"
+msgstr "همهٔ دسته‌ها"
+
+#: rasta/inc/template-tags.php:197
+#, php-format
+msgid "All posts by %s"
+msgstr "همهٔ نوشته‌های %s"
+
+#: rasta/inc/customizer.php:81
+msgid "Author box under posts"
+msgstr "جعبهٔ نویسنده زیر نوشته‌ها"
+
+#: rasta/inc/header-builder.php:560
+msgid "Back to headers"
+msgstr "بازگشت به سربرگ‌ها"
+
+#: rasta/404.php:14
+msgid "Back to home"
+msgstr "بازگشت به خانه"
+
+#: rasta/footer.php:80
+msgid "Back to top"
+msgstr "بازگشت به بالا"
+
+#: rasta/inc/header-builder.php:600 rasta/inc/header-builder.php:632
+msgid "Background"
+msgstr "پس‌زمینه"
+
+#: rasta/inc/customizer.php:71
+msgid "Background colour"
+msgstr "رنگ پس‌زمینه"
+
+#: rasta/inc/customizer.php:72
+msgid "Background image"
+msgstr "تصویر پس‌زمینه"
+
+#: rasta/inc/customizer.php:55
+msgid "Base font size (px)"
+msgstr "اندازهٔ پایهٔ قلم (پیکسل)"
+
+#: rasta/inc/header-builder.php:595
+msgid "Behaviour"
+msgstr "رفتار"
+
+#: rasta/inc/customizer.php:97
+msgid "Below the image"
+msgstr "زیر تصویر"
+
+#: rasta/inc/customizer.php:97
+msgid "Beside the image"
+msgstr "کنار تصویر"
+
+#: rasta/inc/customizer.php:110
+msgid "Block above the footer (newsletter, features…)"
+msgstr "بلوک بالای پابرگ (خبرنامه، ویژگی‌ها…)"
+
+#: rasta/inc/customizer.php:161 rasta/inc/options-output.php:506 rasta/inc/template-tags.php:62 rasta/inc/template-tags.php:86
+msgid "Blog"
+msgstr "وبلاگ"
+
+#: rasta/functions.php:67 rasta/inc/customizer.php:78
+msgid "Blog sidebar"
+msgstr "سایدبار وبلاگ"
+
+#: rasta/inc/header-builder.php:44
+msgid "Blog, posts and archives"
+msgstr "وبلاگ، نوشته‌ها و بایگانی‌ها"
+
+#: rasta/inc/customizer.php:51
+msgid "Body font"
+msgstr "قلم متن"
+
+#: rasta/inc/customizer.php:36
+msgid "Boxed"
+msgstr "جعبه‌ای"
+
+#: rasta/inc/template-tags.php:16 rasta/inc/template-tags.php:24 rasta/inc/template-tags.php:28 rasta/inc/template-tags.php:66
+msgid "Breadcrumb"
+msgstr "مسیر راهنما"
+
+#: rasta/inc/header-builder.php:325 rasta/inc/header-builder.php:357 rasta/inc/options-output.php:935
+msgid "Browse categories"
+msgstr "مرور دسته‌ها"
+
+#: rasta/inc/header-builder.php:19 rasta/inc/header-builder.php:604
+msgid "Button"
+msgstr "دکمه"
+
+#: rasta/inc/header-builder.php:218
+msgid "Button with a link"
+msgstr "دکمه دارای پیوند"
+
+#: rasta/inc/customizer.php:164 rasta/inc/header-builder.php:33 rasta/inc/options-output.php:496 rasta/inc/woocommerce.php:119
+msgid "Cart"
+msgstr "سبد خرید"
+
+#: rasta/inc/options-output.php:1033
+msgid "Categories"
+msgstr "دسته‌بندی‌ها"
+
+#: rasta/inc/customizer.php:69
+msgid "Center"
+msgstr "وسط"
+
+#: rasta/inc/customizer.php:60
+msgid "Centered logo"
+msgstr "لوگو در وسط"
+
+#: rasta/inc/woocommerce.php:218
+msgid "Choose options"
+msgstr "انتخاب گزینه‌ها"
+
+#: rasta/inc/customizer.php:60
+msgid "Classic"
+msgstr "کلاسیک"
+
+#: rasta/header.php:81 rasta/inc/header-builder.php:656 rasta/inc/header-builder.php:681 rasta/inc/options-output.php:324
+msgid "Close"
+msgstr "بستن"
+
+#: rasta/inc/header-builder.php:599
+msgid "Colours"
+msgstr "رنگ‌ها"
+
+#: rasta/inc/customizer.php:157
+msgid "Colours & shapes"
+msgstr "رنگ‌ها و شکل‌ها"
+
+#: rasta/inc/header-builder.php:32 rasta/inc/options-output.php:493 rasta/inc/template-tags.php:264
+msgid "Compare"
+msgstr "مقایسه"
+
+#: rasta/inc/header-builder.php:228
+msgid "Compare icon"
+msgstr "آیکون مقایسه"
+
+#: rasta/inc/customizer.php:37
+msgid "Container width (px)"
+msgstr "عرض محتوا (پیکسل)"
+
+#: rasta/inc/header-builder.php:221
+msgid "Content built with a page builder"
+msgstr "محتوای ساخته‌شده با صفحه‌ساز"
+
+#: rasta/inc/template-tags.php:183
+msgid "Copy link"
+msgstr "کپی پیوند"
+
+#: rasta/inc/customizer.php:111
+msgid "Copyright text"
+msgstr "متن کپی‌رایت"
+
+#: rasta/inc/customizer.php:48
+msgid "Corner radius of buttons (px)"
+msgstr "گردی گوشهٔ دکمه‌ها (پیکسل)"
+
+#: rasta/inc/customizer.php:47
+msgid "Corner radius of cards (px)"
+msgstr "گردی گوشهٔ کارت‌ها (پیکسل)"
+
+#: rasta/inc/customizer.php:31
+msgid "Custom font (URL below)"
+msgstr "قلم سفارشی (نشانی پایین)"
+
+#: rasta/inc/customizer.php:53
+msgid "Custom font file (.woff2 URL — upload it to the Media Library)"
+msgstr "فایل قلم سفارشی (نشانی ‎.woff2 — آن را در کتابخانهٔ رسانه بارگذاری کنید)"
+
+#: rasta/inc/customizer.php:54
+msgid "Custom font name"
+msgstr "نام قلم سفارشی"
+
+#: rasta/inc/customizer.php:112
+msgid "Custom footer layout (Rasta Core)"
+msgstr "فوتر سفارشی (راستا هسته)"
+
+#: rasta/inc/customizer.php:64
+msgid "Custom header layout (Rasta Core)"
+msgstr "هدر سفارشی (راستا هسته)"
+
+#: rasta/inc/header-builder.php:511 rasta/inc/header-builder.php:564
+msgid "Default header"
+msgstr "سربرگ پیش‌فرض"
+
+#: rasta/inc/header-builder.php:464
+msgid "Default header changed."
+msgstr "سربرگ پیش‌فرض تغییر کرد."
+
+#: rasta/inc/header-builder.php:525
+msgid "Delete"
+msgstr "حذف"
+
+#: rasta/inc/header-builder.php:525
+msgid "Delete this header?"
+msgstr "این سربرگ حذف شود؟"
+
+#: rasta/inc/customizer.php:98
+msgid "Description & reviews"
+msgstr "توضیحات و دیدگاه‌ها"
+
+#: rasta/inc/header-builder.php:572
+msgid "Desktop"
+msgstr "دسکتاپ"
+
+#: rasta/inc/header-builder.php:23
+msgid "Divider"
+msgstr "جداکننده"
+
+#: rasta/inc/header-builder.php:666
+msgid "Done"
+msgstr "تمام"
+
+#: rasta/inc/header-builder.php:432 rasta/inc/header-builder.php:523
+msgid "Duplicate"
+msgstr "تکثیر"
+
+#: rasta/inc/header-builder.php:433 rasta/inc/header-builder.php:516
+msgid "Edit"
+msgstr "ویرایش"
+
+#: rasta/inc/header-builder.php:655
+msgid "Element settings"
+msgstr "تنظیمات اجزا"
+
+#: rasta/inc/header-builder.php:706
+msgid "Email"
+msgstr "ایمیل"
+
+#: rasta/inc/customizer.php:79
+msgid "Excerpt length (words)"
+msgstr "طول خلاصه (کلمه)"
+
+#: rasta/inc/header-builder.php:524 rasta/inc/header-builder.php:673
+msgid "Export"
+msgstr "برون‌بری"
+
+#: rasta/inc/options-output.php:487 rasta/inc/options-output.php:959 rasta/inc/options-output.php:1003 rasta/inc/woocommerce.php:63
+msgid "Filters"
+msgstr "فیلترها"
+
+#: rasta/inc/header-builder.php:683
+msgid "Find elements"
+msgstr "جستجوی عناصر"
+
+#: rasta/inc/customizer.php:166
+msgid "Footer"
+msgstr "فوتر"
+
+#: rasta/inc/customizer.php:109
+msgid "Footer background"
+msgstr "پس‌زمینهٔ پابرگ"
+
+#: rasta/functions.php:71
+#, php-format
+msgid "Footer column %d"
+msgstr "ستون فوتر %d"
+
+#: rasta/functions.php:50
+msgid "Footer menu"
+msgstr "منوی فوتر"
+
+#: rasta/inc/header-builder.php:42
+msgid "Front page"
+msgstr "صفحهٔ اصلی"
+
+#: rasta/inc/header-builder.php:576
+msgid "Front-end editor"
+msgstr "ویرایشگر زنده"
+
+#: rasta/inc/customizer.php:36 rasta/inc/header-builder.php:631
+msgid "Full width"
+msgstr "تمام‌عرض"
+
+#: rasta/inc/customizer.php:97
+msgid "Gallery thumbnails"
+msgstr "تصاویر کوچک گالری"
+
+#: rasta/inc/customizer.php:156
+msgid "General"
+msgstr "عمومی"
+
+#: rasta/inc/customizer.php:76
+msgid "Grid"
+msgstr "شبکه‌ای"
+
+#: rasta/inc/customizer.php:91
+msgid "Grid / list view switcher"
+msgstr "تغییر نمای شبکه‌ای / فهرستی"
+
+#: rasta/inc/customizer.php:77
+msgid "Grid columns"
+msgstr "ستون‌های شبکه"
+
+#: rasta/inc/woocommerce.php:174
+msgid "Grid view"
+msgstr "نمای شبکه‌ای"
+
+#: rasta/inc/header-builder.php:22 rasta/inc/header-builder.php:606 rasta/inc/header-builder.php:707
+msgid "HTML block"
+msgstr "بلوک HTML"
+
+#: rasta/inc/customizer.php:159
+msgid "Header"
+msgstr "هدر"
+
+#: rasta/inc/header-builder.php:542
+msgid "Header bottom"
+msgstr "پایین سربرگ"
+
+#: rasta/inc/header-builder.php:405 rasta/inc/header-builder.php:405 rasta/inc/header-builder.php:491
+msgid "Header builder"
+msgstr "سربرگ‌ساز"
+
+#: rasta/inc/customizer.php:104
+msgid "Header cart opens a side mini cart"
+msgstr "سبد خرید سربرگ، سبد کوچک کناری را باز کند"
+
+#: rasta/inc/header-builder.php:466
+msgid "Header deleted."
+msgstr "سربرگ حذف شد."
+
+#: rasta/inc/header-builder.php:465
+msgid "Header duplicated."
+msgstr "سربرگ تکثیر شد."
+
+#: rasta/inc/header-builder.php:467
+msgid "Header imported."
+msgstr "سربرگ درون‌ریزی شد."
+
+#: rasta/inc/header-builder.php:582
+msgid "Header preview"
+msgstr "پیش‌نمایش سربرگ"
+
+#: rasta/inc/header-builder.php:463
+msgid "Header saved."
+msgstr "سربرگ ذخیره شد."
+
+#: rasta/inc/customizer.php:60
+msgid "Header style (when no header is built in Appearance → Header builder)"
+msgstr "سبک سربرگ (وقتی در نمایش ← سربرگ‌ساز سربرگی ساخته نشده)"
+
+#: rasta/inc/customizer.php:45
+msgid "Heading colour"
+msgstr "رنگ عنوان‌ها"
+
+#: rasta/inc/customizer.php:52
+msgid "Heading font"
+msgstr "قلم عنوان‌ها"
+
+#: rasta/inc/customizer.php:57
+msgid "Heading weight"
+msgstr "ضخامت عنوان‌ها"
+
+#: rasta/inc/header-builder.php:625
+msgid "Hidden"
+msgstr "مخفی"
+
+#: rasta/inc/header-builder.php:630
+msgid "Hide this section"
+msgstr "پنهان کردن این بخش"
+
+#: rasta/inc/options-output.php:481 rasta/inc/template-tags.php:42
+msgid "Home"
+msgstr "خانه"
+
+#: rasta/inc/header-builder.php:223
+msgid "Horizontal space"
+msgstr "فاصله افقی"
+
+#: rasta/inc/header-builder.php:497
+msgid "Import header"
+msgstr "درون‌ریزی سربرگ"
+
+#: rasta/inc/customizer.php:90
+msgid "Infinite scroll"
+msgstr "اسکرول بی‌پایان"
+
+#: rasta/inc/header-builder.php:604 rasta/inc/header-builder.php:703
+msgid "Label"
+msgstr "برچسب"
+
+#: rasta/inc/customizer.php:70
+msgid "Large"
+msgstr "بزرگ"
+
+#: rasta/inc/customizer.php:73
+msgid "Light text (for dark backgrounds)"
+msgstr "متن روشن (برای پس‌زمینهٔ تیره)"
+
+#: rasta/inc/customizer.php:56
+msgid "Line height"
+msgstr "فاصلهٔ خطوط"
+
+#: rasta/inc/header-builder.php:704
+msgid "Link"
+msgstr "لینک"
+
+#: rasta/inc/customizer.php:46
+msgid "Link colour (empty = primary)"
+msgstr "رنگ پیوند (خالی = رنگ اصلی)"
+
+#: rasta/inc/template-tags.php:183
+msgid "Link copied"
+msgstr "پیوند کپی شد"
+
+#: rasta/inc/customizer.php:76
+msgid "List"
+msgstr "فهرستی"
+
+#: rasta/inc/woocommerce.php:175
+msgid "List view"
+msgstr "نمای فهرستی"
+
+#: rasta/inc/header-builder.php:581
+msgid "Live preview of your home page with the unsaved header. It refreshes as you edit; save to publish."
+msgstr "پیش‌نمایش زندهٔ صفحهٔ اصلی با سربرگ ذخیره‌نشده. با هر تغییر به‌روز می‌شود؛ برای انتشار ذخیره کنید."
+
+#: rasta/functions.php:97 rasta/inc/options-output.php:1101 rasta/inc/woocommerce.php:197
+msgid "Load more"
+msgstr "نمایش بیشتر"
+
+#: rasta/functions.php:98
+msgid "Loading…"
+msgstr "در حال بارگذاری…"
+
+#: rasta/header.php:67 rasta/inc/header-builder.php:332
+msgid "Log in"
+msgstr "ورود"
+
+#: rasta/inc/header-builder.php:226
+msgid "Login / signup links"
+msgstr "پیوندهای ورود/ثبت‌نام"
+
+#: rasta/inc/header-builder.php:13
+msgid "Logo"
+msgstr "لوگو"
+
+#: rasta/inc/header-builder.php:82 rasta/inc/header-builder.php:541
+msgid "Main header"
+msgstr "سربرگ اصلی"
+
+#: rasta/inc/header-builder.php:14
+msgid "Main menu"
+msgstr "فهرست اصلی"
+
+#: rasta/inc/customizer.php:70
+msgid "Medium"
+msgstr "متوسط"
+
+#: rasta/header.php:78 rasta/inc/options-output.php:509 rasta/inc/options-output.php:523
+msgid "Menu"
+msgstr "منو"
+
+#: rasta/inc/header-builder.php:612
+msgid "Menus are managed in Appearance → Menus (locations “Primary menu” and “Secondary menu”); social links in Customize → Social profiles."
+msgstr "فهرست‌ها در نمایش ← فهرست‌ها مدیریت می‌شوند (جایگاه‌های «فهرست اصلی» و «فهرست دوم»)؛ پیوندهای شبکه‌های اجتماعی در سفارشی‌سازی ← شبکه‌های اجتماعی."
+
+#: rasta/inc/header-builder.php:634
+msgid "Minimum height (px, 0 = default)"
+msgstr "کمترین ارتفاع (پیکسل، ۰ = پیش‌فرض)"
+
+#: rasta/inc/header-builder.php:573
+msgid "Mobile"
+msgstr "موبایل"
+
+#: rasta/inc/customizer.php:94
+msgid "Mobile bottom navigation bar"
+msgstr "نوار ناوبری پایین در موبایل"
+
+#: rasta/functions.php:49
+msgid "Mobile menu"
+msgstr "منوی موبایل"
+
+#: rasta/inc/header-builder.php:17
+msgid "Mobile menu button"
+msgstr "دکمهٔ فهرست موبایل"
+
+#: rasta/inc/header-builder.php:518
+msgid "More actions"
+msgstr "کارهای بیشتر"
+
+#: rasta/inc/options-output.php:700
+msgid "More products"
+msgstr "محصولات بیشتر"
+
+#: rasta/header.php:65 rasta/inc/header-builder.php:332
+msgid "My account"
+msgstr "حساب کاربری"
+
+#: rasta/inc/header-builder.php:561
+msgid "Name"
+msgstr "نام"
+
+#: rasta/index.php:29
+msgid "Next"
+msgstr "بعدی"
+
+#: rasta/inc/header-builder.php:504
+msgid "No header built yet — the site uses the header style from Appearance → Customize."
+msgstr "هنوز سربرگی ساخته نشده است — سایت از سبک سربرگ نمایش ← سفارشی‌سازی استفاده می‌کند."
+
+#: rasta/functions.php:88
+msgid "No products found."
+msgstr "محصولی پیدا نشد."
+
+#: rasta/inc/customizer.php:24
+msgid "No sidebar"
+msgstr "بدون ستون کناری"
+
+#: rasta/inc/options-output.php:727
+msgid "Not rated yet"
+msgstr "هنوز امتیازی ثبت نشده"
+
+#: rasta/archive-rasta_project.php:22 rasta/index.php:34
+msgid "Nothing found."
+msgstr "چیزی پیدا نشد."
+
+#: rasta/inc/customizer.php:89
+msgid "Off-canvas panel"
+msgstr "پنل کشویی"
+
+#: rasta/inc/options-output.php:775
+msgid "Offer ends in"
+msgstr "پایان تخفیف تا"
+
+#: rasta/header.php:35 rasta/inc/header-builder.php:302
+msgid "Open menu"
+msgstr "باز کردن منو"
+
+#: rasta/inc/options-output.php:320
+msgid "Open offer"
+msgstr "مشاهدهٔ پیشنهاد"
+
+#: rasta/inc/customizer.php:105
+msgid "Open the mini cart after “Add to cart”"
+msgstr "باز شدن سبد کوچک پس از «افزودن به سبد»"
+
+#: rasta/inc/header-builder.php:216
+msgid "Opens the mobile menu"
+msgstr "منوی موبایل را باز می‌کند"
+
+#: rasta/inc/header-builder.php:224
+msgid "Opens the sticky navigation"
+msgstr "پیمایش چسبان را باز می‌کند"
+
+#: rasta/inc/header-builder.php:593
+msgid "Page IDs"
+msgstr "شناسهٔ برگه‌ها"
+
+#: rasta/inc/template-tags.php:60 rasta/inc/template-tags.php:95
+msgid "Page not found"
+msgstr "برگه پیدا نشد"
+
+#: rasta/inc/customizer.php:90
+msgid "Page numbers"
+msgstr "شمارهٔ صفحات"
+
+#: rasta/inc/customizer.php:39
+msgid "Page preloader"
+msgstr "پیش‌بارگذار صفحه"
+
+#: rasta/inc/customizer.php:160
+msgid "Page title & breadcrumbs"
+msgstr "عنوان صفحه و مسیر راهنما"
+
+#: rasta/inc/customizer.php:90
+msgid "Pagination"
+msgstr "صفحه‌بندی"
+
+#: rasta/inc/header-builder.php:705
+msgid "Phone"
+msgstr "تلفن"
+
+#: rasta/inc/header-builder.php:20 rasta/inc/header-builder.php:605
+msgid "Phone / email"
+msgstr "تلفن / ایمیل"
+
+#: rasta/inc/header-builder.php:219
+msgid "Phone and email with icons"
+msgstr "تلفن و ایمیل همراه آیکون"
+
+#: rasta/inc/header-builder.php:217
+msgid "Plain text or HTML"
+msgstr "متن ساده یا HTML"
+
+#: rasta/inc/customizer.php:76
+msgid "Posts layout"
+msgstr "چیدمان نوشته‌ها"
+
+#: rasta/index.php:28
+msgid "Previous"
+msgstr "قبلی"
+
+#: rasta/header.php:49
+msgid "Primary"
+msgstr "اصلی"
+
+#: rasta/inc/customizer.php:42
+msgid "Primary colour"
+msgstr "رنگ اصلی"
+
+#: rasta/functions.php:47
+msgid "Primary menu"
+msgstr "منوی اصلی"
+
+#: rasta/inc/header-builder.php:213
+msgid "Primary navigation"
+msgstr "پیمایش اصلی"
+
+#: rasta/inc/header-builder.php:29
+msgid "Product categories"
+msgstr "دسته‌های محصولات"
+
+#: rasta/inc/header-builder.php:225
+msgid "Product categories dropdown"
+msgstr "فهرست کشویی دسته‌بندی محصولات"
+
+#: rasta/inc/customizer.php:163
+msgid "Product page"
+msgstr "برگهٔ محصول"
+
+#: rasta/inc/header-builder.php:46
+msgid "Product pages"
+msgstr "برگه‌های محصول"
+
+#: rasta/inc/customizer.php:88 rasta/inc/options-output.php:404
+msgid "Products per page"
+msgstr "تعداد محصول در هر صفحه"
+
+#: rasta/inc/customizer.php:86
+msgid "Products per row"
+msgstr "تعداد محصول در هر ردیف"
+
+#: rasta/inc/customizer.php:87
+msgid "Products per row on mobile"
+msgstr "تعداد محصول در هر ردیف موبایل"
+
+#: rasta/inc/options-output.php:985
+msgid "Quantity"
+msgstr "تعداد"
+
+#: rasta/footer.php:74
+msgid "Quick navigation"
+msgstr "دسترسی سریع"
+
+#: rasta/inc/customizer.php:151
+msgid "Rasta theme"
+msgstr "قالب راستا"
+
+#: rasta/inc/template-tags.php:254
+msgid "Read more"
+msgstr "ادامه مطلب"
+
+#: rasta/inc/template-tags.php:219
+msgid "Related posts"
+msgstr "نوشته‌های مرتبط"
+
+#: rasta/inc/customizer.php:82
+msgid "Related posts under posts"
+msgstr "نوشته‌های مرتبط زیر نوشته‌ها"
+
+#: rasta/inc/customizer.php:101
+msgid "Related products (0 = hide)"
+msgstr "محصولات مرتبط (۰ = پنهان)"
+
+#: rasta/inc/header-builder.php:431
+msgid "Remove"
+msgstr "حذف"
+
+#: rasta/inc/customizer.php:52
+msgid "Same as body"
+msgstr "همانند متن"
+
+#: rasta/inc/header-builder.php:670
+msgid "Save header"
+msgstr "ذخیرهٔ سربرگ"
+
+#: rasta/functions.php:224 rasta/functions.php:246 rasta/inc/header-builder.php:16 rasta/inc/options-output.php:502
+msgid "Search"
+msgstr "جستجو"
+
+#: rasta/inc/header-builder.php:492 rasta/inc/header-builder.php:492
+msgid "Search by name"
+msgstr "جستجو بر اساس نام"
+
+#: rasta/inc/header-builder.php:215
+msgid "Search form"
+msgstr "فرم جستجو"
+
+#: rasta/functions.php:244
+msgid "Search products…"
+msgstr "جستجوی محصولات…"
+
+#: rasta/inc/template-tags.php:83
+#, php-format
+msgid "Search results for “%s”"
+msgstr "نتایج جستجو برای «%s»"
+
+#: rasta/functions.php:244
+msgid "Search…"
+msgstr "جستجو…"
+
+#: rasta/functions.php:48 rasta/inc/header-builder.php:15
+msgid "Secondary menu"
+msgstr "فهرست دوم"
+
+#: rasta/inc/header-builder.php:214
+msgid "Secondary navigation"
+msgstr "پیمایش ثانویه"
+
+#: rasta/inc/header-builder.php:628
+#, php-format
+msgid "Section settings: %s"
+msgstr "تنظیمات بخش: %s"
+
+#: rasta/inc/header-builder.php:521 rasta/inc/header-builder.php:566
+msgid "Set as default"
+msgstr "تنظیم به‌عنوان پیش‌فرض"
+
+#: rasta/inc/header-builder.php:577
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: rasta/inc/customizer.php:100
+msgid "Share buttons"
+msgstr "دکمه‌های اشتراک‌گذاری"
+
+#: rasta/inc/customizer.php:83
+msgid "Share buttons on posts"
+msgstr "دکمه‌های اشتراک‌گذاری روی نوشته‌ها"
+
+#: rasta/inc/template-tags.php:181
+#, php-format
+msgid "Share on %s"
+msgstr "اشتراک در %s"
+
+#: rasta/inc/template-tags.php:178
+msgid "Share:"
+msgstr "اشتراک‌گذاری:"
+
+#: rasta/inc/options-output.php:484
+msgid "Shop"
+msgstr "فروشگاه"
+
+#: rasta/inc/customizer.php:162
+msgid "Shop & mobile"
+msgstr "فروشگاه و موبایل"
+
+#: rasta/inc/customizer.php:60
+msgid "Shop (wide search)"
+msgstr "فروشگاهی (جستجوی عریض)"
+
+#: rasta/inc/header-builder.php:45
+msgid "Shop and product categories"
+msgstr "فروشگاه و دسته‌های محصولات"
+
+#: rasta/functions.php:68 rasta/inc/customizer.php:89
+msgid "Shop filters"
+msgstr "فیلترهای فروشگاه"
+
+#: rasta/inc/header-builder.php:229
+msgid "Shopping cart"
+msgstr "سبد خرید"
+
+#: rasta/inc/customizer.php:68
+msgid "Show breadcrumbs"
+msgstr "نمایش مسیر راهنما"
+
+#: rasta/inc/customizer.php:80
+msgid "Show date and author"
+msgstr "نمایش تاریخ و نویسنده"
+
+#: rasta/inc/header-builder.php:587
+msgid "Show on"
+msgstr "نمایش در"
+
+#: rasta/inc/customizer.php:93
+msgid "Show the category on product cards"
+msgstr "نمایش دسته روی کارت محصولات"
+
+#: rasta/inc/customizer.php:67
+msgid "Show the page title bar"
+msgstr "نمایش نوار عنوان صفحه"
+
+#: rasta/inc/customizer.php:92
+msgid "Show the second gallery image on hover"
+msgstr "نمایش دومین تصویر گالری هنگام اشاره"
+
+#: rasta/functions.php:68
+msgid "Shown in the off-canvas filter panel on shop pages."
+msgstr "در پنل کشویی فیلترها در برگه‌های فروشگاه نمایش داده می‌شود."
+
+#: rasta/inc/options-output.php:962
+msgid "Sidebar"
+msgstr "سایدبار"
+
+#: rasta/inc/customizer.php:22 rasta/inc/customizer.php:89
+msgid "Sidebar at the end"
+msgstr "ستون کناری در انتها"
+
+#: rasta/inc/customizer.php:23 rasta/inc/customizer.php:89
+msgid "Sidebar at the start"
+msgstr "ستون کناری در ابتدا"
+
+#: rasta/inc/customizer.php:36
+msgid "Site layout"
+msgstr "چیدمان سایت"
+
+#: rasta/inc/header-builder.php:212
+msgid "Site logo"
+msgstr "لوگوی سایت"
+
+#: rasta/inc/customizer.php:70
+msgid "Size"
+msgstr "اندازه"
+
+#: rasta/header.php:18
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+#: rasta/inc/customizer.php:70
+msgid "Small"
+msgstr "کوچک"
+
+#: rasta/inc/header-builder.php:21
+msgid "Social icons"
+msgstr "آیکون‌های اجتماعی"
+
+#: rasta/inc/header-builder.php:220
+msgid "Social network icons"
+msgstr "آیکون‌های شبکه‌های اجتماعی"
+
+#: rasta/inc/customizer.php:165
+msgid "Social profiles"
+msgstr "شبکه‌های اجتماعی"
+
+#: rasta/inc/options-output.php:766
+#, php-format
+msgid "Sold: %1$d · Available: %2$d"
+msgstr "فروخته‌شده: %1$d · موجود: %2$d"
+
+#: rasta/inc/header-builder.php:730
+msgid "Sorry, you are not allowed to do that."
+msgstr "متأسفیم، اجازهٔ انجام این کار را ندارید."
+
+#: rasta/inc/header-builder.php:24
+msgid "Space"
+msgstr "فاصله"
+
+#: rasta/inc/header-builder.php:43
+msgid "Specific pages (IDs)"
+msgstr "برگه‌های مشخص (شناسه‌ها)"
+
+#: rasta/inc/customizer.php:69
+msgid "Start"
+msgstr "ابتدا"
+
+#: rasta/inc/header-builder.php:683
+msgid "Start typing to find elements…"
+msgstr "برای یافتن عناصر تایپ کنید…"
+
+#: rasta/inc/header-builder.php:596
+msgid "Sticky"
+msgstr "چسبان"
+
+#: rasta/inc/customizer.php:99
+msgid "Sticky add-to-cart bar when scrolling"
+msgstr "نوار چسبان افزودن به سبد هنگام اسکرول"
+
+#: rasta/inc/customizer.php:61
+msgid "Sticky header"
+msgstr "هدر چسبان"
+
+#: rasta/inc/header-builder.php:25
+msgid "Sticky navigation"
+msgstr "ناوبری چسبان"
+
+#: rasta/inc/customizer.php:30
+msgid "System font"
+msgstr "فونت سیستم"
+
+#: rasta/inc/customizer.php:98
+msgid "Tabs"
+msgstr "زبانه‌ها"
+
+#: rasta/inc/header-builder.php:18 rasta/inc/header-builder.php:603 rasta/inc/header-builder.php:702
+msgid "Text"
+msgstr "متن"
+
+#: rasta/inc/header-builder.php:633
+msgid "Text color"
+msgstr "رنگ متن"
+
+#: rasta/inc/customizer.php:44
+msgid "Text colour"
+msgstr "رنگ متن"
+
+#: rasta/inc/header-builder.php:468
+msgid "That file is not a header export."
+msgstr "این فایل، خروجی سربرگ نیست."
+
+#: rasta/inc/header-builder.php:222
+msgid "Thin vertical line"
+msgstr "خط عمودی ساده"
+
+#: rasta/404.php:11
+msgid "This page could not be found."
+msgstr "این صفحه پیدا نشد."
+
+#: rasta/inc/header-builder.php:540
+msgid "Top bar"
+msgstr "نوار بالا"
+
+#: rasta/inc/header-builder.php:601
+msgid "Top bar background"
+msgstr "پس‌زمینهٔ نوار بالا"
+
+#: rasta/inc/customizer.php:63
+msgid "Top bar text (empty = hidden)"
+msgstr "متن نوار بالا (خالی = پنهان)"
+
+#: rasta/inc/customizer.php:62
+msgid "Transparent header over the front page"
+msgstr "سربرگ شفاف روی صفحهٔ اصلی"
+
+#: rasta/inc/header-builder.php:597
+msgid "Transparent on the front page"
+msgstr "شفاف در صفحهٔ اصلی"
+
+#: rasta/404.php:12
+msgid "Try searching, or go back to the home page."
+msgstr "جستجو کنید یا به صفحهٔ اصلی برگردید."
+
+#: rasta/inc/customizer.php:158
+msgid "Typography"
+msgstr "تایپوگرافی"
+
+#: rasta/inc/woocommerce.php:173
+msgid "View"
+msgstr "نما"
+
+#: rasta/functions.php:95
+msgid "View cart"
+msgstr "مشاهده سبد خرید"
+
+#: rasta/inc/header-builder.php:672
+msgid "View site"
+msgstr "مشاهده سایت"
+
+#: rasta/inc/header-builder.php:41
+msgid "Whole site"
+msgstr "کل سایت"
+
+#: rasta/inc/customizer.php:108
+msgid "Widget columns"
+msgstr "ستون‌های ابزارک"
+
+#: rasta/inc/header-builder.php:31 rasta/inc/options-output.php:490 rasta/inc/template-tags.php:263
+msgid "Wishlist"
+msgstr "علاقه‌مندی‌ها"
+
+#: rasta/inc/header-builder.php:227
+msgid "Wishlist icon"
+msgstr "آیکون علاقه‌مندی‌ها"
+
+#: rasta/footer.php:47
+#, php-format
+msgid "© %1$s %2$s. All rights reserved."
+msgstr "© %1$s %2$s. تمامی حقوق محفوظ است."
+
+#: rasta/inc/header-builder.php:538
+msgid "— None —"
+msgstr "— هیچ —"
+
+#: rasta/inc/customizer.php:15
+msgid "— Use the built-in design —"
+msgstr "— استفاده از طرح پیش‌فرض —"
+
+#: rasta/inc/customizer.php:38
+msgid "“Back to top” button"
+msgstr "دکمهٔ «بازگشت به بالا»"
+
+#: rasta/inc/customizer.php:90
+msgid "“Load more” button"
+msgstr "دکمهٔ «نمایش بیشتر»"
+
