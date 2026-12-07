@@ -386,7 +386,7 @@ function rasta_account_endpoint( $slug, $label, $callback, $after = 'orders' ) {
  * Shared front-end assets.
  */
 function rasta_front_assets() {
-	wp_enqueue_style( 'rasta-core', RASTA_CORE_URL . 'assets/core.css', array(), RASTA_CORE_VERSION );
+	wp_enqueue_style( 'rasta-core', RASTA_CORE_URL . 'assets/core.css', array(), RASTA_CORE_VERSION . '.' . (int) @filemtime( RASTA_CORE_DIR . 'assets/core.css' ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 	wp_enqueue_script( 'rasta-core', RASTA_CORE_URL . 'assets/core.js', array(), RASTA_CORE_VERSION, true );
 	wp_localize_script(
 		'rasta-core',

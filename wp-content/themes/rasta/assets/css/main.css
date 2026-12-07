@@ -611,6 +611,19 @@ li.is-loading { opacity: .5; }
 .rasta-search__popular a { padding: 3px 10px; border-radius: 99px; background: var(--rasta-soft); color: inherit; }
 .rasta-faq { margin-block-end: 10px; padding: 12px 16px; border: 1px solid var(--rasta-border, #e5e7eb); border-radius: 10px; text-align: start; } .rasta-faq summary { cursor: pointer; font-weight: 600; } .rasta-faq p { margin: 8px 0 0; } .rasta-demo-list { padding-inline-start: 1.2em; } .rasta-demo-list li { margin-block: 6px; }
 .rasta-hb__row--full .rasta-container { max-width: none; }
+.rasta-hb__cols--single { grid-template-columns: minmax(0, 1fr); }
+/* Logo width is a maximum; the logo never grows taller than its section. */
+.rasta-hb--logo-w .rasta-hb__device--desktop .rasta-header__brand img { max-inline-size: var(--rasta-logo-w); max-height: var(--rasta-hb-row-h, 52px); inline-size: auto; block-size: auto; }
+.rasta-hb--logo-w-sm .rasta-hb__device--mobile .rasta-header__brand img { max-inline-size: var(--rasta-logo-w-sm); max-height: var(--rasta-hb-row-h, 52px); inline-size: auto; block-size: auto; }
+.rasta-hb .rasta-hb__search-btn { display: inline-grid; place-items: center; inline-size: 40px; block-size: 40px; padding: 0; border: 0; border-radius: 50%; background: var(--rasta-primary); color: #fff; cursor: pointer; }
+.rasta-hb .rasta-hb__search-btn svg { inline-size: 18px; block-size: 18px; }
+.rasta-search-panel { inset-inline: 0; inset-block-end: auto; inline-size: auto; padding-block: 28px; animation: none; }
+.rasta-search-panel__inner { display: flex; align-items: center; gap: 12px; }
+.rasta-search-panel .rasta-search { flex: 1; }
+.rasta-hb__cols--single > .rasta-hb__col { justify-content: center; }
+.rasta-hb__cols--single > .rasta-hb__col > * { flex: 1 1 auto; min-inline-size: 0; }
+.rasta-hb__row--card > .rasta-hb__cols { background: var(--rasta-hb-bg, #fff); border-radius: 20px; box-shadow: 0 0 40px rgb(0 0 0 / .05); padding-inline: 30px; }
+@media (max-width: 767px) { .rasta-hb__row--card > .rasta-hb__cols { border-radius: 14px; padding-inline: 14px; } }
 .rasta-hb__row--color a, .rasta-hb__row--color .rasta-action, .rasta-hb__row--color .rasta-site-title, .rasta-hb__row--color .rasta-header__nav a { color: inherit; }
 
 /* Cart block on phones: WooCommerce fixes the product column at 132px and keeps prices on one line, so long amounts

@@ -8,16 +8,24 @@
 defined( 'ABSPATH' ) || exit;
 
 function rasta_mega( $item_id ) {
-	return wp_parse_args(
-		(array) get_post_meta( $item_id, '_rasta_mega', true ),
-		array(
-			'block'       => 0,
-			'width'       => '',
-			'icon'        => '',
-			'badge'       => '',
-			'badge_color' => '',
-		)
-	);
+	static $cache = array();
+	if ( ! isset( $cache[ $item_id ] ) ) {
+		$m = wp_parse_args(
+			(array) get_post_meta( $item_id, '_rasta_mega', true ),
+			array(
+				'block'       => 0,
+				'width'       => '',
+				'icon'        => '',
+				'badge'       => '',
+				'badge_color' => '',
+			)
+		);
+		/**
+		 * Filters a menu item's mega-menu settings (e.g. to read fields saved by another theme).
+		 */
+		$cache[ $item_id ] = (array) apply_filters( 'rasta_mega', $m, $item_id );
+	}
+	return $cache[ $item_id ];
 }
 
 add_action(

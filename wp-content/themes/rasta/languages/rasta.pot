@@ -13,7 +13,7 @@ msgid_plural "%d reviews"
 msgstr[0] ""
 msgstr[1] ""
 
-#: rasta/inc/header-builder.php:807
+#: rasta/inc/header-builder.php:853
 #, php-format
 msgid "%s (copy)"
 msgstr ""
@@ -33,15 +33,15 @@ msgstr ""
 msgid "Accordion"
 msgstr ""
 
-#: rasta/header.php:67 rasta/inc/header-builder.php:30 rasta/inc/header-builder.php:332 rasta/inc/options-output.php:499
+#: rasta/header.php:67 rasta/inc/header-builder.php:30 rasta/inc/header-builder.php:343 rasta/inc/options-output.php:499
 msgid "Account"
 msgstr ""
 
-#: rasta/inc/header-builder.php:643 rasta/inc/header-builder.php:680
+#: rasta/inc/header-builder.php:689 rasta/inc/header-builder.php:726
 msgid "Add element to this section"
 msgstr ""
 
-#: rasta/inc/header-builder.php:501
+#: rasta/inc/header-builder.php:536
 msgid "Add new header"
 msgstr ""
 
@@ -66,7 +66,7 @@ msgstr ""
 msgid "Author box under posts"
 msgstr ""
 
-#: rasta/inc/header-builder.php:560
+#: rasta/inc/header-builder.php:600
 msgid "Back to headers"
 msgstr ""
 
@@ -78,7 +78,7 @@ msgstr ""
 msgid "Back to top"
 msgstr ""
 
-#: rasta/inc/header-builder.php:600 rasta/inc/header-builder.php:632
+#: rasta/inc/header-builder.php:645 rasta/inc/header-builder.php:678
 msgid "Background"
 msgstr ""
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Base font size (px)"
 msgstr ""
 
-#: rasta/inc/header-builder.php:595
+#: rasta/inc/header-builder.php:635
 msgid "Behaviour"
 msgstr ""
 
@@ -134,16 +134,20 @@ msgstr ""
 msgid "Breadcrumb"
 msgstr ""
 
-#: rasta/inc/header-builder.php:325 rasta/inc/header-builder.php:357 rasta/inc/options-output.php:935
+#: rasta/inc/header-builder.php:336 rasta/inc/header-builder.php:368 rasta/inc/options-output.php:935
 msgid "Browse categories"
 msgstr ""
 
-#: rasta/inc/header-builder.php:19 rasta/inc/header-builder.php:604
+#: rasta/inc/header-builder.php:19 rasta/inc/header-builder.php:649
 msgid "Button"
 msgstr ""
 
-#: rasta/inc/header-builder.php:218
+#: rasta/inc/header-builder.php:225
 msgid "Button with a link"
+msgstr ""
+
+#: rasta/inc/header-builder.php:677
+msgid "Card style (rounded, with shadow)"
 msgstr ""
 
 #: rasta/inc/customizer.php:164 rasta/inc/header-builder.php:33 rasta/inc/options-output.php:496 rasta/inc/woocommerce.php:119
@@ -170,11 +174,11 @@ msgstr ""
 msgid "Classic"
 msgstr ""
 
-#: rasta/header.php:81 rasta/inc/header-builder.php:656 rasta/inc/header-builder.php:681 rasta/inc/options-output.php:324
+#: rasta/header.php:81 rasta/inc/header-builder.php:431 rasta/inc/header-builder.php:702 rasta/inc/header-builder.php:727
 msgid "Close"
 msgstr ""
 
-#: rasta/inc/header-builder.php:599
+#: rasta/inc/header-builder.php:644
 msgid "Colours"
 msgstr ""
 
@@ -186,7 +190,7 @@ msgstr ""
 msgid "Compare"
 msgstr ""
 
-#: rasta/inc/header-builder.php:228
+#: rasta/inc/header-builder.php:235
 msgid "Compare icon"
 msgstr ""
 
@@ -194,7 +198,7 @@ msgstr ""
 msgid "Container width (px)"
 msgstr ""
 
-#: rasta/inc/header-builder.php:221
+#: rasta/inc/header-builder.php:228
 msgid "Content built with a page builder"
 msgstr ""
 
@@ -234,19 +238,19 @@ msgstr ""
 msgid "Custom header layout (Rasta Core)"
 msgstr ""
 
-#: rasta/inc/header-builder.php:511 rasta/inc/header-builder.php:564
+#: rasta/inc/header-builder.php:546 rasta/inc/header-builder.php:604
 msgid "Default header"
 msgstr ""
 
-#: rasta/inc/header-builder.php:464
+#: rasta/inc/header-builder.php:499
 msgid "Default header changed."
 msgstr ""
 
-#: rasta/inc/header-builder.php:525
+#: rasta/inc/header-builder.php:560
 msgid "Delete"
 msgstr ""
 
-#: rasta/inc/header-builder.php:525
+#: rasta/inc/header-builder.php:560
 msgid "Delete this header?"
 msgstr ""
 
@@ -254,7 +258,7 @@ msgstr ""
 msgid "Description & reviews"
 msgstr ""
 
-#: rasta/inc/header-builder.php:572
+#: rasta/inc/header-builder.php:612 rasta/inc/header-builder.php:641
 msgid "Desktop"
 msgstr ""
 
@@ -262,23 +266,23 @@ msgstr ""
 msgid "Divider"
 msgstr ""
 
-#: rasta/inc/header-builder.php:666
+#: rasta/inc/header-builder.php:712
 msgid "Done"
 msgstr ""
 
-#: rasta/inc/header-builder.php:432 rasta/inc/header-builder.php:523
+#: rasta/inc/header-builder.php:467 rasta/inc/header-builder.php:558
 msgid "Duplicate"
 msgstr ""
 
-#: rasta/inc/header-builder.php:433 rasta/inc/header-builder.php:516
+#: rasta/inc/header-builder.php:468 rasta/inc/header-builder.php:551
 msgid "Edit"
 msgstr ""
 
-#: rasta/inc/header-builder.php:655
+#: rasta/inc/header-builder.php:701
 msgid "Element settings"
 msgstr ""
 
-#: rasta/inc/header-builder.php:706
+#: rasta/inc/header-builder.php:752
 msgid "Email"
 msgstr ""
 
@@ -286,7 +290,7 @@ msgstr ""
 msgid "Excerpt length (words)"
 msgstr ""
 
-#: rasta/inc/header-builder.php:524 rasta/inc/header-builder.php:673
+#: rasta/inc/header-builder.php:559 rasta/inc/header-builder.php:719
 msgid "Export"
 msgstr ""
 
@@ -294,7 +298,7 @@ msgstr ""
 msgid "Filters"
 msgstr ""
 
-#: rasta/inc/header-builder.php:683
+#: rasta/inc/header-builder.php:729
 msgid "Find elements"
 msgstr ""
 
@@ -319,11 +323,11 @@ msgstr ""
 msgid "Front page"
 msgstr ""
 
-#: rasta/inc/header-builder.php:576
+#: rasta/inc/header-builder.php:616
 msgid "Front-end editor"
 msgstr ""
 
-#: rasta/inc/customizer.php:36 rasta/inc/header-builder.php:631
+#: rasta/inc/customizer.php:36 rasta/inc/header-builder.php:676
 msgid "Full width"
 msgstr ""
 
@@ -351,7 +355,7 @@ msgstr ""
 msgid "Grid view"
 msgstr ""
 
-#: rasta/inc/header-builder.php:22 rasta/inc/header-builder.php:606 rasta/inc/header-builder.php:707
+#: rasta/inc/header-builder.php:22 rasta/inc/header-builder.php:651 rasta/inc/header-builder.php:753
 msgid "HTML block"
 msgstr ""
 
@@ -359,11 +363,11 @@ msgstr ""
 msgid "Header"
 msgstr ""
 
-#: rasta/inc/header-builder.php:542
+#: rasta/inc/header-builder.php:577
 msgid "Header bottom"
 msgstr ""
 
-#: rasta/inc/header-builder.php:405 rasta/inc/header-builder.php:405 rasta/inc/header-builder.php:491
+#: rasta/inc/header-builder.php:440 rasta/inc/header-builder.php:440 rasta/inc/header-builder.php:526
 msgid "Header builder"
 msgstr ""
 
@@ -371,23 +375,23 @@ msgstr ""
 msgid "Header cart opens a side mini cart"
 msgstr ""
 
-#: rasta/inc/header-builder.php:466
+#: rasta/inc/header-builder.php:501
 msgid "Header deleted."
 msgstr ""
 
-#: rasta/inc/header-builder.php:465
+#: rasta/inc/header-builder.php:500
 msgid "Header duplicated."
 msgstr ""
 
-#: rasta/inc/header-builder.php:467
+#: rasta/inc/header-builder.php:502
 msgid "Header imported."
 msgstr ""
 
-#: rasta/inc/header-builder.php:582
+#: rasta/inc/header-builder.php:622
 msgid "Header preview"
 msgstr ""
 
-#: rasta/inc/header-builder.php:463
+#: rasta/inc/header-builder.php:498
 msgid "Header saved."
 msgstr ""
 
@@ -407,11 +411,11 @@ msgstr ""
 msgid "Heading weight"
 msgstr ""
 
-#: rasta/inc/header-builder.php:625
+#: rasta/inc/header-builder.php:670
 msgid "Hidden"
 msgstr ""
 
-#: rasta/inc/header-builder.php:630
+#: rasta/inc/header-builder.php:675
 msgid "Hide this section"
 msgstr ""
 
@@ -419,11 +423,15 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: rasta/inc/header-builder.php:223
+#: rasta/inc/header-builder.php:230
 msgid "Horizontal space"
 msgstr ""
 
-#: rasta/inc/header-builder.php:497
+#: rasta/inc/header-builder.php:638
+msgid "Icon that opens a search panel"
+msgstr ""
+
+#: rasta/inc/header-builder.php:532
 msgid "Import header"
 msgstr ""
 
@@ -431,7 +439,7 @@ msgstr ""
 msgid "Infinite scroll"
 msgstr ""
 
-#: rasta/inc/header-builder.php:604 rasta/inc/header-builder.php:703
+#: rasta/inc/header-builder.php:649 rasta/inc/header-builder.php:749
 msgid "Label"
 msgstr ""
 
@@ -447,7 +455,7 @@ msgstr ""
 msgid "Line height"
 msgstr ""
 
-#: rasta/inc/header-builder.php:704
+#: rasta/inc/header-builder.php:750
 msgid "Link"
 msgstr ""
 
@@ -467,7 +475,7 @@ msgstr ""
 msgid "List view"
 msgstr ""
 
-#: rasta/inc/header-builder.php:581
+#: rasta/inc/header-builder.php:621
 msgid "Live preview of your home page with the unsaved header. It refreshes as you edit; save to publish."
 msgstr ""
 
@@ -479,11 +487,11 @@ msgstr ""
 msgid "Loading…"
 msgstr ""
 
-#: rasta/header.php:67 rasta/inc/header-builder.php:332
+#: rasta/header.php:67 rasta/inc/header-builder.php:343
 msgid "Log in"
 msgstr ""
 
-#: rasta/inc/header-builder.php:226
+#: rasta/inc/header-builder.php:233
 msgid "Login / signup links"
 msgstr ""
 
@@ -491,7 +499,11 @@ msgstr ""
 msgid "Logo"
 msgstr ""
 
-#: rasta/inc/header-builder.php:82 rasta/inc/header-builder.php:541
+#: rasta/inc/header-builder.php:640
+msgid "Logo width (px, 0 = default)"
+msgstr ""
+
+#: rasta/inc/header-builder.php:82 rasta/inc/header-builder.php:576
 msgid "Main header"
 msgstr ""
 
@@ -507,15 +519,15 @@ msgstr ""
 msgid "Menu"
 msgstr ""
 
-#: rasta/inc/header-builder.php:612
+#: rasta/inc/header-builder.php:657
 msgid "Menus are managed in Appearance → Menus (locations “Primary menu” and “Secondary menu”); social links in Customize → Social profiles."
 msgstr ""
 
-#: rasta/inc/header-builder.php:634
+#: rasta/inc/header-builder.php:680
 msgid "Minimum height (px, 0 = default)"
 msgstr ""
 
-#: rasta/inc/header-builder.php:573
+#: rasta/inc/header-builder.php:613 rasta/inc/header-builder.php:642
 msgid "Mobile"
 msgstr ""
 
@@ -531,7 +543,7 @@ msgstr ""
 msgid "Mobile menu button"
 msgstr ""
 
-#: rasta/inc/header-builder.php:518
+#: rasta/inc/header-builder.php:553
 msgid "More actions"
 msgstr ""
 
@@ -539,11 +551,11 @@ msgstr ""
 msgid "More products"
 msgstr ""
 
-#: rasta/header.php:65 rasta/inc/header-builder.php:332
+#: rasta/header.php:65 rasta/inc/header-builder.php:343
 msgid "My account"
 msgstr ""
 
-#: rasta/inc/header-builder.php:561
+#: rasta/inc/header-builder.php:601
 msgid "Name"
 msgstr ""
 
@@ -551,7 +563,7 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: rasta/inc/header-builder.php:504
+#: rasta/inc/header-builder.php:539
 msgid "No header built yet — the site uses the header style from Appearance → Customize."
 msgstr ""
 
@@ -579,7 +591,7 @@ msgstr ""
 msgid "Offer ends in"
 msgstr ""
 
-#: rasta/header.php:35 rasta/inc/header-builder.php:302
+#: rasta/header.php:35 rasta/inc/header-builder.php:313
 msgid "Open menu"
 msgstr ""
 
@@ -591,15 +603,15 @@ msgstr ""
 msgid "Open the mini cart after “Add to cart”"
 msgstr ""
 
-#: rasta/inc/header-builder.php:216
+#: rasta/inc/header-builder.php:223
 msgid "Opens the mobile menu"
 msgstr ""
 
-#: rasta/inc/header-builder.php:224
+#: rasta/inc/header-builder.php:231
 msgid "Opens the sticky navigation"
 msgstr ""
 
-#: rasta/inc/header-builder.php:593
+#: rasta/inc/header-builder.php:633
 msgid "Page IDs"
 msgstr ""
 
@@ -623,19 +635,19 @@ msgstr ""
 msgid "Pagination"
 msgstr ""
 
-#: rasta/inc/header-builder.php:705
+#: rasta/inc/header-builder.php:751
 msgid "Phone"
 msgstr ""
 
-#: rasta/inc/header-builder.php:20 rasta/inc/header-builder.php:605
+#: rasta/inc/header-builder.php:20 rasta/inc/header-builder.php:650
 msgid "Phone / email"
 msgstr ""
 
-#: rasta/inc/header-builder.php:219
+#: rasta/inc/header-builder.php:226
 msgid "Phone and email with icons"
 msgstr ""
 
-#: rasta/inc/header-builder.php:217
+#: rasta/inc/header-builder.php:224
 msgid "Plain text or HTML"
 msgstr ""
 
@@ -659,7 +671,7 @@ msgstr ""
 msgid "Primary menu"
 msgstr ""
 
-#: rasta/inc/header-builder.php:213
+#: rasta/inc/header-builder.php:220
 msgid "Primary navigation"
 msgstr ""
 
@@ -667,7 +679,7 @@ msgstr ""
 msgid "Product categories"
 msgstr ""
 
-#: rasta/inc/header-builder.php:225
+#: rasta/inc/header-builder.php:232
 msgid "Product categories dropdown"
 msgstr ""
 
@@ -719,7 +731,7 @@ msgstr ""
 msgid "Related products (0 = hide)"
 msgstr ""
 
-#: rasta/inc/header-builder.php:431
+#: rasta/inc/header-builder.php:466
 msgid "Remove"
 msgstr ""
 
@@ -727,19 +739,23 @@ msgstr ""
 msgid "Same as body"
 msgstr ""
 
-#: rasta/inc/header-builder.php:670
+#: rasta/inc/header-builder.php:716
 msgid "Save header"
 msgstr ""
 
-#: rasta/functions.php:224 rasta/functions.php:246 rasta/inc/header-builder.php:16 rasta/inc/options-output.php:502
+#: rasta/functions.php:224 rasta/functions.php:246 rasta/inc/header-builder.php:16 rasta/inc/header-builder.php:307
 msgid "Search"
 msgstr ""
 
-#: rasta/inc/header-builder.php:492 rasta/inc/header-builder.php:492
+#: rasta/inc/header-builder.php:527 rasta/inc/header-builder.php:527
 msgid "Search by name"
 msgstr ""
 
-#: rasta/inc/header-builder.php:215
+#: rasta/inc/header-builder.php:638
+msgid "Search field"
+msgstr ""
+
+#: rasta/inc/header-builder.php:222
 msgid "Search form"
 msgstr ""
 
@@ -760,20 +776,20 @@ msgstr ""
 msgid "Secondary menu"
 msgstr ""
 
-#: rasta/inc/header-builder.php:214
+#: rasta/inc/header-builder.php:221
 msgid "Secondary navigation"
 msgstr ""
 
-#: rasta/inc/header-builder.php:628
+#: rasta/inc/header-builder.php:673
 #, php-format
 msgid "Section settings: %s"
 msgstr ""
 
-#: rasta/inc/header-builder.php:521 rasta/inc/header-builder.php:566
+#: rasta/inc/header-builder.php:556 rasta/inc/header-builder.php:606
 msgid "Set as default"
 msgstr ""
 
-#: rasta/inc/header-builder.php:577
+#: rasta/inc/header-builder.php:617
 msgid "Settings"
 msgstr ""
 
@@ -814,7 +830,7 @@ msgstr ""
 msgid "Shop filters"
 msgstr ""
 
-#: rasta/inc/header-builder.php:229
+#: rasta/inc/header-builder.php:236
 msgid "Shopping cart"
 msgstr ""
 
@@ -826,7 +842,7 @@ msgstr ""
 msgid "Show date and author"
 msgstr ""
 
-#: rasta/inc/header-builder.php:587
+#: rasta/inc/header-builder.php:627
 msgid "Show on"
 msgstr ""
 
@@ -862,7 +878,7 @@ msgstr ""
 msgid "Site layout"
 msgstr ""
 
-#: rasta/inc/header-builder.php:212
+#: rasta/inc/header-builder.php:219
 msgid "Site logo"
 msgstr ""
 
@@ -882,7 +898,7 @@ msgstr ""
 msgid "Social icons"
 msgstr ""
 
-#: rasta/inc/header-builder.php:220
+#: rasta/inc/header-builder.php:227
 msgid "Social network icons"
 msgstr ""
 
@@ -895,7 +911,7 @@ msgstr ""
 msgid "Sold: %1$d · Available: %2$d"
 msgstr ""
 
-#: rasta/inc/header-builder.php:730
+#: rasta/inc/header-builder.php:776
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
@@ -911,11 +927,11 @@ msgstr ""
 msgid "Start"
 msgstr ""
 
-#: rasta/inc/header-builder.php:683
+#: rasta/inc/header-builder.php:729
 msgid "Start typing to find elements…"
 msgstr ""
 
-#: rasta/inc/header-builder.php:596
+#: rasta/inc/header-builder.php:636
 msgid "Sticky"
 msgstr ""
 
@@ -939,11 +955,11 @@ msgstr ""
 msgid "Tabs"
 msgstr ""
 
-#: rasta/inc/header-builder.php:18 rasta/inc/header-builder.php:603 rasta/inc/header-builder.php:702
+#: rasta/inc/header-builder.php:18 rasta/inc/header-builder.php:648 rasta/inc/header-builder.php:748
 msgid "Text"
 msgstr ""
 
-#: rasta/inc/header-builder.php:633
+#: rasta/inc/header-builder.php:679
 msgid "Text color"
 msgstr ""
 
@@ -951,11 +967,11 @@ msgstr ""
 msgid "Text colour"
 msgstr ""
 
-#: rasta/inc/header-builder.php:468
+#: rasta/inc/header-builder.php:503
 msgid "That file is not a header export."
 msgstr ""
 
-#: rasta/inc/header-builder.php:222
+#: rasta/inc/header-builder.php:229
 msgid "Thin vertical line"
 msgstr ""
 
@@ -963,11 +979,11 @@ msgstr ""
 msgid "This page could not be found."
 msgstr ""
 
-#: rasta/inc/header-builder.php:540
+#: rasta/inc/header-builder.php:575
 msgid "Top bar"
 msgstr ""
 
-#: rasta/inc/header-builder.php:601
+#: rasta/inc/header-builder.php:646
 msgid "Top bar background"
 msgstr ""
 
@@ -979,7 +995,7 @@ msgstr ""
 msgid "Transparent header over the front page"
 msgstr ""
 
-#: rasta/inc/header-builder.php:597
+#: rasta/inc/header-builder.php:637
 msgid "Transparent on the front page"
 msgstr ""
 
@@ -999,7 +1015,7 @@ msgstr ""
 msgid "View cart"
 msgstr ""
 
-#: rasta/inc/header-builder.php:672
+#: rasta/inc/header-builder.php:718
 msgid "View site"
 msgstr ""
 
@@ -1015,7 +1031,7 @@ msgstr ""
 msgid "Wishlist"
 msgstr ""
 
-#: rasta/inc/header-builder.php:227
+#: rasta/inc/header-builder.php:234
 msgid "Wishlist icon"
 msgstr ""
 
@@ -1024,7 +1040,7 @@ msgstr ""
 msgid "© %1$s %2$s. All rights reserved."
 msgstr ""
 
-#: rasta/inc/header-builder.php:538
+#: rasta/inc/header-builder.php:573
 msgid "— None —"
 msgstr ""
 

@@ -41,6 +41,12 @@ Rasta is an independent project inspired by the *feature set* of commercial them
 
 ## Changelog
 
+### 1.4.0
+- Content made with WoodMart (new module, off by default): for shops switching from WoodMart. Pages, HTML blocks, layouts (with their display conditions), slides and mega menus saved with WoodMart show with Rasta's own markup and styles, without converting anything in the database. 31 Elementor widgets read the saved settings (titles, images, menu lists, products grid/carousel and tabs, categories, shop archive, single product, cart and checkout parts). The module is interoperability only: it reads WoodMart's stored data and contains none of its code or design.
+- Rasta → Switch from WoodMart: copies the header (into the header builder), menu locations, logo, footer, colours, shop sidebar widgets and custom CSS into Rasta once; each step can be chosen, and an Undo button restores the previous values.
+- Header builder: a "Card style" section option (rounded box with shadow), and a section with content in only one column now uses the full width.
+- Layouts: new filters `rasta_layouts`, `rasta_layout_post_types`, `rasta_layout_html`, `rasta_layout_for` and `rasta_mega` let other plugins add their own blocks, layouts and mega-menu data.
+
 ### 1.3.0
 - SMS campaigns (new module): sales (send once), smart (keeps picking up new matching customers) and yearly occasion campaigns; audiences by orders, recency, spend, category or never-ordered; a queued sending engine every 5 minutes with batch size, retries, expiry and requeue; customers can opt out in My Account.
 - Manual invoices & billing (new module): invoices and pro-forma invoices with rows, tax and discount, partial payments, due dates with SMS/email reminders, customer balances, CSV export, a customer view protected by a key, online payment through WooCommerce, and auto-issue for paid orders.

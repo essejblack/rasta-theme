@@ -84,6 +84,9 @@ function rasta_hb_defaults() {
 		'ids'         => '',
 		'sticky'      => true,
 		'transparent' => false,
+		'search'      => 'form',
+		'logo_w'      => 0,
+		'logo_w_sm'   => 0,
 		'bg'          => '#ffffff',
 		'top_bg'      => '#0f172a',
 		'text'        => '',
@@ -134,6 +137,9 @@ function rasta_hb_sanitize( $in ) {
 		'ids'         => implode( ',', array_filter( array_map( 'absint', explode( ',', $get( 'ids' ) ) ) ) ),
 		'sticky'      => ! empty( $in['sticky'] ),
 		'transparent' => ! empty( $in['transparent'] ),
+		'search'      => 'icon' === $get( 'search' ) ? 'icon' : 'form',
+		'logo_w'      => min( 600, absint( $get( 'logo_w' ) ) ),
+		'logo_w_sm'   => min( 600, absint( $get( 'logo_w_sm' ) ) ),
 		'bg'          => sanitize_hex_color( $get( 'bg' ) ) ? sanitize_hex_color( $get( 'bg' ) ) : $d['bg'],
 		'top_bg'      => sanitize_hex_color( $get( 'top_bg' ) ) ? sanitize_hex_color( $get( 'top_bg' ) ) : $d['top_bg'],
 		'text'        => wp_kses_post( $get( 'text' ) ),
@@ -161,6 +167,7 @@ function rasta_hb_sanitize( $in ) {
 			$out['row_opts'][ $device ][ $row ] = array(
 				'hidden' => ! empty( $o['hidden'] ),
 				'full'   => ! empty( $o['full'] ),
+				'card'   => ! empty( $o['card'] ),
 				'bg'     => $color( isset( $o['bg'] ) ? $o['bg'] : '' ),
 				'color'  => $color( isset( $o['color'] ) ? $o['color'] : '' ),
 				'height' => isset( $o['height'] ) && is_scalar( $o['height'] ) ? min( 300, absint( $o['height'] ) ) : 0,
@@ -295,6 +302,10 @@ function rasta_hb_element( $key, $h ) {
 			$els  = rasta_hb_elements();
 			return $menu ? '<nav class="rasta-header__nav" aria-label="' . esc_attr( $els[ $key ] ) . '">' . $menu . '</nav>' : '';
 		case 'search':
+			if ( isset( $h['search'] ) && 'icon' === $h['search'] ) {
+				// The panel itself is printed once, after the header (rasta_hb_render).
+				return '<button type="button" class="rasta-action rasta-hb__search-btn" data-rasta-open="rasta-search-panel" aria-controls="rasta-search-panel" aria-label="' . esc_attr__( 'Search', 'rasta' ) . '">' . rasta_theme_icon( 'search' ) . '</button>';
+			}
 			ob_start();
 			rasta_theme_search_form();
 			return '<div class="rasta-header__search">' . ob_get_clean() . '</div>';
@@ -369,7 +380,16 @@ function rasta_hb_render( $h ) {
 	if ( $h['transparent'] && is_front_page() ) {
 		$classes[] = 'rasta-hb--transparent';
 	}
-	echo '<header id="masthead" class="' . esc_attr( implode( ' ', $classes ) ) . '" style="--rasta-hb-bg:' . esc_attr( $h['bg'] ) . ';--rasta-hb-top:' . esc_attr( $h['top_bg'] ) . '">';
+	$vars = '--rasta-hb-bg:' . $h['bg'] . ';--rasta-hb-top:' . $h['top_bg'] . ';';
+	if ( ! empty( $h['logo_w'] ) ) {
+		$classes[] = 'rasta-hb--logo-w';
+		$vars     .= '--rasta-logo-w:' . (int) $h['logo_w'] . 'px;';
+	}
+	if ( ! empty( $h['logo_w_sm'] ) ) {
+		$classes[] = 'rasta-hb--logo-w-sm';
+		$vars     .= '--rasta-logo-w-sm:' . (int) $h['logo_w_sm'] . 'px;';
+	}
+	echo '<header id="masthead" class="' . esc_attr( implode( ' ', $classes ) ) . '" style="' . esc_attr( $vars ) . '">';
 	foreach ( array( 'desktop', 'mobile' ) as $device ) {
 		echo '<div class="rasta-hb__device rasta-hb__device--' . esc_attr( $device ) . '">';
 		foreach ( $h['rows'][ $device ] as $row => $cols ) {
@@ -384,10 +404,20 @@ function rasta_hb_render( $h ) {
 			if ( '' === implode( '', $html ) || ! empty( $o['hidden'] ) ) {
 				continue;
 			}
-			$cls   = 'rasta-hb__row rasta-hb__row--' . $row . ( empty( $o['full'] ) ? '' : ' rasta-hb__row--full' ) . ( empty( $o['color'] ) ? '' : ' rasta-hb__row--color' );
+			$card  = ! empty( $o['card'] );
+			$cls   = 'rasta-hb__row rasta-hb__row--' . $row . ( empty( $o['full'] ) ? '' : ' rasta-hb__row--full' ) . ( empty( $o['color'] ) ? '' : ' rasta-hb__row--color' ) . ( $card ? ' rasta-hb__row--card' : '' );
 			$style = ( empty( $o['bg'] ) ? '' : 'background:' . $o['bg'] . ';' ) . ( empty( $o['color'] ) ? '' : 'color:' . $o['color'] . ';' );
-			echo '<div class="' . esc_attr( $cls ) . '"' . ( $style ? ' style="' . esc_attr( $style ) . '"' : '' ) . '><div class="rasta-container rasta-hb__cols"' . ( empty( $o['height'] ) ? '' : ' style="min-block-size:' . (int) $o['height'] . 'px"' ) . '>';
+			// A card keeps the section's background on the rounded box, not across the page.
+			$inner = ( $card ? $style : '' ) . ( empty( $o['height'] ) ? '' : 'min-block-size:' . (int) $o['height'] . 'px;--rasta-hb-row-h:' . (int) $o['height'] . 'px' );
+			$style = $card ? ( empty( $o['color'] ) ? '' : 'color:' . $o['color'] . ';' ) : $style;
+			// Only one column used: it gets the whole width (long blocks such as a ticker are not squeezed).
+			$used = array_filter( $html, 'strlen' );
+			$cols = 'rasta-container rasta-hb__cols' . ( 1 === count( $used ) ? ' rasta-hb__cols--single' : '' );
+			echo '<div class="' . esc_attr( $cls ) . '"' . ( $style ? ' style="' . esc_attr( $style ) . '"' : '' ) . '><div class="' . esc_attr( $cols ) . '"' . ( $inner ? ' style="' . esc_attr( $inner ) . '"' : '' ) . '>';
 			foreach ( $html as $col => $content ) {
+				if ( 1 === count( $used ) && '' === $content ) {
+					continue;
+				}
 				echo '<div class="rasta-hb__col rasta-hb__col--' . esc_attr( $col ) . '">' . $content . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput -- built from escaped parts.
 			}
 			echo '</div></div>';
@@ -395,6 +425,11 @@ function rasta_hb_render( $h ) {
 		echo '</div>';
 	}
 	echo '</header>';
+	if ( isset( $h['search'] ) && 'icon' === $h['search'] ) {
+		echo '<div id="rasta-search-panel" class="rasta-drawer rasta-search-panel" role="dialog" aria-modal="true" aria-label="' . esc_attr__( 'Search', 'rasta' ) . '" hidden><div class="rasta-container rasta-search-panel__inner">';
+		rasta_theme_search_form();
+		echo '<button type="button" class="rasta-drawer__close" data-rasta-close aria-label="' . esc_attr__( 'Close', 'rasta' ) . '">' . rasta_theme_icon( 'close' ) . '</button></div></div>'; // phpcs:ignore WordPress.Security.EscapeOutput -- icon SVG.
+	}
 }
 
 /* ---------- Admin screen ---------- */
@@ -545,6 +580,11 @@ function rasta_hb_editor( $h, $default ) {
 	$info   = rasta_hb_element_info();
 
 	$h['row_opts'] = rasta_hb_sanitize( $h )['row_opts']; // Headers saved before section settings existed.
+	$h            += array(
+		'search'    => 'form',
+		'logo_w'    => 0,
+		'logo_w_sm' => 0,
+	); // Headers saved before 1.4.0.
 	?>
 	<div class="wrap rasta-hb-admin">
 		<hr class="wp-header-end">
@@ -595,6 +635,11 @@ function rasta_hb_editor( $h, $default ) {
 					<tr><th scope="row"><?php esc_html_e( 'Behaviour', 'rasta' ); ?></th><td>
 						<label><input type="checkbox" name="header[sticky]" value="1" <?php checked( $h['sticky'] ); ?>> <?php esc_html_e( 'Sticky', 'rasta' ); ?></label>
 						<label><input type="checkbox" name="header[transparent]" value="1" <?php checked( $h['transparent'] ); ?>> <?php esc_html_e( 'Transparent on the front page', 'rasta' ); ?></label>
+						<label><?php esc_html_e( 'Search', 'rasta' ); ?> <select name="header[search]"><option value="form" <?php selected( $h['search'], 'form' ); ?>><?php esc_html_e( 'Search field', 'rasta' ); ?></option><option value="icon" <?php selected( $h['search'], 'icon' ); ?>><?php esc_html_e( 'Icon that opens a search panel', 'rasta' ); ?></option></select></label>
+					</td></tr>
+					<tr><th scope="row"><?php esc_html_e( 'Logo width (px, 0 = default)', 'rasta' ); ?></th><td>
+						<label><?php esc_html_e( 'Desktop', 'rasta' ); ?> <input type="number" min="0" max="600" class="small-text" name="header[logo_w]" value="<?php echo esc_attr( $h['logo_w'] ); ?>"></label>
+						<label><?php esc_html_e( 'Mobile', 'rasta' ); ?> <input type="number" min="0" max="600" class="small-text" name="header[logo_w_sm]" value="<?php echo esc_attr( $h['logo_w_sm'] ); ?>"></label>
 					</td></tr>
 					<tr><th scope="row"><?php esc_html_e( 'Colours', 'rasta' ); ?></th><td>
 						<label><?php esc_html_e( 'Background', 'rasta' ); ?> <input type="color" name="header[bg]" value="<?php echo esc_attr( $h['bg'] ); ?>"></label>
@@ -629,6 +674,7 @@ function rasta_hb_editor( $h, $default ) {
 									<div class="rasta-hb-row__panel">
 										<label><input type="checkbox" name="<?php echo esc_attr( $n ); ?>[hidden]" value="1" <?php checked( $o['hidden'] ); ?>> <?php esc_html_e( 'Hide this section', 'rasta' ); ?></label>
 										<label><input type="checkbox" name="<?php echo esc_attr( $n ); ?>[full]" value="1" <?php checked( $o['full'] ); ?>> <?php esc_html_e( 'Full width', 'rasta' ); ?></label>
+										<label><input type="checkbox" name="<?php echo esc_attr( $n ); ?>[card]" value="1" <?php checked( $o['card'] ); ?>> <?php esc_html_e( 'Card style (rounded, with shadow)', 'rasta' ); ?></label>
 										<div class="rasta-hb-row__field"><span><?php esc_html_e( 'Background', 'rasta' ); ?></span> <input type="text" class="rasta-hb-color" name="<?php echo esc_attr( $n ); ?>[bg]" value="<?php echo esc_attr( $o['bg'] ); ?>"></div>
 										<div class="rasta-hb-row__field"><span><?php esc_html_e( 'Text color', 'rasta' ); ?></span> <input type="text" class="rasta-hb-color" name="<?php echo esc_attr( $n ); ?>[color]" value="<?php echo esc_attr( $o['color'] ); ?>"></div>
 										<label><?php esc_html_e( 'Minimum height (px, 0 = default)', 'rasta' ); ?> <input type="number" min="0" max="300" class="small-text" name="<?php echo esc_attr( $n ); ?>[height]" value="<?php echo esc_attr( $o['height'] ); ?>"></label>

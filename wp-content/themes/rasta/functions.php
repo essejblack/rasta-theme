@@ -5,7 +5,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RASTA_THEME_VERSION', '1.3.0' );
+define( 'RASTA_THEME_VERSION', '1.4.0' );
 
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/options-output.php';
@@ -77,9 +77,9 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		$uri = get_template_directory_uri();
-		wp_enqueue_style( 'rasta', $uri . '/assets/css/main.css', array(), RASTA_THEME_VERSION );
+		wp_enqueue_style( 'rasta', $uri . '/assets/css/main.css', array(), RASTA_THEME_VERSION . '.' . (int) @filemtime( get_template_directory() . '/assets/css/main.css' ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 		wp_add_inline_style( 'rasta', rasta_theme_css_vars() );
-		wp_enqueue_script( 'rasta', $uri . '/assets/js/main.js', array(), RASTA_THEME_VERSION, true );
+		wp_enqueue_script( 'rasta', $uri . '/assets/js/main.js', array(), RASTA_THEME_VERSION . '.' . (int) @filemtime( get_template_directory() . '/assets/js/main.js' ), true ); // phpcs:ignore WordPress.PHP.NoSilencedErrors
 		wp_localize_script(
 			'rasta',
 			'rastaTheme',

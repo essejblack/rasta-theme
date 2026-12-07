@@ -286,3 +286,6 @@ li.product > .rasta-qv { inset-block-start: 94px; }
 .rasta-chat__form button { border: 0; border-radius: 10px; padding: 0 14px; background: var(--rasta-primary, #2563eb); color: #fff; font: inherit; cursor: pointer; }
 .rasta-chat__form button:disabled { opacity: .5; }
 @media (max-width: 860px) { .rasta-has-bottom-nav .rasta-chat { inset-block-end: calc(76px + env(safe-area-inset-bottom)); } }
+
+/* A product layout replaces the summary/gallery grid that themes give div.product. */
+.woocommerce div.product.rasta-layout { display: block; }

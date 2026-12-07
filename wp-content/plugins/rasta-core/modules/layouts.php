@@ -243,7 +243,17 @@ function rasta_layouts( $type ) {
 			'meta_value'  => $type, // phpcs:ignore WordPress.DB.SlowDBQuery
 		)
 	);
-	return wp_list_pluck( $posts, 'post_title', 'ID' );
+	/**
+	 * Filters the layouts offered for a type (id => title), e.g. to add blocks kept in another post type.
+	 */
+	return apply_filters( 'rasta_layouts', wp_list_pluck( $posts, 'post_title', 'ID' ), $type );
+}
+
+/**
+ * Post types whose posts can be rendered as a layout or block. Other modules may add theirs.
+ */
+function rasta_layout_post_types() {
+	return (array) apply_filters( 'rasta_layout_post_types', array( 'rasta_layout' ) );
 }
 
 /**
@@ -253,7 +263,7 @@ function rasta_layouts( $type ) {
 function rasta_layout_html( $id ) {
 	static $depth = 0;
 	$post = get_post( $id );
-	if ( ! $post || 'rasta_layout' !== $post->post_type || 'publish' !== $post->post_status || $depth > 3 ) {
+	if ( ! $post || ! in_array( $post->post_type, rasta_layout_post_types(), true ) || 'publish' !== $post->post_status || $depth > 3 ) {
 		return '';
 	}
 	++$depth;
@@ -268,7 +278,10 @@ function rasta_layout_html( $id ) {
 		$html = do_shortcode( shortcode_unautop( wp_filter_content_tags( $html ) ) );
 	}
 	--$depth;
-	return $html;
+	/**
+	 * Filters a rendered layout, e.g. to wrap the parts of a checkout layout in WooCommerce's form.
+	 */
+	return (string) apply_filters( 'rasta_layout_html', $html, $id );
 }
 
 foreach ( array( 'rasta_layout', 'rasta_block' ) as $rasta_tag ) {
