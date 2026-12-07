@@ -159,3 +159,10 @@ html[dir="rtl"] .rasta-wd-carousel__btn span { display: inline-block; transform:
 .elementor-section.elementor-section-boxed.rasta-wd-stretch > .elementor-container { max-width: min(100%, calc(var(--rasta-container, 1200px) - 30px)); }
 .e-con-boxed.rasta-wd-stretch-content { --container-max-width: none; }
 .elementor-section.elementor-section-boxed.rasta-wd-stretch-content > .elementor-container { max-width: none; }
+
+/* Variation price moved into the product price box (woodmart.js). */
+.rasta-wd-price-moved .woocommerce-variation-price { display: none; }
+
+/* Add-to-cart button on cards (WoodMart "standard" hover). */
+.rasta-wd-card__btn { margin-block-start: auto; padding-block-start: 8px; }
+.rasta-wd-card__btn .button { display: block; inline-size: 100%; text-align: center; }

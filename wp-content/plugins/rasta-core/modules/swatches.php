@@ -21,10 +21,37 @@ function rasta_swatch_styles() {
 function rasta_swatch_style( $taxonomy ) {
 	$types = (array) get_option( 'rasta_swatch_types', array() );
 	$style = isset( $types[ $taxonomy ] ) ? $types[ $taxonomy ] : '';
+	if ( '' === $style ) {
+		/**
+		 * Swatch style for an attribute that has none of its own: '', 'button', 'color' or 'image'.
+		 *
+		 * @param string $style    '' (dropdown).
+		 * @param string $taxonomy Attribute taxonomy, e.g. pa_weight.
+		 */
+		$style = (string) apply_filters( 'rasta_swatch_style', '', $taxonomy );
+	}
 	if ( '' === $style && rasta_opt( 'swatch_all_buttons', 0 ) ) {
 		$style = 'button';
 	}
-	return $style;
+	return array_key_exists( $style, rasta_swatch_styles() ) ? $style : '';
+}
+
+/**
+ * A term's swatch colour or image URL, '' when it has none.
+ *
+ * @param int    $term_id Term ID.
+ * @param string $kind    'color' or 'image'.
+ */
+function rasta_swatch_term_value( $term_id, $kind ) {
+	$value = $term_id ? (string) get_term_meta( $term_id, 'color' === $kind ? 'rasta_swatch_color' : 'rasta_swatch_image', true ) : '';
+	/**
+	 * Lets other data sources supply a term's swatch colour (hex) or image URL.
+	 *
+	 * @param string $value   Saved value or ''.
+	 * @param int    $term_id Term ID.
+	 * @param string $kind    'color' or 'image'.
+	 */
+	return (string) apply_filters( 'rasta_swatch_term_value', $value, (int) $term_id, $kind );
 }
 
 add_filter(
@@ -163,10 +190,10 @@ add_filter(
 		foreach ( $items as $value => $item ) {
 			$inner = '';
 			if ( 'color' === $style && $item[1] ) {
-				$color = sanitize_hex_color( get_term_meta( $item[1], 'rasta_swatch_color', true ) );
+				$color = sanitize_hex_color( rasta_swatch_term_value( $item[1], 'color' ) );
 				$inner = '<span class="rasta-swatch__color" style="background:' . esc_attr( $color ? $color : '#ccc' ) . '"></span>';
 			} elseif ( 'image' === $style ) {
-				$img   = $item[1] ? get_term_meta( $item[1], 'rasta_swatch_image', true ) : '';
+				$img   = rasta_swatch_term_value( $item[1], 'image' );
 				$img   = $img ? $img : ( isset( $var_imgs[ (string) $value ] ) ? $var_imgs[ (string) $value ] : '' );
 				$inner = $img ? '<img src="' . esc_url( $img ) . '" alt="" loading="lazy">' : '';
 			}

@@ -41,6 +41,10 @@ Rasta is an independent project inspired by the *feature set* of commercial them
 
 ## Changelog
 
+### 1.4.1 (Rasta Core)
+- Content made with WoodMart: weight/size choices WoodMart showed as buttons, colours or images (its per-term settings) now show as Rasta swatches; the chosen variation's price appears in the "Product price" widget, as on WoodMart; the product info table updates weight when a variation is chosen; the product meta widget's "show brand" switch also hides WooCommerce Brands' line; product cards keep their add-to-cart button for WoodMart's "standard" hover; Elementor Pro's related-products widget shows a card carousel when WoodMart's related view was "slider".
+- Swatches: new filters `rasta_swatch_style` and `rasta_swatch_term_value` let other data sources choose the style and supply colours/images. Elementor's site-wide button style no longer turns swatches into grey pills.
+
 ### 1.4.0
 - Content made with WoodMart (new module, off by default): for shops switching from WoodMart. Pages, HTML blocks, layouts (with their display conditions), slides and mega menus saved with WoodMart show with Rasta's own markup and styles, without converting anything in the database. 31 Elementor widgets read the saved settings (titles, images, menu lists, products grid/carousel and tabs, categories, shop archive, single product, cart and checkout parts). The module is interoperability only: it reads WoodMart's stored data and contains none of its code or design.
 - Rasta → Switch from WoodMart: copies the header (into the header builder), menu locations, logo, footer, colours, shop sidebar widgets and custom CSS into Rasta once; each step can be chosen, and an Undo button restores the previous values.

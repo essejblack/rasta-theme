@@ -519,7 +519,7 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		wp_enqueue_style( 'rasta-woodmart', RASTA_CORE_URL . 'assets/woodmart.css', array( 'rasta-core' ), rasta_wd_asset_ver( 'woodmart.css' ) );
-		wp_enqueue_script( 'rasta-woodmart', RASTA_CORE_URL . 'assets/woodmart.js', array(), rasta_wd_asset_ver( 'woodmart.js' ), true );
+		wp_enqueue_script( 'rasta-woodmart', RASTA_CORE_URL . 'assets/woodmart.js', function_exists( 'is_product' ) && is_product() ? array( 'jquery' ) : array(), rasta_wd_asset_ver( 'woodmart.js' ), true );
 	},
 	20
 );
@@ -579,3 +579,106 @@ add_action(
 	},
 	20
 );
+
+/* ---------- Variation swatches: WoodMart keeps the choice on each attribute term ---------- */
+
+/**
+ * How WoodMart showed an attribute's choices, from its term meta: 'image' or 'color' when a term has one,
+ * 'button' when a term is marked "show as button" (meta not_dropdown), '' for a plain dropdown.
+ */
+function rasta_wd_swatch_style( $style, $taxonomy ) {
+	static $cache = array();
+	if ( '' !== $style || ! taxonomy_exists( $taxonomy ) ) {
+		return $style;
+	}
+	if ( ! isset( $cache[ $taxonomy ] ) ) {
+		$cache[ $taxonomy ] = '';
+		foreach ( array( 'image' => 'image', 'color' => 'color', 'not_dropdown' => 'button' ) as $key => $found ) {
+			$ids = get_terms(
+				array(
+					'taxonomy'   => $taxonomy,
+					'hide_empty' => false,
+					'fields'     => 'ids',
+					'number'     => 1,
+					'meta_query' => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query
+						array(
+							'key'     => $key,
+							'value'   => array( '', 'a:0:{}' ),
+							'compare' => 'NOT IN',
+						),
+					),
+				)
+			);
+			if ( ! is_wp_error( $ids ) && $ids ) {
+				$cache[ $taxonomy ] = $found;
+				break;
+			}
+		}
+	}
+	return $cache[ $taxonomy ];
+}
+add_filter( 'rasta_swatch_style', 'rasta_wd_swatch_style', 10, 2 );
+
+/** A term's WoodMart colour (hex) or image (attachment or URL) when Rasta has none saved. */
+function rasta_wd_swatch_term_value( $value, $term_id, $kind ) {
+	if ( '' !== $value || ! $term_id ) {
+		return $value;
+	}
+	$saved = get_term_meta( $term_id, 'color' === $kind ? 'color' : 'image', true );
+	if ( 'color' === $kind ) {
+		return is_string( $saved ) ? (string) sanitize_hex_color( $saved ) : '';
+	}
+	if ( is_array( $saved ) && ! empty( $saved['id'] ) ) {
+		return (string) wp_get_attachment_image_url( (int) $saved['id'], 'thumbnail' );
+	}
+	if ( is_array( $saved ) && ! empty( $saved['url'] ) ) {
+		return esc_url_raw( $saved['url'] );
+	}
+	return is_string( $saved ) ? esc_url_raw( $saved ) : '';
+}
+add_filter( 'rasta_swatch_term_value', 'rasta_wd_swatch_term_value', 10, 3 );
+
+/* ---------- Related products: WoodMart showed them as a carousel of its cards ---------- */
+
+/**
+ * Elementor Pro's "Product Related" widget prints the theme's product loop. With WoodMart's
+ * "Related products view: slider", WoodMart drew it as a card carousel; keep that look.
+ */
+function rasta_wd_related_html( $content, $widget ) {
+	if ( 'woocommerce-product-related' !== $widget->get_name() || 'slider' !== rasta_wd_opt( 'related_product_view', '' ) || ! function_exists( 'rasta_wd_products_html' ) ) {
+		return $content;
+	}
+	$product = wc_get_product( get_the_ID() );
+	if ( ! $product ) {
+		return $content;
+	}
+	$s     = $widget->get_settings_for_display();
+	$count = ! empty( $s['posts_per_page'] ) ? (int) $s['posts_per_page'] : (int) rasta_wd_opt( 'related_product_count', 8 );
+	$ids   = wc_get_related_products( $product->get_id(), max( 1, $count ), $product->get_upsell_ids() );
+	if ( ! $ids ) {
+		return $content;
+	}
+	$per  = max( 1, (int) rasta_wd_opt( 'related_product_columns', 4 ) );
+	$html = rasta_wd_products_html(
+		$ids,
+		array(
+			'layout'          => 'carousel',
+			'slides_per_view' => $per,
+			'img_size'        => 'woocommerce_thumbnail',
+			'wrap'            => '',
+			// WoodMart's shop-wide card look (Theme settings → Products styles).
+			'products_with_background' => rasta_wd_opt( 'products_with_background', '' ),
+			'products_background'      => rasta_wd_related_bg(),
+			'products_shadow'          => rasta_wd_opt( 'products_shadow', '' ),
+		)
+	);
+	return '<section class="related products rasta-wd-related">' . $html . '</section>';
+}
+add_filter( 'elementor/widget/render_content', 'rasta_wd_related_html', 10, 2 );
+
+/** WoodMart's shop-wide card background; white (its default) when none is chosen. */
+function rasta_wd_related_bg() {
+	$bg = rasta_wd_opt( 'products_background', array() );
+	$bg = is_array( $bg ) && ! empty( $bg['idle'] ) ? $bg['idle'] : ( is_string( $bg ) ? $bg : '' );
+	return '' !== $bg ? $bg : '#FFFFFF';
+}

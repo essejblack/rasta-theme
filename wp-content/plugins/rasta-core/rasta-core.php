@@ -3,7 +3,7 @@
  * Plugin Name:       Rasta Core
  * Plugin URI:        https://github.com/rasta-wp/rasta
  * Description:       Companion plugin for the Rasta theme: SMS/OTP login, wallet, cashback, customer club, ticketing, invoices, order SMS, tracking, delivery schedule, Elementor widgets and demo importer.
- * Version:           1.4.0
+ * Version:           1.4.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Rasta contributors
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RASTA_CORE_VERSION', '1.4.0' );
+define( 'RASTA_CORE_VERSION', '1.4.1' );
 define( 'RASTA_CORE_FILE', __FILE__ );
 define( 'RASTA_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'RASTA_CORE_URL', plugin_dir_url( __FILE__ ) );

@@ -267,7 +267,8 @@ function rasta_wd_card_opts( $s ) {
 	if ( '' === $round || 'inherit' === $round ) {
 		$round = (string) rasta_wd_opt( 'rounding_size', '' );
 	}
-	$size = isset( $s['img_size'] ) && $s['img_size'] ? $s['img_size'] : 'woocommerce_thumbnail';
+	$size  = isset( $s['img_size'] ) && $s['img_size'] ? $s['img_size'] : 'woocommerce_thumbnail';
+	$hover = isset( $s['product_hover'] ) && '' !== (string) $s['product_hover'] && 'inherit' !== $s['product_hover'] ? (string) $s['product_hover'] : (string) rasta_wd_opt( 'products_hover', '' );
 	return array(
 		'size'   => $size,
 		'custom' => isset( $s['img_size_custom'] ) ? $s['img_size_custom'] : array(),
@@ -276,6 +277,8 @@ function rasta_wd_card_opts( $s ) {
 		'radius' => is_numeric( $round ) ? (int) $round : null,
 		'cats'   => (bool) rasta_wd_opt( 'categories_under_title', 0 ),
 		'lazy'   => true,
+		// WoodMart's hover styles that keep the add-to-cart button on the card.
+		'button' => in_array( $hover, array( 'standard', 'fw-button', 'list' ), true ),
 	);
 }
 
@@ -310,6 +313,15 @@ function rasta_wd_card( $product, $o ) {
 	$price = $product->get_price_html();
 	if ( $price ) {
 		$out .= '<div class="rasta-wd-card__price price">' . wp_kses_post( $price ) . '</div>';
+	}
+	if ( ! empty( $o['button'] ) && function_exists( 'woocommerce_template_loop_add_to_cart' ) ) {
+		// WooCommerce's own loop button (texts, AJAX add to cart, variable products link to the page).
+		$keep               = isset( $GLOBALS['product'] ) ? $GLOBALS['product'] : null;
+		$GLOBALS['product'] = $product; // phpcs:ignore WordPress.WP.GlobalVariablesOverride
+		ob_start();
+		woocommerce_template_loop_add_to_cart();
+		$out               .= '<div class="rasta-wd-card__btn">' . ob_get_clean() . '</div>';
+		$GLOBALS['product'] = $keep; // phpcs:ignore WordPress.WP.GlobalVariablesOverride
 	}
 	return $out . '</div></div>';
 }
@@ -1546,10 +1558,26 @@ class Rasta_WD_SP_Meta extends Rasta_WD_Product_Part {
 				if ( $show( 'show_tags' ) ) {
 					echo wc_get_product_tag_list( $id, ', ', '<span class="tagged_as">' . _n( 'Tag:', 'Tags:', count( $product->get_tag_ids() ), 'woocommerce' ) . ' ', '</span>' ); // phpcs:ignore WordPress.Security.EscapeOutput, WordPress.WP.I18n.TextDomainMismatch
 				}
-				if ( $show( 'show_brand' ) && taxonomy_exists( 'product_brand' ) ) {
-					echo get_the_term_list( $id, 'product_brand', '<span class="rasta-brand">', ', ', '</span>' ); // phpcs:ignore WordPress.Security.EscapeOutput
+				// WooCommerce Brands prints the brand on woocommerce_product_meta_end: honour the widget's choice.
+				$brand_cbs = array();
+				if ( $show( 'show_brand' ) ) {
+					if ( taxonomy_exists( 'product_brand' ) && ! class_exists( 'WC_Brands' ) ) {
+						echo get_the_term_list( $id, 'product_brand', '<span class="rasta-brand">', ', ', '</span>' ); // phpcs:ignore WordPress.Security.EscapeOutput
+					}
+				} elseif ( isset( $GLOBALS['wp_filter']['woocommerce_product_meta_end'] ) ) {
+					foreach ( $GLOBALS['wp_filter']['woocommerce_product_meta_end']->callbacks as $prio => $cbs ) {
+						foreach ( $cbs as $cb ) {
+							if ( is_array( $cb['function'] ) && is_object( $cb['function'][0] ) && 0 === stripos( get_class( $cb['function'][0] ), 'WC_Brands' ) ) {
+								$brand_cbs[] = array( $cb['function'], $prio );
+								remove_action( 'woocommerce_product_meta_end', $cb['function'], $prio );
+							}
+						}
+					}
 				}
 				do_action( 'woocommerce_product_meta_end' );
+				foreach ( $brand_cbs as $cb ) {
+					add_action( 'woocommerce_product_meta_end', $cb[0], $cb[1] );
+				}
 				echo '</div>';
 			}
 		);
@@ -1656,8 +1684,10 @@ class Rasta_WD_SP_Info_Table extends Rasta_WD_Product_Part {
 					echo '<h4 class="rasta-wd-info__title">' . rasta_wd_img( isset( $s['image'] ) ? $s['image'] : array(), 'thumbnail', array( 'width' => 24 ), array( 'class' => 'rasta-wd-info__icon' ) ) . esc_html( $s['title'] ) . '</h4>'; // phpcs:ignore WordPress.Security.EscapeOutput
 				}
 				echo '<dl style="--rasta-wd-cols:' . (int) $cols . '">';
-				foreach ( $rows as $row ) {
-					echo '<div><dt>' . esc_html( $row[0] ) . '</dt><dd>' . wp_kses_post( $row[1] ) . '</dd></div>';
+				// WooCommerce's class names: its variation script updates weight and dimensions on choice.
+				foreach ( $rows as $key => $row ) {
+					$item = in_array( $key, array( 'weight', 'dimensions' ), true ) ? $key : 'attribute_' . sanitize_title( $key );
+					echo '<div class="woocommerce-product-attributes-item woocommerce-product-attributes-item--' . esc_attr( $item ) . '"><dt>' . esc_html( $row[0] ) . '</dt><dd class="woocommerce-product-attributes-item__value">' . wp_kses_post( $row[1] ) . '</dd></div>';
 				}
 				echo '</dl></div>';
 			}

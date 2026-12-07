@@ -133,6 +133,47 @@
 		init();
 	}
 
+	// Variable products: WoodMart shows the chosen variation's price in the product's price box
+	// (the "Product price" widget) instead of under the options, and restores it when cleared.
+	function priceBox( form ) {
+		var scope = form.closest( '.product' ) || document;
+		var box = scope.querySelector( '.rasta-wd-sp-price' );
+		return box && ! box.closest( '.rasta-wd-card' ) ? box : null;
+	}
+	if ( window.jQuery ) {
+		window.jQuery( function ( $ ) {
+			$( document ).on( 'found_variation', 'form.variations_form', function ( e, variation ) {
+				var box = priceBox( this );
+				if ( ! box || ! variation || ! variation.price_html ) {
+					return;
+				}
+				if ( undefined === box.rastaWdPrice ) {
+					box.rastaWdPrice = box.innerHTML;
+				}
+				var tmp = document.createElement( 'div' );
+				tmp.innerHTML = variation.price_html;
+				var inner = tmp.querySelector( '.price' );
+				box.innerHTML = '<p class="price">' + ( inner ? inner.innerHTML : tmp.innerHTML ) + '</p>';
+				this.classList.add( 'rasta-wd-price-moved' );
+			} );
+			$( document ).on( 'reset_data', 'form.variations_form', function () {
+				var box = priceBox( this );
+				if ( box && undefined !== box.rastaWdPrice ) {
+					box.innerHTML = box.rastaWdPrice;
+					box.rastaWdPrice = undefined;
+				}
+				this.classList.remove( 'rasta-wd-price-moved' );
+			} );
+			// WooCommerce may have chosen the default variation before these handlers existed.
+			$( 'form.variations_form' ).each( function () {
+				var v = this.querySelector( 'input[name="variation_id"]' );
+				if ( v && v.value && '0' !== v.value && priceBox( this ) ) {
+					$( this ).trigger( 'check_variations' );
+				}
+			} );
+		} );
+	}
+
 	// Elementor's editor re-renders widgets one by one.
 	window.addEventListener( 'elementor/frontend/init', function () {
 		if ( window.elementorFrontend && window.elementorFrontend.hooks ) {

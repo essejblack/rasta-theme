@@ -156,10 +156,11 @@ li.product > .rasta-qv { inset-block-start: 94px; }
 /* ---------- Variation swatches (WooCommerce's select stays in the DOM, visually hidden) ---------- */
 .rasta-swatches-select { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .rasta-swatches { display: flex; flex-wrap: wrap; gap: 8px; }
-.rasta-swatch { min-inline-size: 40px; block-size: 40px; padding: 0 12px; border: 1px solid var(--rasta-border, #e5e7eb); border-radius: 8px; background: var(--rasta-surface, #fff); color: inherit; cursor: pointer; font: inherit; }
-.rasta-swatch[aria-pressed="true"] { border-color: var(--rasta-primary, #2563eb); box-shadow: 0 0 0 2px var(--rasta-primary, #2563eb); }
+/* Two classes + element: Elementor kits style every button (.elementor-kit-N button, also :hover/:focus). */
+.rasta-swatches button.rasta-swatch, .rasta-swatches button.rasta-swatch:hover, .rasta-swatches button.rasta-swatch:focus { min-inline-size: 40px; block-size: 40px; padding: 0 12px; border: 1px solid var(--rasta-border, #e5e7eb); border-radius: 8px; background: var(--rasta-surface, #fff); color: inherit; cursor: pointer; font: inherit; }
+.rasta-swatches button.rasta-swatch[aria-pressed="true"] { border-color: var(--rasta-primary, #2563eb); box-shadow: 0 0 0 2px var(--rasta-primary, #2563eb); }
 .rasta-swatch.is-disabled { opacity: .35; text-decoration: line-through; cursor: not-allowed; }
-.rasta-swatches--color .rasta-swatch, .rasta-swatches--image .rasta-swatch { inline-size: 40px; min-inline-size: 0; padding: 3px; border-radius: 50%; }
+.rasta-swatches--color button.rasta-swatch, .rasta-swatches--image button.rasta-swatch { inline-size: 40px; min-inline-size: 0; padding: 3px; border-radius: 50%; }
 .rasta-swatch__color { display: block; inline-size: 100%; block-size: 100%; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .12); }
 .rasta-swatch img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; border-radius: 50%; }
 
